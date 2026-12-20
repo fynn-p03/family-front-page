@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Front Page – The Family News</title>
+<meta name="theme-color" content="#051c2c">
+<style>
+:root{
+  --navy:#051c2c; --navy2:#0c2e47; --teal:#009cb2; --tealdk:#007a8c;
+  --ink:#16202a; --mute:#5d6b78; --line:#dde2e6; --bg:#f4f5f6; --white:#fff;
+  --fs:16px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{font-size:var(--fs)}
+body{background:var(--bg);color:var(--ink);font-family:"Proxima Nova","Helvetica Neue",Helvetica,Arial,sans-serif;line-height:1.45;-webkit-font-smoothing:antialiased}
+body.big{--fs:19px}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1200px;margin:0 auto;padding:0 20px}
+
+/* masthead */
+.top{background:var(--navy);color:#cfdae3;font-size:.78rem}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;height:34px}
+.size button{background:none;border:1px solid #3a5469;color:#cfdae3;width:28px;height:22px;font:600 .72rem inherit;cursor:pointer;margin-left:4px}
+.size button:hover{border-color:#fff;color:#fff}
+.mast{background:var(--white);border-bottom:1px solid var(--line)}
+.mast .wrap{padding-top:18px;padding-bottom:14px;display:flex;align-items:baseline;gap:16px;flex-wrap:wrap}
+.logo{font-weight:800;font-size:2.1rem;letter-spacing:-.8px;color:var(--navy);line-height:1}
+.logo span{color:var(--teal)}
+.tag{color:var(--mute);font-size:.9rem}
+nav{background:var(--white);border-bottom:3px solid var(--navy);position:sticky;top:0;z-index:20}
+nav .wrap{display:flex;overflow-x:auto;scrollbar-width:none}
+nav button{background:none;border:0;font:700 .95rem inherit;color:var(--navy);padding:14px 18px;cursor:pointer;white-space:nowrap;border-bottom:4px solid transparent;margin-bottom:-3px}
+nav button:hover{color:var(--tealdk)}
+nav button.on{border-bottom-color:var(--teal)}
+
+/* layout */
+main.wrap{padding-top:24px;padding-bottom:48px;display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:32px}
+@media(max-width:900px){main.wrap{grid-template-columns:1fr}}
+.label{font-size:.75rem;font-weight:800;text-transform:uppercase;letter-spacing:.08em;color:var(--tealdk);margin-bottom:10px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+
+/* image block */
+.pic{position:relative;aspect-ratio:16/9;background:var(--navy2);overflow:hidden}
+.pic img{width:100%;height:100%;object-fit:cover;display:block}
+.pic .ph{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#6f8ba1;font-weight:800;font-size:1.1rem;letter-spacing:.04em;text-transform:uppercase}
+.play{position:absolute;left:12px;bottom:12px;width:42px;height:42px;background:rgba(5,28,44,.85);display:flex;align-items:center;justify-content:center}
+.play:after{content:"";border-left:14px solid #fff;border-top:8px solid transparent;border-bottom:8px solid transparent;margin-left:3px}
+.meta{font-size:.74rem;color:var(--mute);margin-bottom:5px;text-transform:uppercase;letter-spacing:.05em;font-weight:700}
+.meta b{color:var(--tealdk)}
+.story h3,.story h2{font-weight:800;letter-spacing:-.2px;line-height:1.22;color:var(--navy)}
+.story:hover h3,.story:hover h2{text-decoration:underline;text-decoration-color:var(--teal);text-decoration-thickness:2px;text-underline-offset:3px}
+.story p{color:#3b4752;font-size:.95rem;margin-top:6px}
+
+/* hero */
+.hero{display:grid;grid-template-columns:3fr 2fr;gap:24px;padding-bottom:24px;border-bottom:1px solid var(--line);margin-bottom:24px}
+@media(max-width:700px){.hero{grid-template-columns:1fr}}
+.hero .big .pic{margin-bottom:14px}
+.hero .big h2{font-size:2rem}
+.hero .big p{font-size:1.05rem}
+.hero .side{display:flex;flex-direction:column;gap:18px}
+.hero .side .story{display:grid;grid-template-columns:120px 1fr;gap:14px;padding-bottom:18px;border-bottom:1px solid var(--line)}
+.hero .side .story:last-child{border:0;padding:0}
+.hero .side h3{font-size:1.05rem}
+.hero .side .pic{aspect-ratio:4/3}
+.hero .side p{display:none}
+@media(max-width:700px){.hero .big h2{font-size:1.55rem}}
+
+/* grid */
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px 22px}
+@media(max-width:1050px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.grid{grid-template-columns:1fr}}
+.grid .story .pic{margin-bottom:10px}
+.grid .story h3{font-size:1.1rem}
+.np{border-top:3px solid var(--navy);padding-top:10px}
+.hero .side .np{display:block;border-top:0;padding-top:0}
+.hero .big.np h2{font-size:1.9rem}
+.group{margin-top:34px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.chips button{font:700 .82rem inherit;border:1px solid var(--navy);background:#fff;color:var(--navy);padding:6px 12px;cursor:pointer}
+.chips button.on{background:var(--navy);color:#fff}
+
+/* sidebar */
+aside .box{background:var(--white);border-top:4px solid var(--navy);padding:16px 18px 6px;margin-bottom:24px}
+aside .box .label{border:0;padding:0;margin-bottom:6px}
+aside .box .note{font-size:.8rem;color:var(--mute);margin-bottom:6px}
+aside .row{display:block;padding:11px 0;border-top:1px solid var(--line)}
+aside .row:hover span{text-decoration:underline;text-decoration-color:var(--teal);text-decoration-thickness:2px}
+aside .row span{font-weight:700;font-size:.95rem;line-height:1.3;display:block;color:var(--navy)}
+aside .row small{font-size:.72rem;color:var(--mute);text-transform:uppercase;letter-spacing:.05em;font-weight:700}
+.live{display:flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--line);border-left:5px solid var(--teal);padding:14px 16px;margin-bottom:16px;font-weight:800;color:var(--navy)}
+.live small{display:block;font-weight:500;color:var(--mute);font-size:.78rem}
+.live.on{border-left-color:#c8102e}
+.dot{width:11px;height:11px;border-radius:50%;background:#c8102e;flex:none;animation:pulse 1.4s infinite}
+.live:not(.on) .dot{background:#b8c2cb;animation:none}
+@keyframes pulse{50%{opacity:.35}}
+.truth p{font-size:.92rem;line-height:1.4;margin:3px 0 0;color:var(--ink)}
+.cartoon{display:block;background:var(--navy);color:#fff;padding:18px;margin-bottom:24px}
+.cartoon small{display:block;color:#9fb6c6;font-size:.78rem;margin-top:3px}
+.cartoon b{font-size:1.1rem}
+.cartoon:hover b{text-decoration:underline;text-decoration-color:var(--teal);text-decoration-thickness:2px}
+.cartoon i{display:inline-block;margin-left:6px;color:var(--teal);font-style:normal}
+
+footer{background:var(--navy);color:#9fb6c6;font-size:.82rem;padding:26px 0}
+footer b{color:#fff}
+.empty{padding:40px 0;color:var(--mute)}
+</style>
+</head>
+<body>
+
+<div class="top"><div class="wrap">
+  <span id="date"></span>
+  <span class="size">Text size <button id="sm" aria-label="Smaller text">A−</button><button id="lg" aria-label="Larger text">A+</button></span>
+</div></div>
+
+<header class="mast"><div class="wrap">
+  <div class="logo">Front<span>Page</span></div>
+  <div class="tag">The news that matters to us, in one place. <span id="upd"></span></div>
+</div></header>
+
+<nav><div class="wrap" id="nav"></div></nav>
+
+<main class="wrap">
+  <section id="out"><p class="empty">Loading the latest news…</p></section>
+  <aside id="side"></aside>
+</main>
+
+<footer><div class="wrap">
+  <b>Front Page</b> collects headlines from the publishers named on each story. Short summaries are for quick reading – tap through to read, watch or listen in full. Stories are refreshed every 30 minutes.
+</div></footer>
+
+<script>
+const TABS=[["all","Top stories"],["uk","UK"],["us","USA"],["world","World"],["faith","Faith"],["wars","Wars"],["tommy","Tommy Robinson"],["video","Watch"]];
+const LABEL={uk:"UK",us:"USA",world:"World",wars:"Wars",faith:"Faith",tommy:"Tommy Robinson",video:"Watch"};
+let D,tab="all",vf="";
+const $=s=>document.querySelector(s);
+const esc=s=>(s||"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const ago=h=>h==null?"":h<1?"Just now":h<24?Math.round(h)+"h ago":Math.round(h/24)+"d ago";
+const meta=a=>`<div class="meta"><b>${esc(a.source)}</b>${a.age_hours!=null?" · "+ago(a.age_hours):""}</div>`;
+function pic(a){
+  const v=a.section==="video";
+  if(!a.image&&!v) return "";
+  return `<div class="pic"><div class="ph">${esc(a.source)}</div>${a.image?`<img loading="lazy" src="${esc(a.image)}" alt="" style="position:absolute;inset:0" onerror="this.remove()">`:""}${v?'<div class="play"></div>':""}</div>`;
+}
+const link=a=>`href="${esc(a.link)}" target="_blank" rel="noopener"`;
+const big=a=>`<a class="${a.image||a.section==='video'?'story':'story np'}" ${link(a)}>${pic(a)}${meta(a)}<h2>${esc(a.title)}</h2>${a.summary?`<p>${esc(a.summary)}</p>`:""}</a>`;
+const mini=a=>`<a class="${a.image||a.section==='video'?'story':'story np'}" ${link(a)}>${pic(a)}<div>${meta(a)}<h3>${esc(a.title)}</h3></div></a>`;
+const card=a=>`<a class="${a.image||a.section==='video'?'story':'story np'}" ${link(a)}>${pic(a)}${meta(a)}<h3>${esc(a.title)}</h3>${a.summary?`<p>${esc(a.summary.length>130?a.summary.slice(0,130).replace(/\s\S*$/,"")+"…":a.summary)}</p>`:""}</a>`;
+
+function layout(list){
+  if(!list.length) return '<p class="empty">Nothing new right now – check back soon.</p>';
+  const i=Math.max(0,list.findIndex(a=>a.image)); const hero=list[i];
+  const rest=list.filter((_,k)=>k!==i);
+  return `<div class="hero"><div class="big">${big(hero)}</div><div class="side">${rest.slice(0,3).map(mini).join("")}</div></div>
+  <div class="grid">${rest.slice(3).map(card).join("")}</div>`;
+}
+function render(){
+  document.querySelectorAll("nav button").forEach(b=>b.classList.toggle("on",b.dataset.t===tab));
+  let html;
+  if(tab==="all"){
+    const top=["uk","us","world","faith"].flatMap(k=>D.sections[k].slice(0,4)).sort((a,b)=>b.rank-a.rank);
+    html=layout(top.slice(0,9));
+    ["uk","us","world","faith"].forEach(k=>{
+      const shown=new Set(top.slice(0,9).map(a=>a.link));
+      const more=D.sections[k].filter(a=>!shown.has(a.link)).slice(0,3);
+      if(more.length) html+=`<div class="group"><div class="label">${LABEL[k]}</div><div class="grid">${more.map(card).join("")}</div></div>`;
+    });
+  } else if(tab==="video"){
+    const all=D.sections.video||[]; const chs=[...new Set(all.map(a=>a.source))];
+    html=`<div class="chips"><button data-v="" class="${vf?"":"on"}">All channels</button>${chs.map(c=>`<button data-v="${esc(c)}" class="${vf===c?"on":""}">${esc(c)}</button>`).join("")}</div>`+layout(all.filter(a=>!vf||a.source===vf));
+  } else html=layout(D.sections[tab]||[]);
+  $("#out").innerHTML=html;
+  const also=D.sections.also.map(a=>`<a class="row" ${link(a)}><small>${esc(a.source)} · ${ago(a.age_hours)}</small><span>${esc(a.title)}</span></a>`).join("");
+  const vids=(D.sections.video||[]).slice(0,3).map(a=>`<a class="row" ${link(a)}><small>${esc(a.source)} · ${ago(a.age_hours)}</small><span>${esc(a.title)}</span></a>`).join("");
+  const L=D.live||{};
+  const live=`<a class="live ${L.live?"on":""}" href="${esc(L.url||"https://www.youtube.com/@WhiteHouse/live")}" target="_blank" rel="noopener"><span class="dot"></span><span>${L.live?"LIVE NOW: The White House":"White House live stream"}<small>${L.live?"Watch the broadcast on YouTube":"Opens YouTube – shows the stream when they are live"}</small></span></a>`;
+  const truth=(D.truth||[]).length?`<div class="box truth"><div class="label">Trump on Truth Social</div>${D.truth.slice(0,5).map(t=>`<a class="row" ${link(t)}><small>${ago(t.age_hours)}</small><p>${esc(t.text)}</p></a>`).join("")}</div>`:"";
+  $("#side").innerHTML=live+truth+`<a class="cartoon" href="https://www.telegraph.co.uk/opinion/matt/" target="_blank" rel="noopener"><b>Today’s Matt cartoon<i>→</i></b><small>Opens on the Telegraph (subscription may apply)</small></a>
+  <div class="box"><div class="label">Also in the news</div><div class="note">Plain headlines from BBC and Sky, so nothing big slips past.</div>${also}</div>
+  ${tab!=="video"?`<div class="box"><div class="label">Latest videos</div>${vids}</div>`:""}`;
+}
+fetch("data/news.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{
+  D=d;
+  $("#nav").innerHTML=TABS.map(([k,l])=>`<button data-t="${k}">${l}</button>`).join("");
+  $("#out").onclick=e=>{const b=e.target.closest(".chips button");if(b){vf=b.dataset.v;render()}};
+  $("#nav").onclick=e=>{const t=e.target.dataset.t;if(t){tab=t;render();window.scrollTo({top:0})}};
+  $("#date").textContent=new Date().toLocaleDateString("en-GB",{weekday:"long",day:"numeric",month:"long",year:"numeric"});
+  $("#upd").textContent="Updated "+new Date(d.updated).toLocaleTimeString("en-GB",{hour:"2-digit",minute:"2-digit"})+".";
+  render();
+}).catch(()=>$("#out").innerHTML='<p class="empty">Couldn’t load the news – please refresh the page.</p>');
+$("#lg").onclick=()=>document.body.classList.add("big");
+$("#sm").onclick=()=>document.body.classList.remove("big");
+</script>
+</body>
+</html>
