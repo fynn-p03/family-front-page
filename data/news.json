@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T20:06:57.454469+00:00",
+ "updated": "2026-12-22T21:04:34.705066+00:00",
  "sections": {
   "uk": [
    {
@@ -11,9 +11,9 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/68984817/origin.png",
     "published": "2026-12-22T17:16:41+00:00",
-    "age_hours": 2.8,
+    "age_hours": 3.8,
     "score": 10,
-    "rank": 13
+    "rank": 12
    },
    {
     "title": "‘Bibles, babies, borders and bullets’: Inside the Maga civil war to succeed Trump",
@@ -24,22 +24,9 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-21T14:24:00+00:00",
-    "age_hours": 29.7,
+    "age_hours": 30.7,
     "score": 11,
     "rank": 9
-   },
-   {
-    "title": "Imam warns Muslims about the 'dark reality' of Christmas as he calls Christians 'stupid'",
-    "link": "https://www.gbnews.com/news/rotherham-mosque-imam-teaching-dark-reality-of-christmas",
-    "summary": "An imam has warned Muslims about the \"dark reality of Christmas\" while calling Christians \"stupid\". In the same shocking footage, the leader of Jamiat Ahle Hadith mosque in Rotherham said Roman Catholics were \"fake Christians\". The same lecture included the…",
-    "source": "GB News",
-    "section": "uk",
-    "tier": "main",
-    "image": "https://assets.rbl.ms/68984258/origin.png",
-    "published": "2026-12-22T17:44:38+00:00",
-    "age_hours": 2.4,
-    "score": 5,
-    "rank": 8
    },
    {
     "title": "Reform UK pledges to ban visas from five countries as Nigel Farage warns of 'migrant crime emergency'",
@@ -50,9 +37,22 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/68972927/origin.jpg",
     "published": "2026-12-21T04:36:38+00:00",
-    "age_hours": 39.5,
+    "age_hours": 40.5,
     "score": 10,
     "rank": 8
+   },
+   {
+    "title": "Imam warns Muslims about the 'dark reality' of Christmas as he calls Christians 'stupid'",
+    "link": "https://www.gbnews.com/news/rotherham-mosque-imam-teaching-dark-reality-of-christmas",
+    "summary": "An imam has warned Muslims about the \"dark reality of Christmas\" while calling Christians \"stupid\". In the same shocking footage, the leader of Jamiat Ahle Hadith mosque in Rotherham said Roman Catholics were \"fake Christians\". The same lecture included the…",
+    "source": "GB News",
+    "section": "uk",
+    "tier": "main",
+    "image": "https://assets.rbl.ms/68984258/origin.png",
+    "published": "2026-12-22T17:44:38+00:00",
+    "age_hours": 3.3,
+    "score": 5,
+    "rank": 7
    },
    {
     "title": "Trump in row with Red Cross over secret deal to buy its HQ",
@@ -63,7 +63,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-22T11:10:00+00:00",
-    "age_hours": 8.9,
+    "age_hours": 9.9,
     "score": 6,
     "rank": 7
    },
@@ -76,7 +76,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-22T11:00:00+00:00",
-    "age_hours": 9.1,
+    "age_hours": 10.1,
     "score": 5,
     "rank": 6
    },
@@ -89,7 +89,7 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/68984965/origin.png",
     "published": "2026-12-22T19:39:00+00:00",
-    "age_hours": 0.5,
+    "age_hours": 1.4,
     "score": 2,
     "rank": 5
    },
@@ -102,33 +102,7 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/68984811/origin.jpg",
     "published": "2026-12-22T18:37:51+00:00",
-    "age_hours": 1.5,
-    "score": 2,
-    "rank": 5
-   },
-   {
-    "title": "Plan to Unite the Right in tatters as GB News viewers divided over pacts",
-    "link": "https://www.gbnews.com/politics/reform-uk-restore-britain-conservative-party-unite-right-gb-news",
-    "summary": "Plans to Unite the Right are in tatters despite just nine per cent of GB News members wanting the three parties to stand independently, a bombshell mega poll has revealed. The People's Channel, which asked more than 8,300 members for responses in an…",
-    "source": "GB News",
-    "section": "uk",
-    "tier": "main",
-    "image": "https://assets.rbl.ms/68979688/origin.png",
-    "published": "2026-12-22T18:00:03+00:00",
-    "age_hours": 2.1,
-    "score": 2,
-    "rank": 5
-   },
-   {
-    "title": "Jude Bellingham breaks down in tears after delivering a moving tribute to his grandmother",
-    "link": "https://www.gbnews.com/sport/football/jude-bellingham-grandmother-tribute",
-    "summary": "Jude Bellingham broke down in tears after delivering a moving tribute to his grandmother as he received the Freedom of the Borough of Dudley. The ceremony took place at the Black Country Living Museum, where the 23-year-old received the local council's…",
-    "source": "GB News",
-    "section": "uk",
-    "tier": "main",
-    "image": "https://assets.rbl.ms/68984715/origin.png",
-    "published": "2026-12-22T17:32:22+00:00",
-    "age_hours": 2.6,
+    "age_hours": 2.4,
     "score": 2,
     "rank": 5
    },
@@ -141,7 +115,7 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/68984206/origin.jpg",
     "published": "2026-12-22T15:17:04+00:00",
-    "age_hours": 4.8,
+    "age_hours": 5.8,
     "score": 3,
     "rank": 5
    },
@@ -154,7 +128,7 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/68979595/origin.jpg",
     "published": "2026-12-22T10:58:24+00:00",
-    "age_hours": 9.1,
+    "age_hours": 10.1,
     "score": 4,
     "rank": 5
    },
@@ -167,9 +141,35 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/68978649/origin.png",
     "published": "2026-12-22T03:50:19+00:00",
-    "age_hours": 16.3,
+    "age_hours": 17.2,
     "score": 5,
     "rank": 5
+   },
+   {
+    "title": "Plan to Unite the Right in tatters as GB News viewers divided over pacts",
+    "link": "https://www.gbnews.com/politics/reform-uk-restore-britain-conservative-party-unite-right-gb-news",
+    "summary": "Plans to Unite the Right are in tatters despite just nine per cent of GB News members wanting the three parties to stand independently, a bombshell mega poll has revealed. The People's Channel, which asked more than 8,300 members for responses in an…",
+    "source": "GB News",
+    "section": "uk",
+    "tier": "main",
+    "image": "https://assets.rbl.ms/68979688/origin.png",
+    "published": "2026-12-22T18:00:03+00:00",
+    "age_hours": 3.1,
+    "score": 2,
+    "rank": 4
+   },
+   {
+    "title": "Jude Bellingham breaks down in tears after delivering a moving tribute to his grandmother",
+    "link": "https://www.gbnews.com/sport/football/jude-bellingham-grandmother-tribute",
+    "summary": "Jude Bellingham broke down in tears after delivering a moving tribute to his grandmother as he received the Freedom of the Borough of Dudley. The ceremony took place at the Black Country Living Museum, where the 23-year-old received the local council's…",
+    "source": "GB News",
+    "section": "uk",
+    "tier": "main",
+    "image": "https://assets.rbl.ms/68984715/origin.png",
+    "published": "2026-12-22T17:32:22+00:00",
+    "age_hours": 3.5,
+    "score": 2,
+    "rank": 4
    },
    {
     "title": "Andy Burnham's homelessness pledge is a sham while rough sleepers remain on our streets",
@@ -180,7 +180,7 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/67641415/origin.png",
     "published": "2026-12-22T14:57:15+00:00",
-    "age_hours": 5.2,
+    "age_hours": 6.1,
     "score": 2,
     "rank": 4
    }
@@ -195,7 +195,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/Bill-Ferguson-IV-and-Wes-Moore-1.jpg?ve=1&tl=1",
     "published": "2026-12-22T14:20:09-05:00",
-    "age_hours": 0.8,
+    "age_hours": 1.7,
     "score": 7,
     "rank": 10
    },
@@ -208,9 +208,22 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/Israel-PM-gift-Trump-1.jpg?ve=1&tl=1",
     "published": "2026-12-22T13:54:48-05:00",
-    "age_hours": 1.2,
+    "age_hours": 2.2,
     "score": 7,
     "rank": 10
+   },
+   {
+    "title": "Trump closes out 2026 with more than 3 million illegal alien departures, White House says",
+    "link": "https://www.foxnews.com/politics/trump-closes-out-2026-more-than-3-million-illegal-alien-departures-white-house-says",
+    "summary": "The White House says more than 3 million illegal immigrants have left the U.S. since President Donald Trump returned to office, citing 1.3 million deportations.",
+    "source": "Fox News",
+    "section": "us",
+    "tier": "main",
+    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/trump-raises-fist-peterbilt-motors-denton.jpg?ve=1&tl=1",
+    "published": "2026-12-22T15:13:53-05:00",
+    "age_hours": 0.8,
+    "score": 6,
+    "rank": 9
    },
    {
     "title": "White House picks new communications director to replace Steven Cheung",
@@ -221,7 +234,7 @@
     "tier": "main",
     "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fwhite-house-communications-director-comp-1.jpg?quality%3D90%26strip%3Dall",
     "published": "2026-12-22T14:02:17-05:00",
-    "age_hours": 1.1,
+    "age_hours": 2.0,
     "score": 6,
     "rank": 9
    },
@@ -234,20 +247,7 @@
     "tier": "main",
     "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F152895598.jpg?quality%3D90%26strip%3Dall",
     "published": "2026-12-22T13:38:57-05:00",
-    "age_hours": 1.5,
-    "score": 6,
-    "rank": 9
-   },
-   {
-    "title": "Trump library foundation agrees to buy Red Cross building, Trump says, eyeing White House expansion",
-    "link": "https://www.foxnews.com/politics/trump-library-foundation-agrees-buy-red-cross-building-trump-says-eyeing-white-house-expansion",
-    "summary": "The Trump administration's agreement to sell Red Cross Square to the Donald J. Trump Presidential Library Foundation faces swift pushback from Democrats.",
-    "source": "Fox News",
-    "section": "us",
-    "tier": "main",
-    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/red-cross-building-1.jpg?ve=1&tl=1",
-    "published": "2026-12-22T13:07:16-05:00",
-    "age_hours": 2.0,
+    "age_hours": 2.4,
     "score": 6,
     "rank": 9
    },
@@ -260,7 +260,7 @@
     "tier": "main",
     "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fnewspress-collage-bg7p51uzc-1797956683467.jpg?quality%3D90%26strip%3Dall%261797938713",
     "published": "2026-12-22T10:35:16-05:00",
-    "age_hours": 4.5,
+    "age_hours": 5.5,
     "score": 7,
     "rank": 9
    },
@@ -273,22 +273,22 @@
     "tier": "main",
     "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fnewspress-collage-u7jiykqnh-1797953890781.jpg?quality%3D90%26strip%3Dall%261797935925",
     "published": "2026-12-22T08:53:24-05:00",
-    "age_hours": 6.2,
+    "age_hours": 7.2,
     "score": 7,
     "rank": 9
    },
    {
-    "title": "Congress targets China's AI ambitions with sweeping bipartisan chip crackdown headed to Trump",
-    "link": "https://www.foxnews.com/politics/congress-targets-chinas-ai-ambitions-sweeping-bipartisan-chip-crackdown-headed-trump",
-    "summary": "The House passed semiconductor legislation restricting China's access to advanced AI chips.",
+    "title": "Trump library foundation agrees to buy Red Cross building, Trump says, eyeing White House expansion",
+    "link": "https://www.foxnews.com/politics/trump-library-foundation-agrees-buy-red-cross-building-trump-says-eyeing-white-house-expansion",
+    "summary": "The Trump administration's agreement to sell Red Cross Square to the Donald J. Trump Presidential Library Foundation faces swift pushback from Democrats.",
     "source": "Fox News",
     "section": "us",
     "tier": "main",
-    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/06/931/523/ap25161760019212.jpg?ve=1&tl=1",
-    "published": "2026-12-21T16:35:01-05:00",
-    "age_hours": 22.5,
-    "score": 9,
-    "rank": 9
+    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/red-cross-building-1.jpg?ve=1&tl=1",
+    "published": "2026-12-22T13:07:16-05:00",
+    "age_hours": 3.0,
+    "score": 6,
+    "rank": 8
    },
    {
     "title": "Donald Trump asks judge to sanction BBC in defamation suit row",
@@ -299,7 +299,20 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-22T17:03:00+00:00",
-    "age_hours": 3.1,
+    "age_hours": 4.0,
+    "score": 6,
+    "rank": 8
+   },
+   {
+    "title": "Trump offers cash for married couples with one stay-at-home parent",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObnRGM2xGRnBKYTJxcHZwY1dkWGZKVFYxYzl6VkFqUEprM1pYZzEzN0ZfdlJXZ2FVaW9zV3VnLWFtaDRjUEZhaTRyenhrYmJyZUsyQmNHbmY5a1ZXR1lhM3ZvWXNQM3FPdmNYSXpzV0pyTlMzYmxUUHVuMzRvY1lvZ21lSWFhZENzUjQyeHJJNVFRLWtNa2xFZ1hWRUd4aDhheEhhZ0hQUmp6am8?oc=5",
+    "summary": "",
+    "source": "The Telegraph",
+    "section": "us",
+    "tier": "main",
+    "image": "",
+    "published": "2026-12-22T16:57:00+00:00",
+    "age_hours": 4.1,
     "score": 6,
     "rank": 8
    },
@@ -312,20 +325,20 @@
     "tier": "main",
     "image": "https://dw-wp-production.imgix.net/2026/12/GettyImages-1228456775.jpg",
     "published": "2026-12-22T12:53:59+00:00",
-    "age_hours": 7.2,
+    "age_hours": 8.2,
     "score": 6,
-    "rank": 8
+    "rank": 7
    },
    {
-    "title": "Cash-flaunting quarterback anointed by Maga as Trump’s true heir",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPM2Y4Sm0wTm5rbXRHU1JOa3RPb05VZ0JsV0t1R3RGUmJWSmlxbkg1LWNtb3htRThwYmxXUjd2My04d3NnSmwwb0ZrU3BTLTE0R3JtVlBDUG9wNlgyY2F5eVFVdkxubVBOMHpIeHlmSVF1cGZ0R2NUeVhNTV85MnRTVF9zUGc0MUpaSGNpdW1JZlJiSTNPWFowN0lLODBlbFlTcW83VzJ2Q3ppV0E?oc=5",
+    "title": "Eisenkot’s one rule for meeting Trump: No bulls---",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZmxQWWp4SHp0YjMzMlgxcHRldlQ0OWNyWXV0bml2S0FHUjNiQzB5VVJpTldtODdaV3hoYmluRVdLYlliVnRtMGt4MUlPcC00NXo4Mi1hOWVlYWs5TWl2ZlYxUUYyM0VHQTBzU1pKdGpFRXdwWHlsc2J1SHp2REwyUjFVZGVsU1Z4Zkg1eHRkTmV1VUhtOXg0ZlpyNVB5ZlJ6S0NIRGlNMF93UjZG?oc=5",
     "summary": "",
     "source": "The Telegraph",
     "section": "us",
     "tier": "main",
     "image": "",
-    "published": "2026-12-22T07:30:00+00:00",
-    "age_hours": 12.6,
+    "published": "2026-12-22T09:00:00+00:00",
+    "age_hours": 12.1,
     "score": 6,
     "rank": 7
    },
@@ -338,7 +351,7 @@
     "tier": "main",
     "image": "https://dw-wp-production.imgix.net/2026/12/Untitled-Design-2026-12-22T101729.336.jpg",
     "published": "2026-12-22T09:23:59+00:00",
-    "age_hours": 10.7,
+    "age_hours": 11.7,
     "score": 5,
     "rank": 6
    },
@@ -351,22 +364,9 @@
     "tier": "main",
     "image": "https://dw-wp-production.imgix.net/2026/12/GettyImages-584044922.jpg",
     "published": "2026-12-22T14:00:51+00:00",
-    "age_hours": 6.1,
+    "age_hours": 7.1,
     "score": 3,
     "rank": 5
-   },
-   {
-    "title": "Rubio’s White House hopes rest on toppling Cuba before time runs out",
-    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRFV0b2F3SUpEeXJ3ZTB4QTJEbUZXeGhWYjhGdjlRbG1DcXZIVGEwazlHR091MVNydkdBaXJ3ZzhuaXBVUEFsckdoeTh2MHBLenRNSzJQXzFjNGU0Uy10eFduM09IY281cG1FdXdWTVFqdUR2N01tMy10WlJqMENLag?oc=5",
-    "summary": "",
-    "source": "The Telegraph",
-    "section": "us",
-    "tier": "main",
-    "image": "",
-    "published": "2026-12-21T10:33:00+00:00",
-    "age_hours": 33.6,
-    "score": 6,
-    "rank": 4
    }
   ],
   "world": [
@@ -379,7 +379,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/Mike-Waltz-speaks-at-an-interview-with-Fox-Digital-on-his-final-days-at-the-U.N.-before-taking-on-the-roll-as-the-White-House-Press-Secretary201-1.jpg?ve=1&tl=1",
     "published": "2026-12-22T14:02:11-05:00",
-    "age_hours": 1.1,
+    "age_hours": 2.0,
     "score": 6,
     "rank": 9
    },
@@ -392,7 +392,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/gadi-eisenkot-knesset-jerusalem-1.jpg?ve=1&tl=1",
     "published": "2026-12-22T08:43:13-05:00",
-    "age_hours": 6.4,
+    "age_hours": 7.4,
     "score": 7,
     "rank": 9
    },
@@ -405,9 +405,22 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/eisenkot-trump-talks-split.jpg?ve=1&tl=1",
     "published": "2026-12-22T06:00:22-05:00",
-    "age_hours": 9.1,
+    "age_hours": 10.1,
     "score": 7,
     "rank": 8
+   },
+   {
+    "title": "Ukraine unleashes homegrown ‘ATACMS rival’ in first ‘100% effective’ strike on Russia",
+    "link": "https://www.foxnews.com/world/ukraine-unleashes-homegrown-atacms-rival-first-100-percent-effective-strike-russia-troops",
+    "summary": "President Volodymyr Zelenskyy announced Ukraine's FP-7 ballistic missile hit a Russian military target in the Kherson region, with Fire Point confirming.",
+    "source": "Fox News",
+    "section": "world",
+    "tier": "main",
+    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/missile.jpg?ve=1&tl=1",
+    "published": "2026-12-22T15:37:56-05:00",
+    "age_hours": 0.4,
+    "score": 3,
+    "rank": 6
    },
    {
     "title": "Iran’s regime under pressure as Bessent backs striking truckers amid Trump’s economic crackdown",
@@ -418,7 +431,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/bessent-iran-trucks.jpg?ve=1&tl=1",
     "published": "2026-12-21T17:03:14-05:00",
-    "age_hours": 22.1,
+    "age_hours": 23.0,
     "score": 6,
     "rank": 6
    },
@@ -431,7 +444,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/lisnard-milei-split-2.jpg?ve=1&tl=1",
     "published": "2026-12-22T11:19:35-05:00",
-    "age_hours": 3.8,
+    "age_hours": 4.7,
     "score": 2,
     "rank": 4
    },
@@ -444,7 +457,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/1200/675/netanyahu-trump-eisenkot-split.jpg?ve=1&tl=1",
     "published": "2026-12-21T12:27:21-05:00",
-    "age_hours": 26.7,
+    "age_hours": 27.6,
     "score": 6,
     "rank": 4
    },
@@ -457,7 +470,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/06/1200/675/tehran-skyline.jpg?ve=1&tl=1",
     "published": "2026-12-21T19:27:07-05:00",
-    "age_hours": 19.7,
+    "age_hours": 20.6,
     "score": 3,
     "rank": 3
    },
@@ -470,7 +483,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/03/1200/675/kuwait-iran-us-air-force-jets.jpg?ve=1&tl=1",
     "published": "2026-12-21T19:18:08-05:00",
-    "age_hours": 19.8,
+    "age_hours": 20.8,
     "score": 2,
     "rank": 2
    },
@@ -483,7 +496,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/07/931/523/bibi.jpg?ve=1&tl=1",
     "published": "2026-12-21T17:14:44-05:00",
-    "age_hours": 21.9,
+    "age_hours": 22.8,
     "score": 2,
     "rank": 2
    },
@@ -496,9 +509,9 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2024/06/931/523/Iraq-3.png?ve=1&tl=1",
     "published": "2026-12-21T15:25:51-05:00",
-    "age_hours": 23.7,
+    "age_hours": 24.6,
     "score": 2,
-    "rank": 2
+    "rank": 0
    },
    {
     "title": "Man in contact with Islamist network who visited Berlin Christmas market is arrested",
@@ -509,7 +522,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/berlin-christmas-market-roten-rathaus-1.jpg?ve=1&tl=1",
     "published": "2026-12-21T13:07:29-05:00",
-    "age_hours": 26.0,
+    "age_hours": 27.0,
     "score": 2,
     "rank": 0
    },
@@ -522,7 +535,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/hezbollah-beirut-protest.jpg?ve=1&tl=1",
     "published": "2026-12-20T22:08:48-05:00",
-    "age_hours": 41.0,
+    "age_hours": 41.9,
     "score": 2,
     "rank": 0
    },
@@ -535,20 +548,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/uss-carl-m.-levin.jpg?ve=1&tl=1",
     "published": "2026-12-20T20:51:23-05:00",
-    "age_hours": 42.3,
-    "score": 2,
-    "rank": 0
-   },
-   {
-    "title": "Iran puts US Navy fleet on notice as chilling Strait of Hormuz mine-laying video drops",
-    "link": "https://www.foxnews.com/world/iran-threatens-us-navy-fleet-stark-warning-after-releasing-chilling-gulf-mine-video",
-    "summary": "Iranian commander Mostafa Izadi claims U.S. warships are \"highly vulnerable\" as drone strikes hit tankers near Basra and mine-laying video airs.",
-    "source": "Fox News",
-    "section": "world",
-    "tier": "main",
-    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/09/1200/675/hormuz-irgc-navy-iran.jpg?ve=1&tl=1",
-    "published": "2026-12-20T19:35:48-05:00",
-    "age_hours": 43.5,
+    "age_hours": 43.2,
     "score": 2,
     "rank": 0
    }
@@ -563,9 +563,22 @@
     "tier": "main",
     "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273206_w_550_276.jpg?v=20261222135916",
     "published": "2026-12-22T13:58:21-05:00",
-    "age_hours": 1.1,
+    "age_hours": 2.1,
     "score": 6,
     "rank": 9
+   },
+   {
+    "title": "Televangelist Brian Carn transferred out of federal prison, but won’t be preaching on Sunday",
+    "link": "https://www.christianpost.com/news/brian-carn-transferred-out-of-federal-prison-to-halfway-house.html",
+    "summary": "Four months after he began serving a nine-month sentence for obstructing the IRS' efforts to collect his taxes, self-styled prophet and leader of Kingdom City Church, Brian Carn Jr., has been transferred out of federal prison, but he won’t be preaching on…",
+    "source": "Christian Post",
+    "section": "faith",
+    "tier": "main",
+    "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273215_w_550_343.jpg?v=20261222151830",
+    "published": "2026-12-22T14:54:00-05:00",
+    "age_hours": 1.2,
+    "score": 5,
+    "rank": 8
    },
    {
     "title": "Prayer Palace loses charitable status after audit finds $40K birthday payouts",
@@ -576,7 +589,7 @@
     "tier": "main",
     "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273204_w_550_268_600_162.jpg?v=20261222114618",
     "published": "2026-12-22T11:30:33-05:00",
-    "age_hours": 3.6,
+    "age_hours": 4.6,
     "score": 6,
     "rank": 8
    },
@@ -589,7 +602,7 @@
     "tier": "main",
     "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/31/273198_w_550_367.jpg?v=20261221151021",
     "published": "2026-12-21T13:42:56-05:00",
-    "age_hours": 25.4,
+    "age_hours": 26.4,
     "score": 10,
     "rank": 8
    },
@@ -606,6 +619,19 @@
     "rank": 8
    },
    {
+    "title": "Pastor, woman allegedly kidnapped victim who reported pastor’s ‘non-consensual sexual relationship’",
+    "link": "https://www.christianpost.com/news/pastor-woman-allegedly-kidnapped-victim-who-reported-pastor.html",
+    "summary": "A West Virginia pastor and a woman accused of helping him kidnap a person who had reported him for a \"non-consensual sexual relationship\" are both in custody at the North Central Regional Jail on kidnapping and conspiracy charges.",
+    "source": "Christian Post",
+    "section": "faith",
+    "tier": "main",
+    "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273214_w_550_369.jpg?v=20261222143715",
+    "published": "2026-12-22T14:36:26-05:00",
+    "age_hours": 1.5,
+    "score": 4,
+    "rank": 7
+   },
+   {
     "title": "2 Christians beheaded by Islamists as attacks displace 33,000 in Mozambique",
     "link": "https://www.christianpost.com/news/2-christians-beheaded-by-radical-islamists-in-mozambique.html",
     "summary": "Two Christians were reportedly beheaded by Islamist insurgents in northern Mozambique after telling their captors they were followers of Jesus Christ, according to the Bishop of Pemba, António Juliasse.",
@@ -614,7 +640,7 @@
     "tier": "main",
     "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273209_w_550_367.jpg?v=20261222054306",
     "published": "2026-12-21T19:28:28-05:00",
-    "age_hours": 19.6,
+    "age_hours": 20.6,
     "score": 7,
     "rank": 7
    },
@@ -627,7 +653,7 @@
     "tier": "main",
     "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/31/273197_w_550_399_583_339.jpg?v=20261221131414",
     "published": "2026-12-21T13:13:10-05:00",
-    "age_hours": 25.9,
+    "age_hours": 26.9,
     "score": 9,
     "rank": 7
    },
@@ -640,22 +666,9 @@
     "tier": "main",
     "image": "https://i.swncdn.com/media/950w/via/images/2022/12/13/28738/28738-christmas-church-gettyimages-winyuu_source_file.jpg",
     "published": "2026-12-22T08:31:00-05:00",
-    "age_hours": 6.6,
+    "age_hours": 7.6,
     "score": 4,
     "rank": 6
-   },
-   {
-    "title": "'Where did $412 million go?' Watchdog asks IRS to audit David Cerullo's Inspirational Network",
-    "link": "https://www.christianpost.com/news/trinity-foundation-asks-irs-audit-david-cerullos-inspirational-network-412m-missing-assets.html",
-    "summary": "Trinity Foundation recently submitted a complaint to the IRS recommending an audit of the nonprofit organization The Inspirational Network and its related companies after discovering that $412.9 million in assets disappeared over two years.",
-    "source": "Christian Post",
-    "section": "faith",
-    "tier": "main",
-    "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/31/273101_w_550_367_579_401.jpg?v=20261222124005",
-    "published": "2026-12-22T12:39:13-05:00",
-    "age_hours": 2.5,
-    "score": 2,
-    "rank": 5
    },
    {
     "title": "Gov. Josh Shapiro stirs outrage for timing of Medicare-funded abortion announcement",
@@ -666,7 +679,7 @@
     "tier": "main",
     "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273202_w_550_367_494_175.jpg?v=20261222101806",
     "published": "2026-12-22T09:40:12-05:00",
-    "age_hours": 5.4,
+    "age_hours": 6.4,
     "score": 3,
     "rank": 5
    },
@@ -679,21 +692,8 @@
     "tier": "main",
     "image": "https://media.swncdn.com/via/images/2023/11/07/33429/33429-gettyimages-mark-newman_source_file.jpg",
     "published": "2026-12-22T02:10:00-05:00",
-    "age_hours": 12.9,
+    "age_hours": 13.9,
     "score": 4,
-    "rank": 5
-   },
-   {
-    "title": "Laurence Fox says Britain must defend its Christian heritage in immigration debate with Krish Kandiah",
-    "link": "https://www.christianpost.com/news/laurence-fox-says-britain-must-reclaim-its-christian-heritage.html",
-    "summary": "British actor and political activist Laurence Fox says the United Kingdom needs to do more to uphold its Christian heritage, especially as it grapples with mass immigration and the growth of Islam.",
-    "source": "Christian Post",
-    "section": "faith",
-    "tier": "main",
-    "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273203_w_550_366_787_257.jpg?v=20261221165946",
-    "published": "2026-12-21T16:57:31-05:00",
-    "age_hours": 22.2,
-    "score": 5,
     "rank": 5
    },
    {
@@ -717,7 +717,7 @@
     "tier": "main",
     "image": "https://i.swncdn.com/media/1024w/via/images/cms-admin/2026/10/28/66377/66377-cwh-image-thumbnail-1200-x-627-px-6-copy-3_source_file.png",
     "published": "2026-12-22T08:32:00-05:00",
-    "age_hours": 6.6,
+    "age_hours": 7.5,
     "score": 2,
     "rank": 4
    },
@@ -744,7 +744,7 @@
     "tier": "main",
     "image": "https://i2.ytimg.com/vi/-6Cy0Bbj7nM/hqdefault.jpg",
     "published": "2026-12-22T14:15:44+00:00",
-    "age_hours": 5.9,
+    "age_hours": 6.8,
     "score": 7,
     "rank": 7
    },
@@ -757,7 +757,7 @@
     "tier": "main",
     "image": "https://i3.ytimg.com/vi/NxcoatMwemw/hqdefault.jpg",
     "published": "2026-12-22T13:00:10+00:00",
-    "age_hours": 7.1,
+    "age_hours": 8.1,
     "score": 2,
     "rank": 2
    },
@@ -770,7 +770,7 @@
     "tier": "main",
     "image": "https://i3.ytimg.com/vi/Bk6vTGFKPM8/hqdefault.jpg",
     "published": "2026-12-22T08:26:45+00:00",
-    "age_hours": 11.7,
+    "age_hours": 12.6,
     "score": 8,
     "rank": 8
    },
@@ -783,7 +783,7 @@
     "tier": "main",
     "image": "https://i2.ytimg.com/vi/UHxjEKi4iBc/hqdefault.jpg",
     "published": "2026-12-21T23:00:15+00:00",
-    "age_hours": 21.1,
+    "age_hours": 22.1,
     "score": 7,
     "rank": 7
    },
@@ -796,7 +796,7 @@
     "tier": "main",
     "image": "https://i2.ytimg.com/vi/9H7CTbUsrAQ/hqdefault.jpg",
     "published": "2026-12-21T20:39:52+00:00",
-    "age_hours": 23.5,
+    "age_hours": 24.4,
     "score": 6,
     "rank": 6
    },
@@ -809,7 +809,7 @@
     "tier": "main",
     "image": "https://i4.ytimg.com/vi/kZ9I-2FYwxQ/hqdefault.jpg",
     "published": "2026-12-21T20:31:12+00:00",
-    "age_hours": 23.6,
+    "age_hours": 24.6,
     "score": 6,
     "rank": 6
    },
@@ -822,7 +822,7 @@
     "tier": "main",
     "image": "https://i2.ytimg.com/vi/U-TruMXCGD4/hqdefault.jpg",
     "published": "2026-12-21T20:13:43+00:00",
-    "age_hours": 23.9,
+    "age_hours": 24.8,
     "score": 6,
     "rank": 6
    },
@@ -835,7 +835,7 @@
     "tier": "main",
     "image": "https://i3.ytimg.com/vi/Nkj9UIEVzw4/hqdefault.jpg",
     "published": "2026-12-19T22:56:38+00:00",
-    "age_hours": 69.2,
+    "age_hours": 70.1,
     "score": 3,
     "rank": 3
    },
@@ -848,7 +848,7 @@
     "tier": "main",
     "image": "https://i2.ytimg.com/vi/emCo4EjqFHA/hqdefault.jpg",
     "published": "2026-12-18T21:55:53+00:00",
-    "age_hours": 94.2,
+    "age_hours": 95.1,
     "score": 6,
     "rank": 6
    },
@@ -861,7 +861,7 @@
     "tier": "main",
     "image": "https://i2.ytimg.com/vi/595kXDNdgWI/hqdefault.jpg",
     "published": "2026-12-18T17:00:25+00:00",
-    "age_hours": 99.1,
+    "age_hours": 100.1,
     "score": 8,
     "rank": 8
    },
@@ -874,7 +874,7 @@
     "tier": "main",
     "image": "https://i4.ytimg.com/vi/sI3mgBMSCSU/hqdefault.jpg",
     "published": "2026-12-18T17:00:08+00:00",
-    "age_hours": 99.1,
+    "age_hours": 100.1,
     "score": 8,
     "rank": 8
    },
@@ -887,7 +887,7 @@
     "tier": "main",
     "image": "https://i4.ytimg.com/vi/7foYvCN28E8/hqdefault.jpg",
     "published": "2026-12-17T16:32:48+00:00",
-    "age_hours": 123.6,
+    "age_hours": 124.5,
     "score": 6,
     "rank": 6
    },
@@ -900,7 +900,7 @@
     "tier": "main",
     "image": "https://i2.ytimg.com/vi/aRl94A3-7Qg/hqdefault.jpg",
     "published": "2026-12-16T13:16:42+00:00",
-    "age_hours": 150.8,
+    "age_hours": 151.8,
     "score": 7,
     "rank": 7
    },
@@ -913,7 +913,7 @@
     "tier": "main",
     "image": "https://i4.ytimg.com/vi/gl1tyOPjyeA/hqdefault.jpg",
     "published": "2026-12-16T11:30:45+00:00",
-    "age_hours": 152.6,
+    "age_hours": 153.6,
     "score": 7,
     "rank": 7
    },
@@ -926,7 +926,7 @@
     "tier": "main",
     "image": "https://i2.ytimg.com/vi/Yb9OYc7eWts/hqdefault.jpg",
     "published": "2026-12-16T02:22:20+00:00",
-    "age_hours": 161.7,
+    "age_hours": 162.7,
     "score": 7,
     "rank": 7
    },
@@ -939,7 +939,7 @@
     "tier": "main",
     "image": "https://i1.ytimg.com/vi/p56UeDrYBKo/hqdefault.jpg",
     "published": "2026-12-15T23:22:20+00:00",
-    "age_hours": 164.7,
+    "age_hours": 165.7,
     "score": 6,
     "rank": 6
    },
@@ -952,7 +952,7 @@
     "tier": "main",
     "image": "https://i2.ytimg.com/vi/udDSH1YHdIw/hqdefault.jpg",
     "published": "2026-12-14T23:00:37+00:00",
-    "age_hours": 189.1,
+    "age_hours": 190.1,
     "score": 7,
     "rank": 7
    },
@@ -965,7 +965,7 @@
     "tier": "main",
     "image": "https://i3.ytimg.com/vi/6QxJEykab3c/hqdefault.jpg",
     "published": "2026-12-10T01:59:29+00:00",
-    "age_hours": 306.1,
+    "age_hours": 307.1,
     "score": 6,
     "rank": 6
    },
@@ -978,7 +978,7 @@
     "tier": "main",
     "image": "https://i3.ytimg.com/vi/zJYtCH1qdIw/hqdefault.jpg",
     "published": "2026-12-09T17:59:17+00:00",
-    "age_hours": 314.1,
+    "age_hours": 315.1,
     "score": 10,
     "rank": 10
    }
@@ -993,7 +993,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-22T12:33:11+00:00",
-    "age_hours": 7.6,
+    "age_hours": 8.5,
     "score": 2,
     "rank": 2
    },
@@ -1006,22 +1006,9 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-22T12:06:00+00:00",
-    "age_hours": 8.0,
+    "age_hours": 9.0,
     "score": 7,
     "rank": 7
-   },
-   {
-    "title": "Robinson walked free but judge delivered devastating indictment of a far-right thug",
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMkdsLVM1Tjk5WUxKM181S0I0Ym02NFZZT0MxNkpKY3RpRV85c2JkMjhNUTl4ZjRfUHE3R0FtT3hRNGRzRlRiMXdpY3hvaVRBaGplbHlZVTZnc3JvdWZFZl9OWVJIZlp5NWdZNnpvZEZFMGFydmFtejVIbFlyaXBsNklXZV9JLW54S01xMnI3X1ZDaVFkRkVzMnNndUZBcXc3SGdrdWYwajVPTGNoVUlNRVdUZGZwNWc1bW44QXhiWkxkUQ?oc=5",
-    "summary": "",
-    "source": "Searchlight Magazine",
-    "section": "tommy",
-    "tier": "main",
-    "image": "",
-    "published": "2026-12-20T17:56:40+00:00",
-    "age_hours": 50.2,
-    "score": 2,
-    "rank": 2
    },
    {
     "title": "UK far right embraces Christianity, unsettling Church",
@@ -1032,7 +1019,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-20T00:14:55+00:00",
-    "age_hours": 67.9,
+    "age_hours": 68.8,
     "score": 7,
     "rank": 7
    },
@@ -1045,7 +1032,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-19T22:00:00+00:00",
-    "age_hours": 70.1,
+    "age_hours": 71.1,
     "score": 5,
     "rank": 5
    },
@@ -1058,7 +1045,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-19T11:16:39+00:00",
-    "age_hours": 80.8,
+    "age_hours": 81.8,
     "score": 2,
     "rank": 2
    },
@@ -1071,7 +1058,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-17T09:30:00+00:00",
-    "age_hours": 130.6,
+    "age_hours": 131.6,
     "score": 5,
     "rank": 5
    },
@@ -1084,7 +1071,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-17T09:15:35+00:00",
-    "age_hours": 130.9,
+    "age_hours": 131.8,
     "score": 2,
     "rank": 2
    },
@@ -1097,7 +1084,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-17T08:00:00+00:00",
-    "age_hours": 132.1,
+    "age_hours": 133.1,
     "score": 2,
     "rank": 2
    },
@@ -1110,7 +1097,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-17T02:32:54+00:00",
-    "age_hours": 137.6,
+    "age_hours": 138.5,
     "score": 2,
     "rank": 2
    },
@@ -1123,7 +1110,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-16T21:10:51+00:00",
-    "age_hours": 142.9,
+    "age_hours": 143.9,
     "score": 2,
     "rank": 2
    },
@@ -1136,7 +1123,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-16T20:05:32+00:00",
-    "age_hours": 144.0,
+    "age_hours": 145.0,
     "score": 2,
     "rank": 2
    },
@@ -1149,7 +1136,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-16T19:07:42+00:00",
-    "age_hours": 145.0,
+    "age_hours": 145.9,
     "score": 2,
     "rank": 2
    },
@@ -1162,12 +1149,51 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-16T18:43:35+00:00",
-    "age_hours": 145.4,
+    "age_hours": 146.3,
     "score": 3,
     "rank": 3
+   },
+   {
+    "title": "‘I still get messages promising death’: what happens after Tommy Robinson comes for you",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQVN1ZDgwSWc3d2dwd3pCRVE2dkM1cFhSMzdMeWc1bXFzeG1yMTNsNHowSzFfUHNRdUxlQVRPcU1TTEQtNVJ2SUpvajl0eWJBQ1BHemRNdllpVUpWcUluVzAxVjZhQjVtRUNQMmc5R19YdTZLN1I2N0s5bWs3N1JKaXd5cmRQSkxtQVlDRFI5UkYtTF9LXzBMdFpB?oc=5",
+    "summary": "",
+    "source": "The Guardian",
+    "section": "tommy",
+    "tier": "main",
+    "image": "",
+    "published": "2026-12-16T18:45:00+00:00",
+    "age_hours": 146.3,
+    "score": 2,
+    "rank": 2
    }
   ],
   "wars": [
+   {
+    "title": "Israel's President Isaac Herzog talks with CBN News about War & Peace with Holiday Message for Christians During Convulsive Times",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQV8teDB2Mml6RDlZc182aWc5NGZScHZFSnpreEhrOFBqTzdnU1A5bllXLXZXdmNNc0VyeFZnSjV3bFo5WkVLOXFiRUE0ZDI5WXFSclE0YlBfSUZXWnV0X2QyYlF4WVZ1OUV3NjE4OWtucXJVRm51NUVreGd6SXRGUHhzZjhqVEhnb25EUmZiSzVuQk9zSVVYcGFNVzB3ZS1Fbk1aR2t4Q1U?oc=5",
+    "summary": "",
+    "source": "CBN News",
+    "section": "wars",
+    "tier": "main",
+    "image": "",
+    "published": "2026-12-22T20:57:12+00:00",
+    "age_hours": 0.1,
+    "score": 6,
+    "rank": 6
+   },
+   {
+    "title": "Zelensky Says U.S. Interceptors Coming Soon After Trump Phone Call",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNU0EzQWRqdWhiZ0FTUGVlbDJ5dURDUk1XcWxJdjBlNDltLVRYSHhKWnpfUjJJYVBGZUtJRk9DaXpJbUluNlhaelpkTEVDTi10ckR0YXZNZ1VWZGluYndoTnRobExyclhCWkRhLVVOZkhaUXNwdWl0cmRBUXhibEkzSHRrejl0NmV5MkpLNEVPTEhmT29LZVV0c2dyb3hVN2tSZ1FHRlVCakg5ZmppdTA2eDlzSG1jc3dFTWR5ckFpNW5RcmFuUHc?oc=5",
+    "summary": "",
+    "source": "ClashReport",
+    "section": "wars",
+    "tier": "main",
+    "image": "",
+    "published": "2026-12-22T20:30:00+00:00",
+    "age_hours": 0.6,
+    "score": 6,
+    "rank": 6
+   },
    {
     "title": "Trump, Eisenkot to meet for first time as Iran war and Gaza plan top agenda",
     "link": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxNNXJRS0NLQS1SbTNwbUo3bm52S09FMVVBM21xcnE5QXlCeWU1TWVPbVR6emFQdnpMSmRpU3BsQlBVbmFNTU5VcHpROXNwY0N4VTFxNEdBQnBvZkpUUHVMSTFMcVk0alVWZ250cnppRnZ2NHBzYWV3dXpOd3hCOUVsaENlVXZGTkVqSU91clg0TGZhaFgwSG9LdEJ4LVEyV1RILW5EX2lNejBCa3VTWXNBZXNWTE1Hc09pWE9vME41cnk2RlMxS2wxQ0phWlVQWkIxOHV4RDkwWlZxTGpiaVlfTUhkd2hmbXpZd25ldl9rNHZUU284azMxMHBLVUl3ZjR2WExyZTlRX0hHNHRNck9heG55NXlHSDdVQTdPTVMwbXdLdEZoLXVGNWgycHhQNUl0bG1zR2tCWGJCRlA0OHJmVnN2a1JlQkpULWk4QjZnVEhTOThYb1ZCMWRSQTMtM0JqSUJWRlVvemVhXzZW?oc=5",
@@ -1177,20 +1203,20 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-22T20:03:27+00:00",
-    "age_hours": 0.1,
+    "age_hours": 1.0,
     "score": 6,
     "rank": 6
    },
    {
-    "title": "Trump's peace push is giving Putin more reasons to keep fighting",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNN3dad0U0NlB6eUd3RXNKcW9YRlk0TkZBbG1fS0YwX3V1eThBM2dmQW13VUhGMy1zenUyc2pHNnFILU13ZDV2cWxtd0pKSnhnN29pZmZuRXJwSW9Ya21iRWlPRFNyMVdfdkZ6aHZBWHI3NE5rZ1FCbmtyN2t0TkhDY0FRajQ3MElSZWpiSVhrWllpeGxENzI0?oc=5",
+    "title": "Trump gives Zelensky more air defence systems",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPOHNpcEhrWFVuWnk1U0YwMWV4Rlg0R053YWhwS2NuaWxCSmVwLW1Ha21fWk9GS2lGRTJmcXlocXk5V3RSUnRrWlRBTG13NW93b2hOMHVUbHU4aEdXTThGVkN4ZFpwTlRTY1VjN2NnQTR6aE1DS29PaWZBeGlHN1ZOdDVGV25WMWNRbm52MHBTbFFtOV92WWxaVDB3?oc=5",
     "summary": "",
-    "source": "The Kyiv Independent",
+    "source": "The Telegraph",
     "section": "wars",
     "tier": "main",
     "image": "",
-    "published": "2026-12-22T19:10:16+00:00",
-    "age_hours": 0.9,
+    "published": "2026-12-22T19:30:00+00:00",
+    "age_hours": 1.6,
     "score": 6,
     "rank": 6
    },
@@ -1203,22 +1229,35 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-22T19:08:18+00:00",
-    "age_hours": 1.0,
+    "age_hours": 1.9,
     "score": 7,
     "rank": 7
    },
    {
-    "title": "Netanyahu says Israel in 'mortal peril' ahead of Trump's meeting with new PM",
-    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB4Tk9WdzZSOTZ4VENNX1FZWERXajNWUVQtclViVmNGWjc5Q1l5bW5wdDhHOWdTeWYxOE9VN254Mzk3OWJKWUcwdTRhYndHNHExUW5OLVYybWFxNUFjRU05YWhvTC1ia09HVmxGQkFFTlhBOFhCZjlLYVNqaEpvUFE?oc=5",
+    "title": "Trump's peace push is giving Putin more reasons to keep fighting",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNN3dad0U0NlB6eUd3RXNKcW9YRlk0TkZBbG1fS0YwX3V1eThBM2dmQW13VUhGMy1zenUyc2pHNnFILU13ZDV2cWxtd0pKSnhnN29pZmZuRXJwSW9Ya21iRWlPRFNyMVdfdkZ6aHZBWHI3NE5rZ1FCbmtyN2t0TkhDY0FRajQ3MElSZWpiSVhrWllpeGxENzI0?oc=5",
     "summary": "",
-    "source": "The Sun",
+    "source": "The Kyiv Independent",
     "section": "wars",
     "tier": "main",
     "image": "",
-    "published": "2026-12-22T18:07:00+00:00",
+    "published": "2026-12-22T19:10:16+00:00",
+    "age_hours": 1.9,
+    "score": 6,
+    "rank": 6
+   },
+   {
+    "title": "Einsekot expected to pitch new Iran war approach to Trump during landmark meeting",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB4MG9pWUFiZkh5OFpmZUNjM2Z5YUpCR2sycFcxb3RUOEtMSGp0SDhzRjkyWE9wVndkcVRhb0JXbWh5ZkdkS3o0LUQ4aEMzUC1BZnBReEtB?oc=5",
+    "summary": "",
+    "source": "Fox News",
+    "section": "wars",
+    "tier": "main",
+    "image": "",
+    "published": "2026-12-22T19:04:01+00:00",
     "age_hours": 2.0,
-    "score": 7,
-    "rank": 7
+    "score": 6,
+    "rank": 6
    },
    {
     "title": "Trump, Israel's Eisenkot to meet for first time, with Iran and Gaza on agenda",
@@ -1229,7 +1268,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-22T16:53:23+00:00",
-    "age_hours": 3.2,
+    "age_hours": 4.2,
     "score": 7,
     "rank": 7
    },
@@ -1242,7 +1281,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-22T16:23:31+00:00",
-    "age_hours": 3.7,
+    "age_hours": 4.7,
     "score": 7,
     "rank": 7
    },
@@ -1255,7 +1294,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-22T16:24:44+00:00",
-    "age_hours": 3.7,
+    "age_hours": 4.7,
     "score": 7,
     "rank": 7
    },
@@ -1268,7 +1307,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-22T15:05:29+00:00",
-    "age_hours": 5.0,
+    "age_hours": 6.0,
     "score": 7,
     "rank": 7
    },
@@ -1281,46 +1320,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-22T14:07:48+00:00",
-    "age_hours": 6.0,
-    "score": 7,
-    "rank": 7
-   },
-   {
-    "title": "Trump is right: Putin wants a deal. It costs Ukraine its existence and moves Russia 900 km closer to Berlin",
-    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcE90eWQxLXFMLXNWMFFXSUNabW5ITGtadEJLZFFmV1owMXRYTjVETFFCdVBUZ1NXYlFLMTJleUhmVkE3S2Y1eUNuNmZCSHYxZ1A5NEVzb3ZnODUxcEwwU21lOEhDY3NDVG84R2dmSXpJUkF3VjFVT0RTVnIyc3Z1OTI4WjhPRW9JMUxaQVQwTFFXdDZvMVZJbTdlb2dvN1E4Nlp2MnYteHdpc1FEVk9HWUtfTWU0TTl2aXpaX204NHkxaG5tdXhlYUhkSEtTWXd5dk1MYkJWbmpXTnNETmc?oc=5",
-    "summary": "",
-    "source": "Euromaidan Press",
-    "section": "wars",
-    "tier": "main",
-    "image": "",
-    "published": "2026-12-22T13:49:03+00:00",
-    "age_hours": 6.3,
-    "score": 7,
-    "rank": 7
-   },
-   {
-    "title": "Deadly Israeli attacks on Gaza surge as Eisenkot set to meet Trump in US",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOd3ZMbnJYaVpLNVVtcVJLbjRKOFZDWERqZ252eG5kMzJJcDUxSGpqaWg5a1g4Zlh1dWs3T0NoZzZOSmdwRi1SN3l0aW1XbDI4eWdGYWsyd0JfY0tfa191VEJXaWs1LTBVazUzbEZSTGV5bTViSVEyR05TaWVVOFZNWWJQWmc0SGh1MFBaNzVBbVZhcTFvZEYwb1RoMDJqcDZFa0lNbGNVb3puNlpHTkxkYndKdTbSAboBQVVfeXFMUElYdU9pTF8ybG5VcjhIZFMzOFB1eGVRVWdKVFQ0bnNyaV85Yzd5OHdLZFZ5aExEM0k1b29telYyRm5BcW9KQ0c4VWJvcXpqYXZpWGlMeUxuMl9OUmprZzF2b2JnOFZVVGZiWWVJSmJ6Y3otQmc4WUZpamkza3owVEQ5X2VxS1hXN3IxYW1HZUF4MTIweGowbXNSUUpzY0lSc1lUV0JMX0lxeVdvQmdnRmdSWXRkTWxiSWhR?oc=5",
-    "summary": "",
-    "source": "Al Jazeera",
-    "section": "wars",
-    "tier": "main",
-    "image": "",
-    "published": "2026-12-22T13:05:04+00:00",
-    "age_hours": 7.0,
-    "score": 7,
-    "rank": 7
-   },
-   {
-    "title": "New Israeli PM Gadi Eisenkot to meet Donald Trump for first time on Tuesday",
-    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMkF2Uk9Jd0U1LUhzVGVJaHFfRG5YM3ZRQXd4Qk9tQmNWZ2I4TDVuS0tWVHJ2d0lhOVhzeE5wNWNZMVJIb0xyeUFJMGtRdENvc0xuLVg4MWpnVlhVOGNqb19pTmdxd3UxTUxpWUJWSmVRN3pRTzVKVlI4WjdBWmxWc2lfVE4wS3I5azktMWJwMA?oc=5",
-    "summary": "",
-    "source": "The Guardian",
-    "section": "wars",
-    "tier": "main",
-    "image": "",
-    "published": "2026-12-22T09:00:00+00:00",
-    "age_hours": 11.1,
+    "age_hours": 6.9,
     "score": 7,
     "rank": 7
    },
@@ -1333,37 +1333,37 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-22T08:32:19+00:00",
-    "age_hours": 11.6,
+    "age_hours": 12.5,
     "score": 7,
     "rank": 7
    },
    {
-    "title": "Trump to meet Israel's Eisenkot as Iran war and rebuild of Gaza hang in balance",
-    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPVkZDbExiVmxya21qM0loWEZXTkVvZTFWQWdoblJoa3E3ejRYdDdKaTFBNU5ZeUNNT3hJczhWWFAyX3FXUTR2eHJpSFVXQ05zaEk2YU56SFotMlkyWnE0TTYxRnZOUjBDdjZId01NMkVMcWZmb3ZEd0xva2hBUjlFQ0EwVHRHLWxleFhBcFNxY0lOTWZnUks4TmtDbWZ2YU9UbjBRT0Y4WFpzeENBVENrQ0QwTHIwa2JpLTk1RTNtaVltRHpaSmI3VjVqMXM0NUdIWUFrdjBNcHNWS2FTNVI0WXgydmpOX3pJ?oc=5",
+    "title": "Trump to meet Israel’s Eisenkot in Florida: What to expect",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWFRSeWYwTDk0Q0J3aVBna0JMckYzcnZvZXh5aFZFLUp3ckxGbXozRzZ4NDNLYTFjXzA4bUp2dklQb05WNVV6cXNDVWwxSFR0QVBvUFZhNnA5RmlMd2UyYnNrbVVGRFJ6MGFoUjEwOWFINEk0enZkUlU1YVpFczF6elluUzJWZ0NzM3dkWEdHVE56ZFVaQkJPSm0yT0JaQnPSAaQBQVVfeXFMT3dUMFVReHBQaDFIVWlzeGk2VkRHMnB6amEyczFsR0cxZEVDUXNyR1pCWVNBOEtfTDJxbEdKdXFOb05YeWtaU044eGFLU29OZXl2Y215Q1JlWGNMa1VQOENDNXFTZW96U01SMTNBMktrUjE0VkpNSUNaVmFUenpacEo2UHVUX2VBSTlTZ0RqbGZOOW5nT1V4cnVaU2t4cFFXNk0tRGI?oc=5",
     "summary": "",
-    "source": "The National",
+    "source": "Al Jazeera",
     "section": "wars",
     "tier": "main",
     "image": "",
-    "published": "2026-12-22T03:19:24+00:00",
-    "age_hours": 16.8,
+    "published": "2026-12-22T05:04:18+00:00",
+    "age_hours": 16.0,
     "score": 7,
     "rank": 7
    }
   ],
   "also": [
    {
-    "title": "Trump confirms deal to sell historic building near White House to his library foundation",
-    "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-    "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
+    "title": "PM 'wrong' to focus on Lords but not set out defence funding, says Badenoch",
+    "link": "https://www.bbc.co.uk/news/articles/cjr44xq451gwo?at_medium=RSS&at_campaign=rss",
+    "summary": "She says the PM's plan proposes abolishing the Lords but does not explain how defence spending would increase.",
     "source": "BBC News",
-    "section": "world",
+    "section": "uk",
     "tier": "facts",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3cc5/live/256f4ca0-fe3c-11f1-956f-bf3173795f07.jpg",
-    "published": "2026-12-22T19:51:49+00:00",
-    "age_hours": 0.3,
-    "score": 6,
-    "rank": 9
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/644a/live/09823800-fe4a-11f1-b462-6bbda1ac84cb.jpg",
+    "published": "2026-12-22T20:27:10+00:00",
+    "age_hours": 0.6,
+    "score": 0,
+    "rank": 3
    },
    {
     "title": "Budget deadlock broken but Stormont ministers seek more time",
@@ -1373,10 +1373,23 @@
     "section": "uk",
     "tier": "facts",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/40bf/live/8663e9e0-fe36-11f1-857b-116d6e26972c.png",
-    "published": "2026-12-22T19:40:10+00:00",
-    "age_hours": 0.4,
+    "published": "2026-12-22T20:20:50+00:00",
+    "age_hours": 0.7,
     "score": 0,
     "rank": 3
+   },
+   {
+    "title": "Trump confirms deal to sell historic building near White House to his library foundation",
+    "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+    "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
+    "source": "BBC News",
+    "section": "world",
+    "tier": "facts",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1efe/live/892d88d0-fe44-11f1-a1c3-f32b9e31c188.jpg",
+    "published": "2026-12-22T19:51:49+00:00",
+    "age_hours": 1.2,
+    "score": 6,
+    "rank": 9
    },
    {
     "title": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
@@ -1387,9 +1400,9 @@
     "tier": "facts",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0379/live/7e70a9b0-fe1f-11f1-8a12-ff4890b186c7.jpg",
     "published": "2026-12-22T18:05:19+00:00",
-    "age_hours": 2.0,
+    "age_hours": 3.0,
     "score": 0,
-    "rank": 3
+    "rank": 2
    },
    {
     "title": "Six members of Maradona's medical team guilty of contributing to his death",
@@ -1400,9 +1413,9 @@
     "tier": "facts",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/22ed/live/eb7958d0-fe16-11f1-946f-6352b676968a.jpg",
     "published": "2026-12-22T17:58:06+00:00",
-    "age_hours": 2.1,
+    "age_hours": 3.1,
     "score": 0,
-    "rank": 3
+    "rank": 2
    },
    {
     "title": "Reform councillor charged over election papers",
@@ -1413,9 +1426,9 @@
     "tier": "facts",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e392/live/855fdc40-be4c-11f1-a73b-295bdc9b9b7f.jpg",
     "published": "2026-12-22T17:44:27+00:00",
-    "age_hours": 2.4,
+    "age_hours": 3.3,
     "score": 0,
-    "rank": 3
+    "rank": 2
    },
    {
     "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
@@ -1426,9 +1439,9 @@
     "tier": "facts",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/584a/live/4acc3850-fde2-11f1-b2ba-512104b4ad08.jpg",
     "published": "2026-12-22T17:38:10+00:00",
-    "age_hours": 2.5,
+    "age_hours": 3.4,
     "score": 2,
-    "rank": 5
+    "rank": 4
    },
    {
     "title": "Burnham says men and boys need to call out abuse after Joanne Young case",
@@ -1439,20 +1452,7 @@
     "tier": "facts",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e74d/live/d254d580-fde1-11f1-b2ba-512104b4ad08.png",
     "published": "2026-12-22T17:29:00+00:00",
-    "age_hours": 2.6,
-    "score": 0,
-    "rank": 3
-   },
-   {
-    "title": "Protests over council's asylum housing vote",
-    "link": "https://www.bbc.co.uk/news/articles/cm5yy32d6xe9o?at_medium=RSS&at_campaign=rss",
-    "summary": "Councillors in West Northamptonshire vote to demand no more asylum seekers in rented houses.",
-    "source": "BBC News",
-    "section": "uk",
-    "tier": "facts",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eb3c/live/8f83d7c0-fde0-11f1-857b-116d6e26972c.jpg",
-    "published": "2026-12-22T16:59:29+00:00",
-    "age_hours": 3.1,
+    "age_hours": 3.6,
     "score": 0,
     "rank": 2
    }
@@ -1462,32 +1462,32 @@
   {
    "text": "The New York Times wrote another article trying to disparage my many Victories like Greenland, which is effectively a purchase for ZERO Dollars instead of the 10 Trillion Dollars which some say it’s worth or, Venezuela, which was a Complete and Total Victory,…",
    "link": "https://www.trumpstruth.org/statuses/44039",
-   "age_hours": 2.6
+   "age_hours": 3.6
   },
   {
    "text": "A Contract has just been signed by the Trump Library/Museum for the purchase of the Red Cross Building directly adjacent to the White House. Much like the White House itself, which was in very poor condition when I arrived, 23 months ago, and has now been…",
    "link": "https://www.trumpstruth.org/statuses/44038",
-   "age_hours": 3.4
+   "age_hours": 4.3
   },
   {
    "text": "Witness Bombshell: Political bias kept spy agencies from giving intel on China meddling to Trump: https:// justthenews.com/accountability /watchdogs/witness-bombshell-political-bias-kept-spy-agencies-giving-trump-china",
    "link": "https://www.trumpstruth.org/statuses/44037",
-   "age_hours": 6.7
+   "age_hours": 7.7
   },
   {
    "text": "The Corinthian Column top being hoisted into position at the new White House Ballroom. Very exciting! President DONALD J. TRUMP",
    "link": "https://www.trumpstruth.org/statuses/44036",
-   "age_hours": 21.7
+   "age_hours": 22.6
   },
   {
    "text": "We’re about to win the war with Iran, and the Democrats want to stop all military funding. How does that work??? President DONALD J. TRUMP",
    "link": "https://www.trumpstruth.org/statuses/44031",
-   "age_hours": 27.6
+   "age_hours": 28.6
   },
   {
    "text": "Iran is losing badly and desperate to surrender, or make a deal, and the Democrats have just given them a “Hope Certificate” by, incredibly, blocking the annual Defense Authorization Bill. This move will cost us time and lives. But have no fear. We will WIN…",
    "link": "https://www.trumpstruth.org/statuses/44030",
-   "age_hours": 29.6
+   "age_hours": 30.6
   }
  ],
  "live": {
