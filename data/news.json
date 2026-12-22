@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T08:39:56.682682+00:00",
+ "updated": "2026-12-22T09:36:00.845007+00:00",
  "sections": {
   "uk": [
    {
@@ -11,7 +11,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-21T14:24:00+00:00",
-    "age_hours": 18.3,
+    "age_hours": 19.2,
     "score": 11,
     "rank": 11
    },
@@ -24,9 +24,9 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/68975940/origin.png",
     "published": "2026-12-22T06:00:02+00:00",
-    "age_hours": 2.7,
+    "age_hours": 3.6,
     "score": 6,
-    "rank": 9
+    "rank": 8
    },
    {
     "title": "Reform UK pledges to ban visas from five countries as Nigel Farage warns of 'migrant crime emergency'",
@@ -37,7 +37,7 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/68972927/origin.jpg",
     "published": "2026-12-21T04:36:38+00:00",
-    "age_hours": 28.1,
+    "age_hours": 29.0,
     "score": 10,
     "rank": 8
    },
@@ -50,7 +50,7 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/68978649/origin.png",
     "published": "2026-12-22T03:50:19+00:00",
-    "age_hours": 4.8,
+    "age_hours": 5.8,
     "score": 5,
     "rank": 7
    },
@@ -63,7 +63,7 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/68975210/origin.png",
     "published": "2026-12-21T18:00:02+00:00",
-    "age_hours": 14.7,
+    "age_hours": 15.6,
     "score": 6,
     "rank": 7
    },
@@ -76,9 +76,9 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-21T17:34:00+00:00",
-    "age_hours": 15.1,
+    "age_hours": 16.0,
     "score": 6,
-    "rank": 7
+    "rank": 6
    },
    {
     "title": "Donald Trump bans Palestine Action activists from visiting US",
@@ -89,9 +89,9 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/68975269/origin.jpg",
     "published": "2026-12-21T17:01:44+00:00",
-    "age_hours": 15.6,
+    "age_hours": 16.6,
     "score": 6,
-    "rank": 7
+    "rank": 6
    },
    {
     "title": "Trump to ban Palestine Action protesters from the US",
@@ -102,12 +102,25 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-21T15:14:00+00:00",
-    "age_hours": 17.4,
+    "age_hours": 18.4,
     "score": 6,
     "rank": 6
    },
    {
-    "title": "Council that issued flag ban after thousands of Union Jacks appeared posts photo of pro-Gaza banners",
+    "title": "Rubio’s White House hopes rest on toppling Cuba before time runs out",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRFV0b2F3SUpEeXJ3ZTB4QTJEbUZXeGhWYjhGdjlRbG1DcXZIVGEwazlHR091MVNydkdBaXJ3ZzhuaXBVUEFsckdoeTh2MHBLenRNSzJQXzFjNGU0Uy10eFduM09IY281cG1FdXdWTVFqdUR2N01tMy10WlJqMENLag?oc=5",
+    "summary": "",
+    "source": "The Telegraph",
+    "section": "uk",
+    "tier": "main",
+    "image": "",
+    "published": "2026-12-21T10:33:00+00:00",
+    "age_hours": 23.1,
+    "score": 6,
+    "rank": 6
+   },
+   {
+    "title": "Council behind court ban on thousands of Union flags proudly posts photo of pro-Gaza banners",
     "link": "https://www.gbnews.com/news/flag-row-birmingham-city-council-pro-gaza-banners",
     "summary": "A council that banned British flags on lampposts has sparked fury after posting a social media photo that shows Palestinian flags flying on a bridge. Birmingham City Council last month secured a High Court injunction barring the attachment of unauthorised…",
     "source": "GB News",
@@ -115,7 +128,7 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/68979159/origin.png",
     "published": "2026-12-22T08:19:50+00:00",
-    "age_hours": 0.3,
+    "age_hours": 1.3,
     "score": 2,
     "rank": 5
    },
@@ -128,46 +141,7 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/61778704/origin.jpg",
     "published": "2026-12-22T07:53:27+00:00",
-    "age_hours": 0.8,
-    "score": 2,
-    "rank": 5
-   },
-   {
-    "title": "Ancient mosaic unearthed at school where Aristotle is believed to have taught Alexander the Great",
-    "link": "https://www.gbnews.com/science/archaeology-breakthrough-ancient-mosaic-greek-school-aristotle-taught-alexander-the-great",
-    "summary": "An ancient mosaic has been found at a school where Aristotle is believed to have taught Alexander the Great. An excavation at the Royal Gymnasium of Mieza, near the village of Naousa revealed an \"impressive\" 150-square-metre mosaic, the Greek Ministry of…",
-    "source": "GB News",
-    "section": "uk",
-    "tier": "main",
-    "image": "https://assets.rbl.ms/68979058/origin.jpg",
-    "published": "2026-12-22T06:05:58+00:00",
-    "age_hours": 2.6,
-    "score": 2,
-    "rank": 5
-   },
-   {
-    "title": "Britain after dark: horrifying stat revealed by GB News Poll of the Year",
-    "link": "https://www.gbnews.com/news/britain-crime-stat-revealed-gb-news-poll-of-the-year",
-    "summary": "Fear of violent crime is now so great across Britain that nearly one in three people won't go out alone after dark, according to a GB News mega poll. We surveyed People's Channel members and asked them 25 questions about the state of the nation. More than…",
-    "source": "GB News",
-    "section": "uk",
-    "tier": "main",
-    "image": "https://assets.rbl.ms/68976520/origin.png",
-    "published": "2026-12-22T06:00:02+00:00",
-    "age_hours": 2.7,
-    "score": 2,
-    "rank": 5
-   },
-   {
-    "title": "'Teacher of the Year' sacked for 'unhealthy relationship' with Year 10 pupil is awarded £84k payout over unfair dismissal",
-    "link": "https://www.gbnews.com/news/berkshire-news-teacher-sacked-unhealthy-relationship-year-10-pupil-awarded-84k-payout",
-    "summary": "A man who won \"Teacher of the Year\" has been awarded an £85,000 payout after he was fired over an alleged inappropriate relationship with a pupil. Jonathan Roberts, 39, faced allegations that he had an \"unhealthy\" relationship with a student who suffered from…",
-    "source": "GB News",
-    "section": "uk",
-    "tier": "main",
-    "image": "https://assets.rbl.ms/68978864/origin.png",
-    "published": "2026-12-22T05:49:39+00:00",
-    "age_hours": 2.8,
+    "age_hours": 1.7,
     "score": 2,
     "rank": 5
    },
@@ -180,9 +154,35 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/68977647/origin.png",
     "published": "2026-12-22T02:26:37+00:00",
-    "age_hours": 6.2,
+    "age_hours": 7.2,
     "score": 3,
     "rank": 5
+   },
+   {
+    "title": "Pilot refuses to fly nine illegal migrants from Canary Islands to mainland Spain as he 'does not want to contribute to human trafficking'",
+    "link": "https://www.gbnews.com/news/world/migrant-crisis-pilot-refuses-fly-nine-illegal-migrants-canary-islands-mainland-spain",
+    "summary": "A pilot has refused to fly illegal migrants to mainland Spain, despite their deportation being authorised. The Vueling employee argued that carrying the undocumented passengers would make him \"complicit in people trafficking\". The incident took place on…",
+    "source": "GB News",
+    "section": "uk",
+    "tier": "main",
+    "image": "https://www.gbnews.com/media-library/vueling-jet.jpg?id=61414854&width=980",
+    "published": "2026-12-21T15:19:53+00:00",
+    "age_hours": 18.3,
+    "score": 5,
+    "rank": 5
+   },
+   {
+    "title": "Ancient mosaic unearthed at school where Aristotle is believed to have taught Alexander the Great",
+    "link": "https://www.gbnews.com/science/archaeology-breakthrough-ancient-mosaic-greek-school-aristotle-taught-alexander-the-great",
+    "summary": "An ancient mosaic has been found at a school where Aristotle is believed to have taught Alexander the Great. An excavation at the Royal Gymnasium of Mieza, near the village of Naousa revealed an \"impressive\" 150-square-metre mosaic, the Greek Ministry of…",
+    "source": "GB News",
+    "section": "uk",
+    "tier": "main",
+    "image": "https://assets.rbl.ms/68979058/origin.jpg",
+    "published": "2026-12-22T06:05:58+00:00",
+    "age_hours": 3.5,
+    "score": 2,
+    "rank": 4
    }
   ],
   "us": [
@@ -195,7 +195,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/MARCO-RUBIO-VENEZUELA-FOX-NEWS.png?ve=1&tl=1",
     "published": "2026-12-22T03:05:04-05:00",
-    "age_hours": 0.6,
+    "age_hours": 1.5,
     "score": 7,
     "rank": 10
    },
@@ -208,9 +208,22 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/06/931/523/ap25161760019212.jpg?ve=1&tl=1",
     "published": "2026-12-21T16:35:01-05:00",
-    "age_hours": 11.1,
+    "age_hours": 12.0,
     "score": 9,
     "rank": 10
+   },
+   {
+    "title": "How an ex-quarterback went from Trump’s body man to 2028 Maga heir",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPM2Y4Sm0wTm5rbXRHU1JOa3RPb05VZ0JsV0t1R3RGUmJWSmlxbkg1LWNtb3htRThwYmxXUjd2My04d3NnSmwwb0ZrU3BTLTE0R3JtVlBDUG9wNlgyY2F5eVFVdkxubVBOMHpIeHlmSVF1cGZ0R2NUeVhNTV85MnRTVF9zUGc0MUpaSGNpdW1JZlJiSTNPWFowN0lLODBlbFlTcW83VzJ2Q3ppV0E?oc=5",
+    "summary": "",
+    "source": "The Telegraph",
+    "section": "us",
+    "tier": "main",
+    "image": "",
+    "published": "2026-12-22T07:30:00+00:00",
+    "age_hours": 2.1,
+    "score": 6,
+    "rank": 9
    },
    {
     "title": "Vance wins Turning Point USA AmericaFest 2028 straw poll, but another name surges since last year",
@@ -221,20 +234,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/vance-turning-point-usa-americafest-1.jpg?ve=1&tl=1",
     "published": "2026-12-21T14:18:52-05:00",
-    "age_hours": 13.4,
-    "score": 8,
-    "rank": 9
-   },
-   {
-    "title": "Trump admin proposal would pay parents $9K to stay home under Vance-backed rule for married couples",
-    "link": "https://nypost.com/2026/12/21/us-news/trump-admin-will-pay-parents-9k-to-stay-home-under-vance-backed-rule-for-married-couples/",
-    "summary": "Democrats previously attempted to subsidize childcare costs, including by attaching plans to massive COVID-19-era relief bills.",
-    "source": "NY Post",
-    "section": "us",
-    "tier": "main",
-    "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fnewspress-collage-t0gxhbkb2-1797872469785.jpg?quality%3D90%26strip%3Dall%261797854522",
-    "published": "2026-12-21T11:48:20-05:00",
-    "age_hours": 15.9,
+    "age_hours": 14.3,
     "score": 8,
     "rank": 9
    },
@@ -247,7 +247,7 @@
     "tier": "main",
     "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F152836483.jpg?quality%3D90%26strip%3Dall",
     "published": "2026-12-21T16:56:43-05:00",
-    "age_hours": 10.7,
+    "age_hours": 11.7,
     "score": 7,
     "rank": 8
    },
@@ -260,7 +260,7 @@
     "tier": "main",
     "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F2026-trenton-governor-mikie-sherrill-152847518.jpg?quality%3D90%26strip%3Dall",
     "published": "2026-12-21T16:29:01-05:00",
-    "age_hours": 11.2,
+    "age_hours": 12.1,
     "score": 7,
     "rank": 8
    },
@@ -273,8 +273,21 @@
     "tier": "main",
     "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F152841573.jpg?quality%3D90%26strip%3Dall",
     "published": "2026-12-21T15:30:04-05:00",
-    "age_hours": 12.2,
+    "age_hours": 13.1,
     "score": 7,
+    "rank": 8
+   },
+   {
+    "title": "Trump admin proposal would pay parents $9K to stay home under Vance-backed rule for married couples",
+    "link": "https://nypost.com/2026/12/21/us-news/trump-admin-will-pay-parents-9k-to-stay-home-under-vance-backed-rule-for-married-couples/",
+    "summary": "Democrats previously attempted to subsidize childcare costs, including by attaching plans to massive COVID-19-era relief bills.",
+    "source": "NY Post",
+    "section": "us",
+    "tier": "main",
+    "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fnewspress-collage-t0gxhbkb2-1797872469785.jpg?quality%3D90%26strip%3Dall%261797854522",
+    "published": "2026-12-21T11:48:20-05:00",
+    "age_hours": 16.8,
+    "score": 8,
     "rank": 8
    },
    {
@@ -286,7 +299,7 @@
     "tier": "main",
     "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fvance-rubio-desantis-tpusa.jpg?quality%3D90%26strip%3Dall",
     "published": "2026-12-21T06:48:22-05:00",
-    "age_hours": 20.9,
+    "age_hours": 21.8,
     "score": 8,
     "rank": 8
    },
@@ -299,7 +312,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/09/1200/675/new-york-city-mayor-zohran-mamdani.jpg?ve=1&tl=1",
     "published": "2026-12-21T17:09:13-05:00",
-    "age_hours": 10.5,
+    "age_hours": 11.4,
     "score": 6,
     "rank": 7
    },
@@ -312,7 +325,7 @@
     "tier": "main",
     "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fnewspress-collage-g5i7wpndz-1797879762812.jpg?quality%3D90%26strip%3Dall%261797861806",
     "published": "2026-12-21T15:24:34-05:00",
-    "age_hours": 12.3,
+    "age_hours": 13.2,
     "score": 6,
     "rank": 7
    },
@@ -325,7 +338,7 @@
     "tier": "main",
     "image": "https://dw-wp-production.imgix.net/2026/12/bs-jpeg-.jpeg",
     "published": "2026-12-21T16:00:59+00:00",
-    "age_hours": 16.6,
+    "age_hours": 17.6,
     "score": 6,
     "rank": 6
    },
@@ -338,7 +351,7 @@
     "tier": "main",
     "image": "https://dw-wp-production.imgix.net/2026/12/GettyImages-2258844307-scaled.jpg",
     "published": "2026-12-21T13:34:30+00:00",
-    "age_hours": 19.1,
+    "age_hours": 20.0,
     "score": 6,
     "rank": 6
    },
@@ -351,20 +364,7 @@
     "tier": "main",
     "image": "https://dw-wp-production.imgix.net/2025/10/Elon-Musk.jpg",
     "published": "2026-12-21T13:29:02+00:00",
-    "age_hours": 19.2,
-    "score": 6,
-    "rank": 6
-   },
-   {
-    "title": "Rubio’s White House hopes rest on toppling Cuba before time runs out",
-    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRFV0b2F3SUpEeXJ3ZTB4QTJEbUZXeGhWYjhGdjlRbG1DcXZIVGEwazlHR091MVNydkdBaXJ3ZzhuaXBVUEFsckdoeTh2MHBLenRNSzJQXzFjNGU0Uy10eFduM09IY281cG1FdXdWTVFqdUR2N01tMy10WlJqMENLag?oc=5",
-    "summary": "",
-    "source": "The Telegraph",
-    "section": "us",
-    "tier": "main",
-    "image": "",
-    "published": "2026-12-21T10:33:00+00:00",
-    "age_hours": 22.1,
+    "age_hours": 20.1,
     "score": 6,
     "rank": 6
    }
@@ -379,7 +379,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2024/11/931/523/mike-huckabee-donald-trump.jpg?ve=1&tl=1",
     "published": "2026-12-20T06:59:56-05:00",
-    "age_hours": 44.7,
+    "age_hours": 45.6,
     "score": 10,
     "rank": 8
    },
@@ -392,7 +392,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/bessent-iran-trucks.jpg?ve=1&tl=1",
     "published": "2026-12-21T17:03:14-05:00",
-    "age_hours": 10.6,
+    "age_hours": 11.5,
     "score": 6,
     "rank": 7
    },
@@ -405,9 +405,9 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/1200/675/netanyahu-trump-eisenkot-split.jpg?ve=1&tl=1",
     "published": "2026-12-21T12:27:21-05:00",
-    "age_hours": 15.2,
+    "age_hours": 16.1,
     "score": 6,
-    "rank": 7
+    "rank": 6
    },
    {
     "title": "Pope welcomes Christmas ceasefire in Ukraine, Cuba prisoner release in pre-holiday address",
@@ -418,7 +418,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/524/pope-vatican-speech-sunday.jpg?ve=1&tl=1",
     "published": "2026-12-20T11:11:40-05:00",
-    "age_hours": 40.5,
+    "age_hours": 41.4,
     "score": 7,
     "rank": 5
    },
@@ -431,7 +431,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/06/1200/675/tehran-skyline.jpg?ve=1&tl=1",
     "published": "2026-12-21T19:27:07-05:00",
-    "age_hours": 8.2,
+    "age_hours": 9.1,
     "score": 3,
     "rank": 4
    },
@@ -444,7 +444,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/03/1200/675/kuwait-iran-us-air-force-jets.jpg?ve=1&tl=1",
     "published": "2026-12-21T19:18:08-05:00",
-    "age_hours": 8.4,
+    "age_hours": 9.3,
     "score": 2,
     "rank": 3
    },
@@ -457,7 +457,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/07/931/523/bibi.jpg?ve=1&tl=1",
     "published": "2026-12-21T17:14:44-05:00",
-    "age_hours": 10.4,
+    "age_hours": 11.4,
     "score": 2,
     "rank": 3
    },
@@ -470,7 +470,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2024/06/931/523/Iraq-3.png?ve=1&tl=1",
     "published": "2026-12-21T15:25:51-05:00",
-    "age_hours": 12.2,
+    "age_hours": 13.2,
     "score": 2,
     "rank": 3
    },
@@ -483,7 +483,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/berlin-christmas-market-roten-rathaus-1.jpg?ve=1&tl=1",
     "published": "2026-12-21T13:07:29-05:00",
-    "age_hours": 14.5,
+    "age_hours": 15.5,
     "score": 2,
     "rank": 3
    },
@@ -496,7 +496,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/hezbollah-beirut-protest.jpg?ve=1&tl=1",
     "published": "2026-12-20T22:08:48-05:00",
-    "age_hours": 29.5,
+    "age_hours": 30.5,
     "score": 2,
     "rank": 0
    },
@@ -509,7 +509,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/uss-carl-m.-levin.jpg?ve=1&tl=1",
     "published": "2026-12-20T20:51:23-05:00",
-    "age_hours": 30.8,
+    "age_hours": 31.7,
     "score": 2,
     "rank": 0
    },
@@ -522,7 +522,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/09/1200/675/hormuz-irgc-navy-iran.jpg?ve=1&tl=1",
     "published": "2026-12-20T19:35:48-05:00",
-    "age_hours": 32.1,
+    "age_hours": 33.0,
     "score": 2,
     "rank": 0
    },
@@ -535,7 +535,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/02/1200/675/iran-bombing.jpg?ve=1&tl=1",
     "published": "2026-12-20T18:02:03-05:00",
-    "age_hours": 33.6,
+    "age_hours": 34.6,
     "score": 2,
     "rank": 0
    }
@@ -550,7 +550,7 @@
     "tier": "main",
     "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/31/273198_w_550_367.jpg?v=20261221151021",
     "published": "2026-12-21T13:42:56-05:00",
-    "age_hours": 14.0,
+    "age_hours": 14.9,
     "score": 10,
     "rank": 11
    },
@@ -563,7 +563,7 @@
     "tier": "main",
     "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/31/273197_w_550_399_583_339.jpg?v=20261221131414",
     "published": "2026-12-21T13:13:10-05:00",
-    "age_hours": 14.4,
+    "age_hours": 15.4,
     "score": 9,
     "rank": 10
    },
@@ -576,7 +576,7 @@
     "tier": "main",
     "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273209_w_550_367.jpg?v=20261221193508",
     "published": "2026-12-21T19:28:28-05:00",
-    "age_hours": 8.2,
+    "age_hours": 9.1,
     "score": 7,
     "rank": 8
    },
@@ -589,7 +589,7 @@
     "tier": "main",
     "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/31/273193_w_550_367_562_219.jpg?v=20261220120142",
     "published": "2026-12-20T11:56:00-05:00",
-    "age_hours": 39.7,
+    "age_hours": 40.7,
     "score": 10,
     "rank": 8
    },
@@ -614,7 +614,7 @@
     "tier": "main",
     "image": "https://media.swncdn.com/via/images/2023/11/07/33429/33429-gettyimages-mark-newman_source_file.jpg",
     "published": "2026-12-22T02:10:00-05:00",
-    "age_hours": 1.5,
+    "age_hours": 2.4,
     "score": 4,
     "rank": 7
    },
@@ -627,7 +627,7 @@
     "tier": "main",
     "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/31/273169_w_550_314.jpg?v=20261221150901",
     "published": "2026-12-21T15:03:24-05:00",
-    "age_hours": 12.6,
+    "age_hours": 13.5,
     "score": 6,
     "rank": 7
    },
@@ -640,7 +640,7 @@
     "tier": "main",
     "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/31/273199_w_550_335.jpg?v=20261221143303",
     "published": "2026-12-21T14:32:31-05:00",
-    "age_hours": 13.1,
+    "age_hours": 14.1,
     "score": 6,
     "rank": 7
    },
@@ -653,7 +653,7 @@
     "tier": "main",
     "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/31/273176_w_550_367_706_249.jpg?v=20261221115102",
     "published": "2026-12-21T11:41:45-05:00",
-    "age_hours": 16.0,
+    "age_hours": 16.9,
     "score": 7,
     "rank": 7
    },
@@ -666,7 +666,7 @@
     "tier": "main",
     "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273203_w_550_366_787_257.jpg?v=20261221165946",
     "published": "2026-12-21T16:57:31-05:00",
-    "age_hours": 10.7,
+    "age_hours": 11.6,
     "score": 5,
     "rank": 6
    },
@@ -703,9 +703,9 @@
     "tier": "main",
     "image": "https://i.swncdn.com/media/950w/via/5949-gettyimages-studio-annika.jpg",
     "published": "2026-12-21T12:05:00-05:00",
-    "age_hours": 15.6,
+    "age_hours": 16.5,
     "score": 2,
-    "rank": 3
+    "rank": 2
    },
    {
     "title": "Finding a Place to Belong When You Can’t Be Home for Christmas",
@@ -716,12 +716,25 @@
     "tier": "main",
     "image": "https://i.swncdn.com/media/950w/via/17336-gettyimages-zinkevych.jpg",
     "published": "2026-12-21T12:03:00-05:00",
-    "age_hours": 15.6,
+    "age_hours": 16.6,
     "score": 2,
-    "rank": 3
+    "rank": 2
    }
   ],
   "video": [
+   {
+    "title": "'Not a penny more!' Robert Jenrick DEMANDS BBC cut Huw Edwards' pension BLASTING TV tax | GB News",
+    "link": "https://www.youtube.com/watch?v=xr-Q2rRQHvk",
+    "summary": "Robert Jenrick has demanded the BBC cut Huw Edwards' pension, insisting the former newsreader should receive 'not a penny more'. Speaking to GB News Breakfast, the Reform UK Treasury spokesman defended his decision to project images of Edwards onto…",
+    "source": "GB News",
+    "section": "video",
+    "tier": "main",
+    "image": "https://i1.ytimg.com/vi/xr-Q2rRQHvk/hqdefault.jpg",
+    "published": "2026-12-22T09:02:31+00:00",
+    "age_hours": 0.6,
+    "score": 7,
+    "rank": 7
+   },
    {
     "title": "Brits react to Reform UK visa BAN from 5 countries to stop CRIMINAL migrants flooding Britain",
     "link": "https://www.youtube.com/watch?v=Bk6vTGFKPM8",
@@ -731,20 +744,20 @@
     "tier": "main",
     "image": "https://i3.ytimg.com/vi/Bk6vTGFKPM8/hqdefault.jpg",
     "published": "2026-12-22T08:26:45+00:00",
-    "age_hours": 0.2,
+    "age_hours": 1.2,
     "score": 8,
     "rank": 8
    },
    {
-    "title": "WATCH: President Trump BLOCKS radical pro-Palestine activists from US visas | GB News",
+    "title": "Trump’s major move: Radical activists BANNED from entering the US | GB News",
     "link": "https://www.youtube.com/watch?v=NKPCZvSD0FI",
-    "summary": "‘They have to be stopped…this kind of thing causes immense social harm.’ Dr Simon Allington weighs in on President Trump blocking four Palestine Action protestors from entering the US. #trump #statedepartment #usa For more content go to https://www.gbnews.com…",
+    "summary": "President Trump has blocked Palestine Action members from entering the US following their recent criminal convictions. This video examines the decision to deny visas to four individuals involved in the 2024 incident at an Elbit Systems factory. We look at the…",
     "source": "GB News",
     "section": "video",
     "tier": "main",
     "image": "https://i3.ytimg.com/vi/NKPCZvSD0FI/hqdefault.jpg",
     "published": "2026-12-22T06:00:00+00:00",
-    "age_hours": 2.7,
+    "age_hours": 3.6,
     "score": 6,
     "rank": 6
    },
@@ -757,7 +770,7 @@
     "tier": "main",
     "image": "https://i2.ytimg.com/vi/UHxjEKi4iBc/hqdefault.jpg",
     "published": "2026-12-21T23:00:15+00:00",
-    "age_hours": 9.7,
+    "age_hours": 10.6,
     "score": 7,
     "rank": 7
    },
@@ -770,7 +783,7 @@
     "tier": "main",
     "image": "https://i2.ytimg.com/vi/9H7CTbUsrAQ/hqdefault.jpg",
     "published": "2026-12-21T20:39:52+00:00",
-    "age_hours": 12.0,
+    "age_hours": 12.9,
     "score": 6,
     "rank": 6
    },
@@ -783,7 +796,7 @@
     "tier": "main",
     "image": "https://i4.ytimg.com/vi/kZ9I-2FYwxQ/hqdefault.jpg",
     "published": "2026-12-21T20:31:12+00:00",
-    "age_hours": 12.1,
+    "age_hours": 13.1,
     "score": 6,
     "rank": 6
    },
@@ -796,7 +809,7 @@
     "tier": "main",
     "image": "https://i2.ytimg.com/vi/U-TruMXCGD4/hqdefault.jpg",
     "published": "2026-12-21T20:13:43+00:00",
-    "age_hours": 12.4,
+    "age_hours": 13.4,
     "score": 6,
     "rank": 6
    },
@@ -809,7 +822,7 @@
     "tier": "main",
     "image": "https://i3.ytimg.com/vi/Nkj9UIEVzw4/hqdefault.jpg",
     "published": "2026-12-19T22:56:38+00:00",
-    "age_hours": 57.7,
+    "age_hours": 58.7,
     "score": 3,
     "rank": 3
    },
@@ -822,7 +835,7 @@
     "tier": "main",
     "image": "https://i4.ytimg.com/vi/_KoCyfojmNQ/hqdefault.jpg",
     "published": "2026-12-19T08:00:32+00:00",
-    "age_hours": 72.7,
+    "age_hours": 73.6,
     "score": 7,
     "rank": 7
    },
@@ -835,7 +848,7 @@
     "tier": "main",
     "image": "https://i2.ytimg.com/vi/595kXDNdgWI/hqdefault.jpg",
     "published": "2026-12-18T17:00:25+00:00",
-    "age_hours": 87.7,
+    "age_hours": 88.6,
     "score": 8,
     "rank": 8
    },
@@ -848,7 +861,7 @@
     "tier": "main",
     "image": "https://i4.ytimg.com/vi/sI3mgBMSCSU/hqdefault.jpg",
     "published": "2026-12-18T17:00:08+00:00",
-    "age_hours": 87.7,
+    "age_hours": 88.6,
     "score": 8,
     "rank": 8
    },
@@ -861,7 +874,7 @@
     "tier": "main",
     "image": "https://i4.ytimg.com/vi/7foYvCN28E8/hqdefault.jpg",
     "published": "2026-12-17T16:32:48+00:00",
-    "age_hours": 112.1,
+    "age_hours": 113.1,
     "score": 6,
     "rank": 6
    },
@@ -874,7 +887,7 @@
     "tier": "main",
     "image": "https://i2.ytimg.com/vi/aRl94A3-7Qg/hqdefault.jpg",
     "published": "2026-12-16T13:16:42+00:00",
-    "age_hours": 139.4,
+    "age_hours": 140.3,
     "score": 7,
     "rank": 7
    },
@@ -887,7 +900,7 @@
     "tier": "main",
     "image": "https://i4.ytimg.com/vi/gl1tyOPjyeA/hqdefault.jpg",
     "published": "2026-12-16T11:30:45+00:00",
-    "age_hours": 141.2,
+    "age_hours": 142.1,
     "score": 7,
     "rank": 7
    },
@@ -900,7 +913,7 @@
     "tier": "main",
     "image": "https://i2.ytimg.com/vi/Yb9OYc7eWts/hqdefault.jpg",
     "published": "2026-12-16T02:22:20+00:00",
-    "age_hours": 150.3,
+    "age_hours": 151.2,
     "score": 7,
     "rank": 7
    },
@@ -913,7 +926,7 @@
     "tier": "main",
     "image": "https://i1.ytimg.com/vi/p56UeDrYBKo/hqdefault.jpg",
     "published": "2026-12-15T23:22:20+00:00",
-    "age_hours": 153.3,
+    "age_hours": 154.2,
     "score": 6,
     "rank": 6
    },
@@ -926,7 +939,7 @@
     "tier": "main",
     "image": "https://i2.ytimg.com/vi/eAY7XDBi7nM/hqdefault.jpg",
     "published": "2026-12-15T17:18:35+00:00",
-    "age_hours": 159.4,
+    "age_hours": 160.3,
     "score": 9,
     "rank": 9
    },
@@ -939,7 +952,7 @@
     "tier": "main",
     "image": "https://i2.ytimg.com/vi/udDSH1YHdIw/hqdefault.jpg",
     "published": "2026-12-14T23:00:37+00:00",
-    "age_hours": 177.7,
+    "age_hours": 178.6,
     "score": 7,
     "rank": 7
    },
@@ -952,7 +965,7 @@
     "tier": "main",
     "image": "https://i3.ytimg.com/vi/6QxJEykab3c/hqdefault.jpg",
     "published": "2026-12-10T01:59:29+00:00",
-    "age_hours": 294.7,
+    "age_hours": 295.6,
     "score": 6,
     "rank": 6
    },
@@ -965,7 +978,7 @@
     "tier": "main",
     "image": "https://i3.ytimg.com/vi/zJYtCH1qdIw/hqdefault.jpg",
     "published": "2026-12-09T17:59:17+00:00",
-    "age_hours": 302.7,
+    "age_hours": 303.6,
     "score": 10,
     "rank": 10
    }
@@ -980,7 +993,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-22T08:08:00+00:00",
-    "age_hours": 0.5,
+    "age_hours": 1.5,
     "score": 7,
     "rank": 7
    },
@@ -993,7 +1006,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-20T19:53:16+00:00",
-    "age_hours": 36.8,
+    "age_hours": 37.7,
     "score": 2,
     "rank": 2
    },
@@ -1006,7 +1019,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-20T00:14:55+00:00",
-    "age_hours": 56.4,
+    "age_hours": 57.4,
     "score": 7,
     "rank": 7
    },
@@ -1019,7 +1032,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-19T22:00:00+00:00",
-    "age_hours": 58.7,
+    "age_hours": 59.6,
     "score": 5,
     "rank": 5
    },
@@ -1032,7 +1045,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-17T09:30:00+00:00",
-    "age_hours": 119.2,
+    "age_hours": 120.1,
     "score": 5,
     "rank": 5
    },
@@ -1045,7 +1058,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-17T09:15:35+00:00",
-    "age_hours": 119.4,
+    "age_hours": 120.3,
     "score": 2,
     "rank": 2
    },
@@ -1058,7 +1071,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-17T08:00:00+00:00",
-    "age_hours": 120.7,
+    "age_hours": 121.6,
     "score": 2,
     "rank": 2
    },
@@ -1071,7 +1084,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-17T07:02:00+00:00",
-    "age_hours": 121.6,
+    "age_hours": 122.6,
     "score": 2,
     "rank": 2
    },
@@ -1084,7 +1097,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-17T06:17:49+00:00",
-    "age_hours": 122.4,
+    "age_hours": 123.3,
     "score": 2,
     "rank": 2
    },
@@ -1097,7 +1110,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-17T02:32:54+00:00",
-    "age_hours": 126.1,
+    "age_hours": 127.1,
     "score": 2,
     "rank": 2
    },
@@ -1110,7 +1123,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-16T21:10:51+00:00",
-    "age_hours": 131.5,
+    "age_hours": 132.4,
     "score": 2,
     "rank": 2
    },
@@ -1123,7 +1136,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-16T20:05:32+00:00",
-    "age_hours": 132.6,
+    "age_hours": 133.5,
     "score": 2,
     "rank": 2
    },
@@ -1136,7 +1149,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-16T19:07:42+00:00",
-    "age_hours": 133.5,
+    "age_hours": 134.5,
     "score": 2,
     "rank": 2
    },
@@ -1149,7 +1162,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-16T18:43:35+00:00",
-    "age_hours": 133.9,
+    "age_hours": 134.9,
     "score": 3,
     "rank": 3
    }
@@ -1164,7 +1177,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-22T07:21:41+00:00",
-    "age_hours": 1.3,
+    "age_hours": 2.2,
     "score": 7,
     "rank": 7
    },
@@ -1177,7 +1190,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-22T06:49:53+00:00",
-    "age_hours": 1.8,
+    "age_hours": 2.8,
     "score": 7,
     "rank": 7
    },
@@ -1190,7 +1203,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-22T05:10:11+00:00",
-    "age_hours": 3.5,
+    "age_hours": 4.4,
     "score": 6,
     "rank": 6
    },
@@ -1203,7 +1216,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-22T05:04:18+00:00",
-    "age_hours": 3.6,
+    "age_hours": 4.5,
     "score": 7,
     "rank": 7
    },
@@ -1216,7 +1229,20 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-22T04:04:20+00:00",
-    "age_hours": 4.6,
+    "age_hours": 5.5,
+    "score": 6,
+    "rank": 6
+   },
+   {
+    "title": "From Iran war to Trump-Xi-Putin talks: How geopolitics shaped 2026 globally",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOLTNid2RJWW1UZHZtLUo3TU9yT0VxRjQ2WUk4VWJDNXpJcFEtWHE5U0VpWTRyUGRnbFZRVk82VUQ3Mmo2bFVwcno5amw0bVV4Xzd5N0U4ZkYwdkJ6bkozbU1zSEtPbnVUYjFKZmo3dlFRVlRNbS1raWItX2FrYm1xS3ZXOENCVDdjRVdyMlhuWmEzUmVBWUlsNnNiYnctdlhLMGV2QkFPUjJ2dVRjVWRxVXp0RF9OVWlhS09MVFlnVl8ySWNCWFhuY1pPNldjT09JYmY1djVR0gHbAUFVX3lxTFBRUWxEeGhRdEwzUXl2ZjZYYkNxQWs5SDBVaWRiV2ZPdjNZY09pV2ZEZ3EzMkh4ZGV4ZzdQbEVZQXpyNU1POVF1WnN5TWlJVGNVRXdrRzl3TU5UcVlJaHFUZjBlT2dQTmcwZzFBMm9OeEpHaVFpQTcwRHpyaXlwanV4THhVNzNOUDVxeFhzeXRDMjY0eDF2VTIzUHM3TVFRamU0TkczSGY2MDAxZTNQU1l3RDNjWFdIMi0tY2pJcGttRElwM2RmcTZsTkhPOTVMZTdGNTd1RE54XzQtaw?oc=5",
+    "summary": "",
+    "source": "Business Standard",
+    "section": "wars",
+    "tier": "main",
+    "image": "",
+    "published": "2026-12-22T03:35:00+00:00",
+    "age_hours": 6.0,
     "score": 6,
     "rank": 6
    },
@@ -1229,9 +1255,22 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-22T03:01:39+00:00",
-    "age_hours": 5.6,
+    "age_hours": 6.6,
     "score": 8,
     "rank": 8
+   },
+   {
+    "title": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE40U0VLcVQ5czQxeTN3R0lzSEhLZVNIaENSTnhhU1lMQ05ueWIyelZCdmRHeks1S1dkUmUyMXVCM0FzTVoyeVFXU01vdGh4Wjd4ZzYxQ3dSS3lMRFZCRzFDelZVdXpVLVVlUHg5WV91OWZ2UGhQY0k1cHpHSUp4VDTSAYQBQVVfeXFMTlhBZlh4MkJndDE2NFpVbzg2d2VGWng0LVZEcWRYR2Jvdkx1S1F0bFBISWxzUldteGwzZEhYTk01UWZTQ1E2WDh2QllITmlUQVowb0lCcDd2T2FqaXNuNTc1cnBRM3ZBVU9PUTZFdURIZWFobWlRTWNtOXQyZGJQRmM1Mzdp?oc=5",
+    "summary": "",
+    "source": "CNBC",
+    "section": "wars",
+    "tier": "main",
+    "image": "",
+    "published": "2026-12-22T02:40:00+00:00",
+    "age_hours": 6.9,
+    "score": 6,
+    "rank": 6
    },
    {
     "title": "A war without end as Trump backs Putin on Ukraine",
@@ -1242,7 +1281,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-22T01:10:53+00:00",
-    "age_hours": 7.5,
+    "age_hours": 8.4,
     "score": 7,
     "rank": 7
    },
@@ -1255,7 +1294,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-21T23:46:12+00:00",
-    "age_hours": 8.9,
+    "age_hours": 9.8,
     "score": 7,
     "rank": 7
    },
@@ -1267,21 +1306,8 @@
     "section": "wars",
     "tier": "main",
     "image": "",
-    "published": "2026-12-21T23:38:07+00:00",
-    "age_hours": 9.0,
-    "score": 7,
-    "rank": 7
-   },
-   {
-    "title": "What to Expect From Trump’s First Meeting With Israel’s New Prime Minister",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSmFsRWZubk9QWl8xZDBIOXQtSzBpQm1TWGQwSXpqMDdWb2s1a0ZNSDl1X1FCZEFvRXdJMXhfaWlkeVB3ZjVsR2pZME5uNzNKbVhvMFpMbFp2UXNPaEN1UFJCMUdEbWdqb2pWam9FRldpdFFJVVhjcHlKMWwtVHAzY0p5ZElZVXBuY29XYTRwLWpUaUc0cmVvbGRvRkg1N0VROVdmTHpWZ2Vjel80NU9xNw?oc=5",
-    "summary": "",
-    "source": "Time Magazine",
-    "section": "wars",
-    "tier": "main",
-    "image": "",
-    "published": "2026-12-21T21:54:40+00:00",
-    "age_hours": 10.8,
+    "published": "2026-12-21T22:52:27+00:00",
+    "age_hours": 10.7,
     "score": 7,
     "rank": 7
    },
@@ -1294,7 +1320,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-21T14:57:00+00:00",
-    "age_hours": 17.7,
+    "age_hours": 18.7,
     "score": 8,
     "rank": 8
    },
@@ -1307,20 +1333,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-21T14:12:22+00:00",
-    "age_hours": 18.5,
-    "score": 7,
-    "rank": 7
-   },
-   {
-    "title": "Trump’s envoys Kushner and Witkoff are treating Ukraine like a business deal and making another war in Europe more likely",
-    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOTVNHMVBiSTkzNE9GekZnY3NQNm5fN2QzbjhKZkxFNEltaklnSTBHUTZzdTI2bkVuQk1TaUg4c09rYVowUXRIUGs3eEdGYlp4d3A0WnVZNVdhMXBnTWtJZ3NqS2VCQ09sRHpLYUphZkgtcmF1ejFmY25tc25Mb0V2cFlydTlVbE9Ya0psQUw5dEtYZlh2WGVZRFJDQUY2RVRDdUE2X1dtU1hXSmd0d09OR3UyWDZaZWdXS3JEdnlZMnp1VTJ0clFxSUhJM2M4anl4MzNoZVJDdXExazM1eEdCWTN5X3NCQQ?oc=5",
-    "summary": "",
-    "source": "EUobserver",
-    "section": "wars",
-    "tier": "main",
-    "image": "",
-    "published": "2026-12-21T11:09:45+00:00",
-    "age_hours": 21.5,
+    "age_hours": 19.4,
     "score": 7,
     "rank": 7
    },
@@ -1333,25 +1346,12 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-21T04:23:51+00:00",
-    "age_hours": 28.3,
+    "age_hours": 29.2,
     "score": 7,
     "rank": 7
    }
   ],
   "also": [
-   {
-    "title": "Government borrows less than expected in November",
-    "link": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
-    "summary": "Official data show the government borrowed £8.7bn last month, while economic growth has been revised down.",
-    "source": "BBC News",
-    "section": "uk",
-    "tier": "facts",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c3d5/live/ffde8720-fdce-11f1-9d23-63936650c656.png",
-    "published": "2026-12-22T08:12:50+00:00",
-    "age_hours": 0.5,
-    "score": 0,
-    "rank": 3
-   },
    {
     "title": "Burnham urges Stormont parties to agree multi-year budget",
     "link": "https://www.bbc.co.uk/news/articles/c8r440vrlx75o?at_medium=RSS&at_campaign=rss",
@@ -1360,8 +1360,8 @@
     "section": "uk",
     "tier": "facts",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6527/live/04171bc0-f700-11f1-8356-f92457f632dc.jpg",
-    "published": "2026-12-22T07:55:44+00:00",
-    "age_hours": 0.7,
+    "published": "2026-12-22T09:29:18+00:00",
+    "age_hours": 0.1,
     "score": 0,
     "rank": 3
    },
@@ -1373,34 +1373,21 @@
     "section": "uk",
     "tier": "facts",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a091/live/e9b1b4a0-fdc8-11f1-b2f6-7d2aec39299e.jpg",
-    "published": "2026-12-22T07:54:31+00:00",
-    "age_hours": 0.8,
+    "published": "2026-12-22T09:12:49+00:00",
+    "age_hours": 0.4,
     "score": 4,
     "rank": 7
    },
    {
-    "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-    "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-    "summary": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
+    "title": "Singapore jails man who punched passenger for reclining seat on flight",
+    "link": "https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo?at_medium=RSS&at_campaign=rss",
+    "summary": "Inbaraj punched a passenger in the right eye and on his head after he refused to put his seat upright.",
     "source": "BBC News",
     "section": "world",
     "tier": "facts",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
-    "published": "2026-12-22T06:54:51+00:00",
-    "age_hours": 1.8,
-    "score": 1,
-    "rank": 4
-   },
-   {
-    "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
-    "link": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
-    "summary": "Rights groups say Iran has intensified its use of torture against detainees since the January crackdown.",
-    "source": "BBC News",
-    "section": "world",
-    "tier": "facts",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7143/live/ac9a9320-f94f-11f1-a11e-7d1d67700488.jpg",
-    "published": "2026-12-22T06:00:17+00:00",
-    "age_hours": 2.7,
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4731/live/b84b6b70-fde3-11f1-b2ba-512104b4ad08.jpg",
+    "published": "2026-12-22T09:11:43+00:00",
+    "age_hours": 0.4,
     "score": 0,
     "rank": 3
    },
@@ -1412,36 +1399,62 @@
     "section": "uk",
     "tier": "facts",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/16e6/live/89ec86c0-fdba-11f1-a178-a59b0bd09e0f.jpg",
-    "published": "2026-12-22T05:06:48+00:00",
-    "age_hours": 3.6,
+    "published": "2026-12-22T08:59:04+00:00",
+    "age_hours": 0.6,
     "score": 0,
-    "rank": 2
+    "rank": 3
    },
    {
-    "title": "Hundreds of thousands lose power in US as winter storm threatens Christmas travel",
-    "link": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
-    "summary": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
+    "title": "UK government borrows less than expected in November",
+    "link": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
+    "summary": "Official data show the government borrowed £8.7bn last month, while economic growth has been revised down.",
+    "source": "BBC News",
+    "section": "uk",
+    "tier": "facts",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c3d5/live/ffde8720-fdce-11f1-9d23-63936650c656.png",
+    "published": "2026-12-22T08:59:14+00:00",
+    "age_hours": 0.6,
+    "score": 0,
+    "rank": 3
+   },
+   {
+    "title": "India bans foreigners from joining anti-government protests",
+    "link": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
+    "summary": "The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest.",
     "source": "BBC News",
     "section": "world",
     "tier": "facts",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3275/live/c4a998f0-fdd0-11f1-83aa-1be806eb3ef7.jpg",
-    "published": "2026-12-22T03:36:05+00:00",
-    "age_hours": 5.1,
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5f94/live/32c1c1a0-fddb-11f1-b2ba-512104b4ad08.jpg",
+    "published": "2026-12-22T07:46:08+00:00",
+    "age_hours": 1.8,
     "score": 0,
-    "rank": 2
+    "rank": 3
    },
    {
-    "title": "Greenland's PM says he feared Maduro-style US military capture",
-    "link": "https://news.sky.com/story/greenlands-pm-says-he-feared-maduro-style-us-military-capture-13626662",
-    "summary": "Greenland's prime minister says he feared early this year that he could be captured in a US military operation similar to the one ordered by Donald Trump against Nicolas Maduro.",
-    "source": "Sky News",
+    "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+    "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+    "summary": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
+    "source": "BBC News",
     "section": "world",
     "tier": "facts",
-    "image": "https://e3.365dm.com/26/12/1920x1080/skynews-jens-frederik-nielsen_7439681.jpg?20261222034338",
-    "published": "2026-12-22T03:14:00+00:00",
-    "age_hours": 5.4,
-    "score": 4,
-    "rank": 6
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
+    "published": "2026-12-22T06:54:51+00:00",
+    "age_hours": 2.7,
+    "score": 1,
+    "rank": 4
+   },
+   {
+    "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
+    "link": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
+    "summary": "Rights groups say Iran has intensified its use of torture against detainees since the January crackdown.",
+    "source": "BBC News",
+    "section": "world",
+    "tier": "facts",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d962/live/0c593000-fd3d-11f1-bbf3-2f61110603a9.jpg",
+    "published": "2026-12-22T06:00:17+00:00",
+    "age_hours": 3.6,
+    "score": 0,
+    "rank": 2
    }
   ]
  },
@@ -1449,32 +1462,32 @@
   {
    "text": "The Corinthian Column top being hoisted into position at the new White House Ballroom. Very exciting! President DONALD J. TRUMP",
    "link": "https://www.trumpstruth.org/statuses/44036",
-   "age_hours": 10.2
+   "age_hours": 11.1
   },
   {
    "text": "We’re about to win the war with Iran, and the Democrats want to stop all military funding. How does that work??? President DONALD J. TRUMP",
    "link": "https://www.trumpstruth.org/statuses/44031",
-   "age_hours": 16.2
+   "age_hours": 17.1
   },
   {
    "text": "Iran is losing badly and desperate to surrender, or make a deal, and the Democrats have just given them a “Hope Certificate” by, incredibly, blocking the annual Defense Authorization Bill. This move will cost us time and lives. But have no fear. We will WIN…",
    "link": "https://www.trumpstruth.org/statuses/44030",
-   "age_hours": 18.2
+   "age_hours": 19.1
   },
   {
    "text": "Anybody looking to build Data Centers should immediately contact the appropriate people in Alabama, Louisiana, and West Virginia. They have everything going, AND WANT YOUR BUSINESS, NOW!!! President DJT",
    "link": "https://www.trumpstruth.org/statuses/44029",
-   "age_hours": 27.5
+   "age_hours": 28.4
   },
   {
    "text": "Jim Jordan renews call to prosecute Jack Smith after spying on Susie Wiles' phone records revealed: https:// justthenews.com/government/con gress/jim-jordan-renews-call-prosecute-jack-smith-after-susie-wiles-phone-records",
    "link": "https://www.trumpstruth.org/statuses/44026",
-   "age_hours": 28.0
+   "age_hours": 28.9
   },
   {
    "text": "Mainstream media ignores positive Trump economic indicators in jobs, spending and income data: https:// justthenews.com/nation/economy /top-positive-us-economic-indicators-mainstream-media-not-reporting",
    "link": "https://www.trumpstruth.org/statuses/44027",
-   "age_hours": 28.0
+   "age_hours": 28.9
   }
  ],
  "live": {
