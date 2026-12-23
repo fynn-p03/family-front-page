@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T07:51:59.903189+00:00",
+ "updated": "2026-12-23T08:40:07.523214+00:00",
  "sections": {
   "uk": [
    {
@@ -11,7 +11,7 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/68986108/origin.jpg",
     "published": "2026-12-22T22:39:04+00:00",
-    "age_hours": 9.2,
+    "age_hours": 10.0,
     "score": 10,
     "rank": 11
    },
@@ -24,7 +24,7 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/68984817/origin.png",
     "published": "2026-12-22T17:16:41+00:00",
-    "age_hours": 14.6,
+    "age_hours": 15.4,
     "score": 10,
     "rank": 11
    },
@@ -37,7 +37,7 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/68985872/origin.jpg",
     "published": "2026-12-22T22:50:45+00:00",
-    "age_hours": 9.0,
+    "age_hours": 9.8,
     "score": 7,
     "rank": 8
    },
@@ -50,7 +50,20 @@
     "tier": "main",
     "image": "https://www.gbnews.com/media-library/huntingdonshire-district-council-pathfinder-house.jpg?id=67074679&width=980",
     "published": "2026-12-22T23:45:24+00:00",
-    "age_hours": 8.1,
+    "age_hours": 8.9,
+    "score": 6,
+    "rank": 7
+   },
+   {
+    "title": "Donald Trump asks judge to sanction BBC in defamation suit row",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMi1DdWpiQVBiTzNhcmx4UVpXRUI1b2lPbkE0OFRLMDBNbjlISzBjNWhmVmhpTmNBZWgyS3lDRGRETXR4QXdwcDNyZHdQcTJ0Q2JocXVLaGpJTFZQbkJyM3VnQlM3djdvNV8wWmIxdmtSXzZ0ZFdRSDhQWUp0UU9uS3ZaU0RVbEpKWU5kRHo1ZmlneTZFbFNnbkxkeDh6d0lKNkFmTWUzZw?oc=5",
+    "summary": "",
+    "source": "The Telegraph",
+    "section": "uk",
+    "tier": "main",
+    "image": "",
+    "published": "2026-12-22T17:03:00+00:00",
+    "age_hours": 15.6,
     "score": 6,
     "rank": 7
    },
@@ -63,7 +76,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-22T15:40:00+00:00",
-    "age_hours": 16.2,
+    "age_hours": 17.0,
     "score": 7,
     "rank": 7
    },
@@ -76,7 +89,7 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/68984258/origin.png",
     "published": "2026-12-22T17:44:38+00:00",
-    "age_hours": 14.1,
+    "age_hours": 14.9,
     "score": 5,
     "rank": 6
    },
@@ -89,9 +102,35 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-22T11:10:00+00:00",
-    "age_hours": 20.7,
+    "age_hours": 21.5,
     "score": 6,
     "rank": 6
+   },
+   {
+    "title": "Officer fined for smashing his patrol car into police van as they rushed to the same emergency",
+    "link": "https://www.gbnews.com/news/scotland-news-officer-smashes-police-van-responding-emergency",
+    "summary": "A Police Scotland traffic officer has been fined after he smashed his patrol car into the side of a police van, leaving two colleagues trapped in the wreckage. PC Jonathan Leslie, 34, was overtaking the van on the wrong side of the road in central Edinburgh…",
+    "source": "GB News",
+    "section": "uk",
+    "tier": "main",
+    "image": "https://assets.rbl.ms/68987090/origin.jpg",
+    "published": "2026-12-23T08:31:47+00:00",
+    "age_hours": 0.1,
+    "score": 2,
+    "rank": 5
+   },
+   {
+    "title": "Could wrapping Christmas presents earn you extra cash? Customers pay £79 on average",
+    "link": "https://www.gbnews.com/money/wrapping-christmas-side-hustle-earn-money",
+    "summary": "Britons are paying an average of £79 to have their Christmas presents wrapped as demand for the service jumps by 200 per cent year on year on Airtasker. The festive rush is also creating paid work for people willing to put up lights, decorate trees or help…",
+    "source": "GB News",
+    "section": "uk",
+    "tier": "main",
+    "image": "https://assets.rbl.ms/68941701/origin.jpg",
+    "published": "2026-12-23T08:00:05+00:00",
+    "age_hours": 0.7,
+    "score": 2,
+    "rank": 5
    },
    {
     "title": "Why I'm sick of seeing struggling white kids being barred from applying for jobs",
@@ -102,7 +141,7 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/61219131/origin.jpg",
     "published": "2026-12-23T07:48:50+00:00",
-    "age_hours": 0.1,
+    "age_hours": 0.9,
     "score": 2,
     "rank": 5
    },
@@ -115,7 +154,7 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/68986948/origin.jpg",
     "published": "2026-12-23T06:39:45+00:00",
-    "age_hours": 1.2,
+    "age_hours": 2.0,
     "score": 2,
     "rank": 5
    },
@@ -128,7 +167,7 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/68986880/origin.jpg",
     "published": "2026-12-23T06:13:14+00:00",
-    "age_hours": 1.6,
+    "age_hours": 2.4,
     "score": 2,
     "rank": 5
    },
@@ -141,48 +180,9 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/68986439/origin.jpg",
     "published": "2026-12-23T01:32:47+00:00",
-    "age_hours": 6.3,
+    "age_hours": 7.1,
     "score": 3,
     "rank": 5
-   },
-   {
-    "title": "Exposed: Fine-dodging embassies take Britain for a ride as ministers quietly release staggering bill at taxpayers’ expense",
-    "link": "https://www.gbnews.com/politics/exposed-embassies-britain-ministers-bill",
-    "summary": "Fine-dodging embassies have taken Britain for a ride, with ministers quietly revealing the staggering cost to taxpayers. An investigation by Facts4EU , with Stand for Our Sovereignty and The Campaign for an Independent Britain and shared with GB News, has…",
-    "source": "GB News",
-    "section": "uk",
-    "tier": "main",
-    "image": "https://assets.rbl.ms/68985443/origin.jpg",
-    "published": "2026-12-23T00:01:02+00:00",
-    "age_hours": 7.8,
-    "score": 3,
-    "rank": 5
-   },
-   {
-    "title": "My search for Japan’s hidden Christians in Kyushu",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOX0NzQVZZbS0yb3R1U3p0SGx0OUE1VUJENTZKY254eEVaUlo4RzBNX184c1BEbHBVdy1XRUt2XzQ4MUw3aGhwSk8wa291cE1paldWUHdhbHdJQzlIQXQ0My12OEFwai1SczNIcjRmS1puaDJoRHRjQlZRSGlpcGlGQmQwbTFCV0VPczdzcG9ua3poSm4wYjJfUDk0Z3lLWkVVY1FwNA?oc=5",
-    "summary": "",
-    "source": "The Telegraph",
-    "section": "uk",
-    "tier": "main",
-    "image": "",
-    "published": "2026-12-22T11:00:00+00:00",
-    "age_hours": 20.9,
-    "score": 5,
-    "rank": 5
-   },
-   {
-    "title": "Campaigners warn SNP could replace carol singing in schools with 'acts of mindfulness'",
-    "link": "https://www.gbnews.com/politics/snp-carol-singing-schools-replaced-acts-of-mindfulness",
-    "summary": "Campaigners have warned the Scottish National Party (SNP) could replace carol singing in schools with so-called \"acts of mindfulness\". Policies proposed by John Swinney's party could ban songs praising Jesus in non-religious state schools. Critics of the plan…",
-    "source": "GB News",
-    "section": "uk",
-    "tier": "main",
-    "image": "https://assets.rbl.ms/68986745/origin.jpg",
-    "published": "2026-12-23T04:34:21+00:00",
-    "age_hours": 3.3,
-    "score": 2,
-    "rank": 4
    }
   ],
   "us": [
@@ -195,7 +195,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/trump-cheung-air-force-one.jpg?ve=1&tl=1",
     "published": "2026-12-23T02:39:18-05:00",
-    "age_hours": 0.2,
+    "age_hours": 1.0,
     "score": 6,
     "rank": 9
    },
@@ -208,7 +208,7 @@
     "tier": "main",
     "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F152934446.jpg?quality%3D90%26strip%3Dall",
     "published": "2026-12-23T00:55:17-05:00",
-    "age_hours": 1.9,
+    "age_hours": 2.7,
     "score": 6,
     "rank": 9
    },
@@ -221,9 +221,9 @@
     "tier": "main",
     "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fnewspress-collage-gt3sjsdtw-1798001453870.jpg?quality%3D90%26strip%3Dall%261797983478",
     "published": "2026-12-23T00:20:33-05:00",
-    "age_hours": 2.5,
+    "age_hours": 3.3,
     "score": 6,
-    "rank": 9
+    "rank": 8
    },
    {
     "title": "Trump greets new Israeli PM Eisenkot with 36-second handshake — and confirms end of $4B military aid to country",
@@ -234,7 +234,7 @@
     "tier": "main",
     "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fnewspress-collage-lp2xs1euh-1797981839338.jpg?quality%3D90%26strip%3Dall%261797963858",
     "published": "2026-12-22T18:42:36-05:00",
-    "age_hours": 8.2,
+    "age_hours": 9.0,
     "score": 7,
     "rank": 8
    },
@@ -247,7 +247,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/Bill-Ferguson-IV-and-Wes-Moore-1.jpg?ve=1&tl=1",
     "published": "2026-12-22T14:20:09-05:00",
-    "age_hours": 12.5,
+    "age_hours": 13.3,
     "score": 7,
     "rank": 8
    },
@@ -260,7 +260,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/Israel-PM-gift-Trump-1.jpg?ve=1&tl=1",
     "published": "2026-12-22T13:54:48-05:00",
-    "age_hours": 13.0,
+    "age_hours": 13.8,
     "score": 7,
     "rank": 8
    },
@@ -273,7 +273,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/07/1200/675/bride-and-groom-holding-hands.jpg?ve=1&tl=1",
     "published": "2026-12-22T16:17:30-05:00",
-    "age_hours": 10.6,
+    "age_hours": 11.4,
     "score": 6,
     "rank": 7
    },
@@ -286,7 +286,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/trump-raises-fist-peterbilt-motors-denton.jpg?ve=1&tl=1",
     "published": "2026-12-22T15:13:53-05:00",
-    "age_hours": 11.6,
+    "age_hours": 12.4,
     "score": 6,
     "rank": 7
    },
@@ -299,20 +299,7 @@
     "tier": "main",
     "image": "https://dw-wp-production.imgix.net/2026/12/gettyimages-2296580786-594x594-1.jpg",
     "published": "2026-12-22T17:34:22+00:00",
-    "age_hours": 14.3,
-    "score": 6,
-    "rank": 7
-   },
-   {
-    "title": "Donald Trump asks judge to sanction BBC in defamation suit row",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMi1DdWpiQVBiTzNhcmx4UVpXRUI1b2lPbkE0OFRLMDBNbjlISzBjNWhmVmhpTmNBZWgyS3lDRGRETXR4QXdwcDNyZHdQcTJ0Q2JocXVLaGpJTFZQbkJyM3VnQlM3djdvNV8wWmIxdmtSXzZ0ZFdRSDhQWUp0UU9uS3ZaU0RVbEpKWU5kRHo1ZmlneTZFbFNnbkxkeDh6d0lKNkFmTWUzZw?oc=5",
-    "summary": "",
-    "source": "The Telegraph",
-    "section": "us",
-    "tier": "main",
-    "image": "",
-    "published": "2026-12-22T17:03:00+00:00",
-    "age_hours": 14.8,
+    "age_hours": 15.1,
     "score": 6,
     "rank": 7
    },
@@ -325,7 +312,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-22T16:57:00+00:00",
-    "age_hours": 14.9,
+    "age_hours": 15.7,
     "score": 6,
     "rank": 7
    },
@@ -338,7 +325,7 @@
     "tier": "main",
     "image": "https://dw-wp-production.imgix.net/2026/12/GettyImages-2310385088.jpg",
     "published": "2026-12-22T15:05:11+00:00",
-    "age_hours": 16.8,
+    "age_hours": 17.6,
     "score": 6,
     "rank": 6
    },
@@ -351,7 +338,7 @@
     "tier": "main",
     "image": "https://dw-wp-production.imgix.net/2026/12/GettyImages-1228456775.jpg",
     "published": "2026-12-22T12:53:59+00:00",
-    "age_hours": 19.0,
+    "age_hours": 19.8,
     "score": 6,
     "rank": 6
    },
@@ -364,9 +351,22 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-22T09:00:00+00:00",
-    "age_hours": 22.9,
+    "age_hours": 23.7,
     "score": 6,
     "rank": 6
+   },
+   {
+    "title": "Cash-flaunting quarterback anointed by Maga as Trump’s true heir",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPM2Y4Sm0wTm5rbXRHU1JOa3RPb05VZ0JsV0t1R3RGUmJWSmlxbkg1LWNtb3htRThwYmxXUjd2My04d3NnSmwwb0ZrU3BTLTE0R3JtVlBDUG9wNlgyY2F5eVFVdkxubVBOMHpIeHlmSVF1cGZ0R2NUeVhNTV85MnRTVF9zUGc0MUpaSGNpdW1JZlJiSTNPWFowN0lLODBlbFlTcW83VzJ2Q3ppV0E?oc=5",
+    "summary": "",
+    "source": "The Telegraph",
+    "section": "us",
+    "tier": "main",
+    "image": "",
+    "published": "2026-12-22T07:30:00+00:00",
+    "age_hours": 25.2,
+    "score": 6,
+    "rank": 4
    }
   ],
   "world": [
@@ -379,7 +379,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/eisenkot-trump_meeting.jpg?ve=1&tl=1",
     "published": "2026-12-22T17:33:21-05:00",
-    "age_hours": 9.3,
+    "age_hours": 10.1,
     "score": 7,
     "rank": 8
    },
@@ -392,7 +392,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/Mike-Waltz-speaks-at-an-interview-with-Fox-Digital-on-his-final-days-at-the-U.N.-before-taking-on-the-roll-as-the-White-House-Press-Secretary201-1.jpg?ve=1&tl=1",
     "published": "2026-12-22T14:02:11-05:00",
-    "age_hours": 12.8,
+    "age_hours": 13.6,
     "score": 6,
     "rank": 7
    },
@@ -405,7 +405,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/gadi-eisenkot-knesset-jerusalem-1.jpg?ve=1&tl=1",
     "published": "2026-12-22T08:43:13-05:00",
-    "age_hours": 18.1,
+    "age_hours": 18.9,
     "score": 7,
     "rank": 7
    },
@@ -418,7 +418,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/eisenkot-trump-talks-split.jpg?ve=1&tl=1",
     "published": "2026-12-22T06:00:22-05:00",
-    "age_hours": 20.9,
+    "age_hours": 21.7,
     "score": 7,
     "rank": 7
    },
@@ -431,7 +431,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/Nvidia-headquarters-1.jpg?ve=1&tl=1",
     "published": "2026-12-22T19:56:50-05:00",
-    "age_hours": 6.9,
+    "age_hours": 7.7,
     "score": 3,
     "rank": 5
    },
@@ -444,7 +444,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/06/931/523/iran-talks-vance-kushner.jpg?ve=1&tl=1",
     "published": "2026-12-22T21:10:15-05:00",
-    "age_hours": 5.7,
+    "age_hours": 6.5,
     "score": 2,
     "rank": 4
    },
@@ -457,7 +457,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/us-marine-deployment.jpg?ve=1&tl=1",
     "published": "2026-12-22T20:30:12-05:00",
-    "age_hours": 6.4,
+    "age_hours": 7.2,
     "score": 2,
     "rank": 4
    },
@@ -470,7 +470,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/missile.jpg?ve=1&tl=1",
     "published": "2026-12-22T15:37:56-05:00",
-    "age_hours": 11.2,
+    "age_hours": 12.0,
     "score": 3,
     "rank": 4
    },
@@ -483,7 +483,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/bessent-iran-trucks.jpg?ve=1&tl=1",
     "published": "2026-12-21T17:03:14-05:00",
-    "age_hours": 33.8,
+    "age_hours": 34.6,
     "score": 6,
     "rank": 4
    },
@@ -496,7 +496,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/1200/675/netanyahu-trump-eisenkot-split.jpg?ve=1&tl=1",
     "published": "2026-12-21T12:27:21-05:00",
-    "age_hours": 38.4,
+    "age_hours": 39.2,
     "score": 6,
     "rank": 4
    },
@@ -509,7 +509,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/10/931/523/IRGC.jpg?ve=1&tl=1",
     "published": "2026-12-22T17:27:51-05:00",
-    "age_hours": 9.4,
+    "age_hours": 10.2,
     "score": 2,
     "rank": 3
    },
@@ -522,7 +522,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/birds-eye-view-serbia-explosion.jpg?ve=1&tl=1",
     "published": "2026-12-22T16:35:53-05:00",
-    "age_hours": 10.3,
+    "age_hours": 11.1,
     "score": 2,
     "rank": 3
    },
@@ -535,9 +535,9 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/lisnard-milei-split-2.jpg?ve=1&tl=1",
     "published": "2026-12-22T11:19:35-05:00",
-    "age_hours": 15.5,
+    "age_hours": 16.3,
     "score": 2,
-    "rank": 3
+    "rank": 2
    },
    {
     "title": "Iran orders third nationwide shutdown as energy shortages, gas crisis spark blackouts",
@@ -548,7 +548,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/06/1200/675/tehran-skyline.jpg?ve=1&tl=1",
     "published": "2026-12-21T19:27:07-05:00",
-    "age_hours": 31.4,
+    "age_hours": 32.2,
     "score": 3,
     "rank": 1
    }
@@ -563,22 +563,9 @@
     "tier": "main",
     "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273216_w_550_367_556_317.jpg?v=20261222155433",
     "published": "2026-12-22T08:38:37-05:00",
-    "age_hours": 18.2,
+    "age_hours": 19.0,
     "score": 9,
     "rank": 9
-   },
-   {
-    "title": "Nigeria's Christians are still dying. Is Washington distracted?",
-    "link": "https://www.christianpost.com/voices/nigerias-christians-are-still-dying-is-washington-distracted.html",
-    "summary": "A year ago, the world seemed to be waking up to the slaughter of Christians in Nigeria. Today the killings continue, but the attention has faded.",
-    "source": "Christian Post",
-    "section": "faith",
-    "tier": "main",
-    "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273210_w_550_367.jpg?v=20261223000509",
-    "published": "2026-12-23T00:00:43-05:00",
-    "age_hours": 2.9,
-    "score": 5,
-    "rank": 8
    },
    {
     "title": "Trump, Rubio address South Korea's ongoing exit ban of former Amb. Morse Tan: 'Sensitive issues'",
@@ -589,7 +576,7 @@
     "tier": "main",
     "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/31/273198_w_550_367.jpg?v=20261221151021",
     "published": "2026-12-21T13:42:56-05:00",
-    "age_hours": 37.2,
+    "age_hours": 38.0,
     "score": 10,
     "rank": 8
    },
@@ -606,16 +593,16 @@
     "rank": 8
    },
    {
-    "title": "Ohio megachurch gives away 500 bikes to kids for Christmas: 'God sees them, loves them'",
-    "link": "https://www.christianpost.com/news/ohio-megachurch-gives-away-500-bikes-to-kids-for-christmas.html",
-    "summary": "Five hundred children got an early Christmas present after an Ohio megachurch put brand-new bikes in their hands, aiming to lift some of the holiday burden off stretched families.",
+    "title": "Nigeria's Christians are still dying. Is Washington distracted?",
+    "link": "https://www.christianpost.com/voices/nigerias-christians-are-still-dying-is-washington-distracted.html",
+    "summary": "A year ago, the world seemed to be waking up to the slaughter of Christians in Nigeria. Today the killings continue, but the attention has faded.",
     "source": "Christian Post",
     "section": "faith",
     "tier": "main",
-    "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273220_w_550_360_508_277.jpg?v=20261222234529",
-    "published": "2026-12-23T00:00:34-05:00",
-    "age_hours": 2.9,
-    "score": 4,
+    "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273210_w_550_367.jpg?v=20261223000509",
+    "published": "2026-12-23T00:00:43-05:00",
+    "age_hours": 3.7,
+    "score": 5,
     "rank": 7
    },
    {
@@ -627,20 +614,7 @@
     "tier": "main",
     "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273206_w_550_276.jpg?v=20261222135916",
     "published": "2026-12-22T13:58:21-05:00",
-    "age_hours": 12.9,
-    "score": 6,
-    "rank": 7
-   },
-   {
-    "title": "Prayer Palace loses charitable status after audit finds $40K birthday payouts",
-    "link": "https://www.christianpost.com/news/prayer-palace-megachurch-loses-charity-status-over-staff-bonuses.html",
-    "summary": "The Prayer Palace, a Toronto megachurch that advertises itself as Canada's \"first established multicultural, non-denominational and independent church,\" has had its charitable registration revoked for \"multiple serious and repeated breaches\" of Canada's…",
-    "source": "Christian Post",
-    "section": "faith",
-    "tier": "main",
-    "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273204_w_550_268_600_162.jpg?v=20261222114618",
-    "published": "2026-12-22T11:30:33-05:00",
-    "age_hours": 15.4,
+    "age_hours": 13.7,
     "score": 6,
     "rank": 7
    },
@@ -653,9 +627,22 @@
     "tier": "main",
     "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/31/273197_w_550_399_583_339.jpg?v=20261221131414",
     "published": "2026-12-21T13:13:10-05:00",
-    "age_hours": 37.6,
+    "age_hours": 38.4,
     "score": 9,
     "rank": 7
+   },
+   {
+    "title": "Ohio megachurch gives away 500 bikes to kids for Christmas: 'God sees them, loves them'",
+    "link": "https://www.christianpost.com/news/ohio-megachurch-gives-away-500-bikes-to-kids-for-christmas.html",
+    "summary": "Five hundred children got an early Christmas present after an Ohio megachurch put brand-new bikes in their hands, aiming to lift some of the holiday burden off stretched families.",
+    "source": "Christian Post",
+    "section": "faith",
+    "tier": "main",
+    "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273220_w_550_360_508_277.jpg?v=20261222234529",
+    "published": "2026-12-23T00:00:34-05:00",
+    "age_hours": 3.7,
+    "score": 4,
+    "rank": 6
    },
    {
     "title": "Justin Timberlake docuseries: 5 biggest revelations, from Britney Spears' abortion to childhood abuse",
@@ -666,8 +653,21 @@
     "tier": "main",
     "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273208_w_550_373_614_213.jpg?v=20261222211609",
     "published": "2026-12-22T20:15:40-05:00",
-    "age_hours": 6.6,
+    "age_hours": 7.4,
     "score": 4,
+    "rank": 6
+   },
+   {
+    "title": "Televangelist Brian Carn transferred out of federal prison, but won’t be preaching on Sunday",
+    "link": "https://www.christianpost.com/news/brian-carn-transferred-out-of-federal-prison-to-halfway-house.html",
+    "summary": "Four months after he began serving a nine-month sentence for obstructing the IRS' efforts to collect his taxes, self-styled prophet and leader of Kingdom City Church, Brian Carn Jr., has been transferred out of federal prison, but he won’t be preaching on…",
+    "source": "Christian Post",
+    "section": "faith",
+    "tier": "main",
+    "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273215_w_550_343.jpg?v=20261222151830",
+    "published": "2026-12-22T14:54:00-05:00",
+    "age_hours": 12.8,
+    "score": 5,
     "rank": 6
    },
    {
@@ -679,7 +679,7 @@
     "tier": "main",
     "image": "https://media.swncdn.com/via/images/2024/10/30/38671/38671-cms-image-size-44_source_file.jpg",
     "published": "2026-12-23T02:05:00-05:00",
-    "age_hours": 0.8,
+    "age_hours": 1.6,
     "score": 2,
     "rank": 5
    },
@@ -704,7 +704,7 @@
     "tier": "main",
     "image": "https://i.swncdn.com/media/950w/via/images/2022/12/13/28738/28738-christmas-church-gettyimages-winyuu_source_file.jpg",
     "published": "2026-12-22T08:31:00-05:00",
-    "age_hours": 18.3,
+    "age_hours": 19.2,
     "score": 4,
     "rank": 4
    },
@@ -729,12 +729,260 @@
     "tier": "main",
     "image": "https://i.swncdn.com/media/1024w/via/images/cms-admin/2026/10/28/66377/66377-cwh-image-thumbnail-1200-x-627-px-6-copy-3_source_file.png",
     "published": "2026-12-22T08:32:00-05:00",
-    "age_hours": 18.3,
+    "age_hours": 19.1,
     "score": 2,
     "rank": 2
    }
   ],
-  "video": [],
+  "video": [
+   {
+    "title": "Why THIS was Ray Parlour's GREATEST goal | GB News",
+    "link": "https://www.youtube.com/shorts/Z49n7Do9fV8",
+    "summary": "Ray Parlour tells Nigel Farage the one goal that left his dad in tears. #RayParlour #FACup #Football #Arsenal #GBNews For more content go to https://www.gbnews.com or download the GB News app: https://www.gbnews.com/app Become a Friend of GB News…",
+    "source": "GB News",
+    "section": "video",
+    "tier": "main",
+    "image": "https://i3.ytimg.com/vi/Z49n7Do9fV8/hqdefault.jpg",
+    "published": "2026-12-23T08:00:22+00:00",
+    "age_hours": 0.7,
+    "score": 6,
+    "rank": 6
+   },
+   {
+    "title": "President Trump Participates in a Working Visit with the Prime Minister of the State of Israel",
+    "link": "https://www.youtube.com/watch?v=9YoC172HTyA",
+    "summary": "Palm Beach, FL",
+    "source": "The White House",
+    "section": "video",
+    "tier": "main",
+    "image": "https://i2.ytimg.com/vi/9YoC172HTyA/hqdefault.jpg",
+    "published": "2026-12-22T23:48:31+00:00",
+    "age_hours": 8.9,
+    "score": 7,
+    "rank": 7
+   },
+   {
+    "title": "U.S. Strikes IRGC Ships As Trump Plans 'Iran War' With Eisenkot | LIVE Coverage",
+    "link": "https://www.youtube.com/watch?v=ukO_m925uDc",
+    "summary": "🔴 Become a member of Tousi TV+ at https://tousi.tv ⭐ Explore Tousi Capital: https://tousicapital.com X: @TousiTVOfficial Instagram: @TousiTV TikTok: @TousiTVOfficial",
+    "source": "Tousi TV",
+    "section": "video",
+    "tier": "main",
+    "image": "https://i2.ytimg.com/vi/ukO_m925uDc/hqdefault.jpg",
+    "published": "2026-12-22T23:10:27+00:00",
+    "age_hours": 9.5,
+    "score": 6,
+    "rank": 6
+   },
+   {
+    "title": "Gruesome Violence & Rampant Criminality Continue to Plague Democrat-Run Cities",
+    "link": "https://www.youtube.com/watch?v=nGlHlprIzNo",
+    "summary": "Gruesome violence & rampant criminality continue to plague Democrat-run cities. It doesn't have to be this way. The Trump Administration is eradicating violent crime with tougher penalties, support for America's law enforcement, & the National Compact to…",
+    "source": "The White House",
+    "section": "video",
+    "tier": "main",
+    "image": "https://i3.ytimg.com/vi/nGlHlprIzNo/hqdefault.jpg",
+    "published": "2026-12-22T22:06:47+00:00",
+    "age_hours": 10.6,
+    "score": 6,
+    "rank": 6
+   },
+   {
+    "title": "SLASH pervert Huw Edwards’ pension before hammering Brits with BBC poll tax: Reform UK MP",
+    "link": "https://www.youtube.com/watch?v=-6Cy0Bbj7nM",
+    "summary": "Reform UK's Robert Jenrick demands the BBC slashes Huw Edwards pension after projecting images of the disgraced former presenter onto the walls of Broadcasting House confronting the scandal engulfing the corporation. He also called on the government to scrap…",
+    "source": "Reform UK",
+    "section": "video",
+    "tier": "main",
+    "image": "https://i2.ytimg.com/vi/-6Cy0Bbj7nM/hqdefault.jpg",
+    "published": "2026-12-22T14:15:44+00:00",
+    "age_hours": 18.4,
+    "score": 7,
+    "rank": 7
+   },
+   {
+    "title": "Brits react to Reform UK visa BAN from 5 countries to stop CRIMINAL migrants flooding Britain",
+    "link": "https://www.youtube.com/watch?v=Bk6vTGFKPM8",
+    "summary": "Brits fume over Labour and the Tories' betrayal of the British people by flinging open our borders to criminals from around the world. Reform UK will declare an immigration emergency and ban all visas from five countries, whose citizens disproportionately…",
+    "source": "Reform UK",
+    "section": "video",
+    "tier": "main",
+    "image": "https://i3.ytimg.com/vi/Bk6vTGFKPM8/hqdefault.jpg",
+    "published": "2026-12-22T08:26:45+00:00",
+    "age_hours": 24.2,
+    "score": 8,
+    "rank": 8
+   },
+   {
+    "title": "A Time of Division - Dan",
+    "link": "https://www.youtube.com/shorts/UHxjEKi4iBc",
+    "summary": "Dan is a member of the Plymouth Brethren Christian Church who lives in the US with his wife and children, but he grew up in Northern Ireland. In this episode of Behind the Plymouth Brethren, he reflects on what life was like in his homeland in the 80s and 90s.",
+    "source": "PBCC",
+    "section": "video",
+    "tier": "main",
+    "image": "https://i2.ytimg.com/vi/UHxjEKi4iBc/hqdefault.jpg",
+    "published": "2026-12-21T23:00:15+00:00",
+    "age_hours": 33.7,
+    "score": 7,
+    "rank": 7
+   },
+   {
+    "title": "Trump Assassinates IRGC Leaders As Regime In Iran Prepares Retaliation | BREAKING",
+    "link": "https://www.youtube.com/watch?v=9H7CTbUsrAQ",
+    "summary": "🔴 Become a member of Tousi TV+ at https://tousi.tv ⭐ Explore Tousi Capital: https://tousicapital.com X: @TousiTVOfficial Instagram: @TousiTV TikTok: @TousiTVOfficial",
+    "source": "Tousi TV",
+    "section": "video",
+    "tier": "main",
+    "image": "https://i2.ytimg.com/vi/9H7CTbUsrAQ/hqdefault.jpg",
+    "published": "2026-12-21T20:39:52+00:00",
+    "age_hours": 36.0,
+    "score": 6,
+    "rank": 6
+   },
+   {
+    "title": "President Trump Makes an Announcement on Trump Accounts",
+    "link": "https://www.youtube.com/watch?v=kZ9I-2FYwxQ",
+    "summary": "Palm Beach, FL",
+    "source": "The White House",
+    "section": "video",
+    "tier": "main",
+    "image": "https://i4.ytimg.com/vi/kZ9I-2FYwxQ/hqdefault.jpg",
+    "published": "2026-12-21T20:31:12+00:00",
+    "age_hours": 36.1,
+    "score": 6,
+    "rank": 6
+   },
+   {
+    "title": "Anti-Government Israelis RISE UP As Clashes Erupt In Tel Aviv | BREAKING",
+    "link": "https://www.youtube.com/watch?v=Nkj9UIEVzw4",
+    "summary": "🔴 Become a member of Tousi TV+ at https://tousi.tv ⭐ Explore Tousi Capital: https://tousicapital.com X: @TousiTVOfficial Instagram: @TousiTV TikTok: @TousiTVOfficial",
+    "source": "Tousi TV",
+    "section": "video",
+    "tier": "main",
+    "image": "https://i3.ytimg.com/vi/Nkj9UIEVzw4/hqdefault.jpg",
+    "published": "2026-12-19T22:56:38+00:00",
+    "age_hours": 81.7,
+    "score": 3,
+    "rank": 3
+   },
+   {
+    "title": "Brits react to Reform UK's Christmas ad featuring a church for the first time in Britain in decades",
+    "link": "https://www.youtube.com/shorts/595kXDNdgWI",
+    "summary": "Reform UK's new Christmas advert launches Saturday. The ad will feature a church, the first to do so in Britain in decades. #reformuk #christmas #loneliness #politics",
+    "source": "Reform UK",
+    "section": "video",
+    "tier": "main",
+    "image": "https://i2.ytimg.com/vi/595kXDNdgWI/hqdefault.jpg",
+    "published": "2026-12-18T17:00:25+00:00",
+    "age_hours": 111.7,
+    "score": 8,
+    "rank": 8
+   },
+   {
+    "title": "Brits react to Reform UK's first ever Christmas ad",
+    "link": "https://www.youtube.com/watch?v=sI3mgBMSCSU",
+    "summary": "Reform UK will release its first Christmas advert on Saturday, based on the importance of Family, Community and Country. The advert centres around a church and underlines the importance of countering loneliness during the festive season. #christmas #reformuk",
+    "source": "Reform UK",
+    "section": "video",
+    "tier": "main",
+    "image": "https://i4.ytimg.com/vi/sI3mgBMSCSU/hqdefault.jpg",
+    "published": "2026-12-18T17:00:08+00:00",
+    "age_hours": 111.7,
+    "score": 8,
+    "rank": 8
+   },
+   {
+    "title": "Is AI About to Break Bitcoin? | Nigel Farage Speaks to Bitcoin Pioneer Adam Back.",
+    "link": "https://www.youtube.com/watch?v=7foYvCN28E8",
+    "summary": "Is AI about to break Bitcoin? After a sharp drop in the crypto market and warnings over encryption security, Nigel Farage sits down with British cryptographer, Blockstream CEO, and Bitcoin pioneer Adam Back to separate the facts from the panic. With around 8…",
+    "source": "Nigel Farage",
+    "section": "video",
+    "tier": "main",
+    "image": "https://i4.ytimg.com/vi/7foYvCN28E8/hqdefault.jpg",
+    "published": "2026-12-17T16:32:48+00:00",
+    "age_hours": 136.1,
+    "score": 6,
+    "rank": 6
+   },
+   {
+    "title": "Farage EXPOSES Labour's BBC Tax.",
+    "link": "https://www.youtube.com/watch?v=aRl94A3-7Qg",
+    "summary": "Christmas is a time for giving - not for taking. Yet that is exactly what this government is doing with their BBC tax. Reform will fight this every step of the way.",
+    "source": "Nigel Farage",
+    "section": "video",
+    "tier": "main",
+    "image": "https://i2.ytimg.com/vi/aRl94A3-7Qg/hqdefault.jpg",
+    "published": "2026-12-16T13:16:42+00:00",
+    "age_hours": 163.4,
+    "score": 7,
+    "rank": 7
+   },
+   {
+    "title": "Farage SLAMS Burnham's Extortionate BBC Tax.",
+    "link": "https://www.youtube.com/watch?v=gl1tyOPjyeA",
+    "summary": "It's happening. Burnham is making everyone pay his extortionate £150 BBC tax. The Tories are no better. They want to keep the current BBC licence fee. Only Reform will abolish it entirely.",
+    "source": "Nigel Farage",
+    "section": "video",
+    "tier": "main",
+    "image": "https://i4.ytimg.com/vi/gl1tyOPjyeA/hqdefault.jpg",
+    "published": "2026-12-16T11:30:45+00:00",
+    "age_hours": 165.2,
+    "score": 7,
+    "rank": 7
+   },
+   {
+    "title": "President Trump Greets the President of the People's Republic of China",
+    "link": "https://www.youtube.com/watch?v=Yb9OYc7eWts",
+    "summary": "Doral, FL",
+    "source": "The White House",
+    "section": "video",
+    "tier": "main",
+    "image": "https://i2.ytimg.com/vi/Yb9OYc7eWts/hqdefault.jpg",
+    "published": "2026-12-16T02:22:20+00:00",
+    "age_hours": 174.3,
+    "score": 7,
+    "rank": 7
+   },
+   {
+    "title": "IRAN GOES DARK - Nationwide Blackouts - Trump Suffocating IRGC",
+    "link": "https://www.youtube.com/watch?v=p56UeDrYBKo",
+    "summary": "🔴 Become a member of Tousi TV+ at https://tousi.tv ⭐ Explore Tousi Capital: https://tousicapital.com X: @TousiTVOfficial Instagram: @TousiTV TikTok: @TousiTVOfficial",
+    "source": "Tousi TV",
+    "section": "video",
+    "tier": "main",
+    "image": "https://i1.ytimg.com/vi/p56UeDrYBKo/hqdefault.jpg",
+    "published": "2026-12-15T23:22:20+00:00",
+    "age_hours": 177.3,
+    "score": 6,
+    "rank": 6
+   },
+   {
+    "title": "God's Plan",
+    "link": "https://www.youtube.com/shorts/udDSH1YHdIw",
+    "summary": "Dan was born in Northern Ireland and raised in the Plymouth Brethren Christian Church. When he was in his early 20s, he considered walking away from it all – but he knew there was a bigger plan.",
+    "source": "PBCC",
+    "section": "video",
+    "tier": "main",
+    "image": "https://i2.ytimg.com/vi/udDSH1YHdIw/hqdefault.jpg",
+    "published": "2026-12-14T23:00:37+00:00",
+    "age_hours": 201.7,
+    "score": 7,
+    "rank": 7
+   },
+   {
+    "title": "Inside Brussels with Nigel Farage | Exclusive Reform UK Podcast",
+    "link": "https://www.youtube.com/watch?v=zJYtCH1qdIw",
+    "summary": "Go behind-the-scenes with the Reform UK Podcast on my trip to Brussels where I go head to head with Andy Burnham on his EU surrender.",
+    "source": "Nigel Farage",
+    "section": "video",
+    "tier": "main",
+    "image": "https://i3.ytimg.com/vi/zJYtCH1qdIw/hqdefault.jpg",
+    "published": "2026-12-09T17:59:17+00:00",
+    "age_hours": 326.7,
+    "score": 10,
+    "rank": 10
+   }
+  ],
   "tommy": [
    {
     "title": "Tommy Robinson found guilty of harassing two journalists",
@@ -745,7 +993,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-22T12:33:11+00:00",
-    "age_hours": 19.3,
+    "age_hours": 20.1,
     "score": 2,
     "rank": 2
    },
@@ -758,7 +1006,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-22T12:06:00+00:00",
-    "age_hours": 19.8,
+    "age_hours": 20.6,
     "score": 7,
     "rank": 7
    },
@@ -771,7 +1019,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-20T17:56:40+00:00",
-    "age_hours": 61.9,
+    "age_hours": 62.7,
     "score": 2,
     "rank": 2
    },
@@ -784,7 +1032,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-20T00:14:55+00:00",
-    "age_hours": 79.6,
+    "age_hours": 80.4,
     "score": 7,
     "rank": 7
    },
@@ -797,7 +1045,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-19T22:00:00+00:00",
-    "age_hours": 81.9,
+    "age_hours": 82.7,
     "score": 5,
     "rank": 5
    },
@@ -810,7 +1058,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-19T11:16:39+00:00",
-    "age_hours": 92.6,
+    "age_hours": 93.4,
     "score": 2,
     "rank": 2
    },
@@ -823,7 +1071,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-17T09:53:45+00:00",
-    "age_hours": 142.0,
+    "age_hours": 142.8,
     "score": 2,
     "rank": 2
    },
@@ -836,7 +1084,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-17T09:30:00+00:00",
-    "age_hours": 142.4,
+    "age_hours": 143.2,
     "score": 5,
     "rank": 5
    },
@@ -849,7 +1097,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-17T09:15:35+00:00",
-    "age_hours": 142.6,
+    "age_hours": 143.4,
     "score": 2,
     "rank": 2
    },
@@ -862,7 +1110,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-17T08:00:00+00:00",
-    "age_hours": 143.9,
+    "age_hours": 144.7,
     "score": 2,
     "rank": 2
    },
@@ -875,7 +1123,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-17T02:32:54+00:00",
-    "age_hours": 149.3,
+    "age_hours": 150.1,
     "score": 2,
     "rank": 2
    },
@@ -888,7 +1136,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-16T23:51:02+00:00",
-    "age_hours": 152.0,
+    "age_hours": 152.8,
     "score": 2,
     "rank": 2
    },
@@ -901,7 +1149,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-16T21:10:51+00:00",
-    "age_hours": 154.7,
+    "age_hours": 155.5,
     "score": 2,
     "rank": 2
    },
@@ -914,12 +1162,25 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-16T20:05:32+00:00",
-    "age_hours": 155.8,
+    "age_hours": 156.6,
     "score": 2,
     "rank": 2
    }
   ],
   "wars": [
+   {
+    "title": "Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQS3FUczJ5QTVMZGFScmg1MVB6dG9EdEgtTW1uVloteVcwSlNVQzZ2U0hWeXhqSU1OZkFJb28xYkZaWFdIVHlFZHd4NVF0alhzamVtcFhFVzJ6MTF5UEVXS0E5NlpRZkR2WGgya1dMeWhiVTRDRGtybFBoTk9KUXlfQnpCVTlGNkZkVVJtczR5MEVKeW5UVjBOM2t1MFN0VkpHNVh6dGhzUEcyOUtl0gGyAUFVX3lxTFA5T0hJcXJIZWoyWEY3NXotM0ZEbFRxUHVOaDZTMDBCRGpUX2RIZmVoMndENHE1eEpYemQ4VDZReUprWVYyc1QzN3NPdEp5M2U5eFRpUHM4WThUNTBHZjNMMVIyRXMzZENBY0Nmd0h6MlZUeDFuamJaUWV5WFRTREVTWkNqLUhJdHlueDJjNElvSTdVQXRBUDFfWlZmamR4TFhKT0p2eGM4SkduYzVZeUxkUUE?oc=5",
+    "summary": "",
+    "source": "Al Jazeera",
+    "section": "wars",
+    "tier": "main",
+    "image": "",
+    "published": "2026-12-23T08:23:27+00:00",
+    "age_hours": 0.3,
+    "score": 7,
+    "rank": 7
+   },
    {
     "title": "Trump says ‘no immediate plan’ to strike Iran after meeting new Israeli leader",
     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOGFrVWZ1dDg2RzRKU25WNDRlYmdEQVF4WG1ScnhjOEJneXl2WmVua0lrelFJUVFvalMzUnlXTWhQOG85UHVtWXV4aThRU2UxcjVYZzlpSWVGQ1RQVUFicGJRdTJoRkJwczdJNGh3SExjcTUzcHpac09TS25lXzlQT0stMUwtS0U4a3UyVk5ITmJ4eWNiUEN4dlJKZnV2SDVaWHRmcFotOG4?oc=5",
@@ -929,7 +1190,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-23T07:00:00+00:00",
-    "age_hours": 0.9,
+    "age_hours": 1.7,
     "score": 7,
     "rank": 7
    },
@@ -942,7 +1203,20 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-23T06:16:00+00:00",
-    "age_hours": 1.6,
+    "age_hours": 2.4,
+    "score": 7,
+    "rank": 7
+   },
+   {
+    "title": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBtOExuTmlEdTloWjROc3JVeGlPWE1mczNZX01NdlFScVVpMk43ckZQZnNYNDlobERDLWpkb1dqWFk4MzhwZGNfMHl6TE5CMWVBOTVpN2Vpb0xIM1kzLUZBdG5NTDRSdXhtMnZV?oc=5",
+    "summary": "",
+    "source": "NPR",
+    "section": "wars",
+    "tier": "main",
+    "image": "",
+    "published": "2026-12-23T06:11:14+00:00",
+    "age_hours": 2.5,
     "score": 7,
     "rank": 7
    },
@@ -954,21 +1228,8 @@
     "section": "wars",
     "tier": "main",
     "image": "",
-    "published": "2026-12-23T05:49:13+00:00",
-    "age_hours": 2.0,
-    "score": 7,
-    "rank": 7
-   },
-   {
-    "title": "Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQS3FUczJ5QTVMZGFScmg1MVB6dG9EdEgtTW1uVloteVcwSlNVQzZ2U0hWeXhqSU1OZkFJb28xYkZaWFdIVHlFZHd4NVF0alhzamVtcFhFVzJ6MTF5UEVXS0E5NlpRZkR2WGgya1dMeWhiVTRDRGtybFBoTk9KUXlfQnpCVTlGNkZkVVJtczR5MEVKeW5UVjBOM2t1MFN0VkpHNVh6dGhzUEcyOUtl0gGyAUFVX3lxTFA5T0hJcXJIZWoyWEY3NXotM0ZEbFRxUHVOaDZTMDBCRGpUX2RIZmVoMndENHE1eEpYemQ4VDZReUprWVYyc1QzN3NPdEp5M2U5eFRpUHM4WThUNTBHZjNMMVIyRXMzZENBY0Nmd0h6MlZUeDFuamJaUWV5WFRTREVTWkNqLUhJdHlueDJjNElvSTdVQXRBUDFfWlZmamR4TFhKT0p2eGM4SkduYzVZeUxkUUE?oc=5",
-    "summary": "",
-    "source": "Al Jazeera",
-    "section": "wars",
-    "tier": "main",
-    "image": "",
-    "published": "2026-12-23T04:42:27+00:00",
-    "age_hours": 3.2,
+    "published": "2026-12-23T05:48:33+00:00",
+    "age_hours": 2.9,
     "score": 7,
     "rank": 7
    },
@@ -981,7 +1242,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-23T01:19:43+00:00",
-    "age_hours": 6.5,
+    "age_hours": 7.3,
     "score": 7,
     "rank": 7
    },
@@ -994,7 +1255,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-23T01:22:00+00:00",
-    "age_hours": 6.5,
+    "age_hours": 7.3,
     "score": 7,
     "rank": 7
    },
@@ -1002,12 +1263,12 @@
     "title": "Trump Says He’ll Discuss Military Aid With Israel’s Eisenkot",
     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZC1xQVFGdkhEZnpubkt0RklTMGx6TE9RTUhCT2lFQ3Qtekx4V3ozcUZCN0ROdTdocmlPRkVmRk43djR0a2JIWkx1QkZRa0lJQ0RYNXF0NFJUUVFidmRqVVFvRWg3dlVnd1FWei1VVC03ZWNURU1pQ3gtMG1ESEdIM1AxTFZLXzI0UnB0cldtd0pNakZVeTlHSmNScm56SFczUG9YcXk4WnVxYVZwdG5NcA?oc=5",
     "summary": "",
-    "source": "Bloomberg.com",
+    "source": "Bloomberg",
     "section": "wars",
     "tier": "main",
     "image": "",
     "published": "2026-12-23T00:27:00+00:00",
-    "age_hours": 7.4,
+    "age_hours": 8.2,
     "score": 7,
     "rank": 7
    },
@@ -1020,7 +1281,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-23T00:22:30+00:00",
-    "age_hours": 7.5,
+    "age_hours": 8.3,
     "score": 7,
     "rank": 7
    },
@@ -1033,7 +1294,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-22T22:28:35+00:00",
-    "age_hours": 9.4,
+    "age_hours": 10.2,
     "score": 7,
     "rank": 7
    },
@@ -1046,7 +1307,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-22T22:17:03+00:00",
-    "age_hours": 9.6,
+    "age_hours": 10.4,
     "score": 7,
     "rank": 7
    },
@@ -1059,7 +1320,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-22T19:08:18+00:00",
-    "age_hours": 12.7,
+    "age_hours": 13.5,
     "score": 7,
     "rank": 7
    },
@@ -1072,7 +1333,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-22T16:23:31+00:00",
-    "age_hours": 15.5,
+    "age_hours": 16.3,
     "score": 7,
     "rank": 7
    },
@@ -1085,25 +1346,38 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-22T16:24:44+00:00",
-    "age_hours": 15.5,
-    "score": 7,
-    "rank": 7
-   },
-   {
-    "title": "Trump and Israel's Eisenkot to discuss Iran, Gaza, and Syria in first face-to-face talks",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWXFUM01tSEszT1k3dWYtMkl2MmV4Ui1OY1R3M1JtcFctQjRyZGNUajlHUkVJU1QxTENMMzVwVGRva2tMamZ5S1l5ZzBDdHBvZVRyd3hlQ2JzelhMRGRIVkNkYkhzbnd0ckZmaW9VS19JWTI1NU9RenBHU1VUUlZ6MnBRbENjQmZ3NkEyQ3Y0M2xLSzFXT0w0MWRCS1VhLUdwY2l3SVRvOG9iQdIBsgFBVV95cUxQdzJWLTJWOGFXOGxpYnRVMnUtSDduUWg1SWdmNms3WG5rdm5uODVHZnozTS1wbGFNWEN1dE9KYVBQYWJabms4aXVjcUhLSC1Gc3hwZE0yZ2dubC1xZEFzY01ycU1aVGRNYU5zaWVfRDdISmFlbE5nbXRWSDNUVFFFNlZtTm5yZDNBd1Z1a0oyOTRBSnFYc0wwOVpPaTNpZDgyVjREdW1acnZTZlZ6a3FMZkxR?oc=5",
-    "summary": "",
-    "source": "NBC4 Washington",
-    "section": "wars",
-    "tier": "main",
-    "image": "",
-    "published": "2026-12-22T08:32:19+00:00",
-    "age_hours": 23.3,
+    "age_hours": 16.3,
     "score": 7,
     "rank": 7
    }
   ],
   "also": [
+   {
+    "title": "UK renews calls for release of Jimmy Lai following reports of hospitalisation",
+    "link": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
+    "summary": "Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars.",
+    "source": "BBC News",
+    "section": "uk",
+    "tier": "facts",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2bba/live/9d419830-fe70-11f1-b712-a9927e494361.jpg",
+    "published": "2026-12-23T08:04:26+00:00",
+    "age_hours": 0.6,
+    "score": 0,
+    "rank": 3
+   },
+   {
+    "title": "Serbia's student movement finally agrees PM choice two months after Vučić ousted",
+    "link": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
+    "summary": "As former governor of the National Bank of Serbia, Dejan Šoškić is one of very few from the Student List with experience of running a major state institution.",
+    "source": "BBC News",
+    "section": "world",
+    "tier": "facts",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/31b9/live/90489140-fe36-11f1-b462-6bbda1ac84cb.jpg",
+    "published": "2026-12-23T08:03:46+00:00",
+    "age_hours": 0.6,
+    "score": 0,
+    "rank": 3
+   },
    {
     "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
     "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
@@ -1113,9 +1387,22 @@
     "tier": "facts",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1220/live/1dc0c180-fe70-11f1-b712-a9927e494361.jpg",
     "published": "2026-12-23T07:21:26+00:00",
-    "age_hours": 0.5,
+    "age_hours": 1.3,
     "score": 1,
     "rank": 4
+   },
+   {
+    "title": "Royal Navy nuclear sub is first to be dismantled at Scottish yard",
+    "link": "https://www.bbc.co.uk/news/articles/c8vgglv6n2v1o?at_medium=RSS&at_campaign=rss",
+    "summary": "Six decommissioned nuclear submarines are berthed at Rosyth, prompting concern from some about safety.",
+    "source": "BBC News",
+    "section": "uk",
+    "tier": "facts",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6ff2/live/d6202f30-fdfe-11f1-b16b-6d56b4275ee4.jpg",
+    "published": "2026-12-23T06:18:51+00:00",
+    "age_hours": 2.4,
+    "score": 0,
+    "rank": 3
    },
    {
     "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
@@ -1126,7 +1413,7 @@
     "tier": "facts",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/880d/live/565da710-fe6b-11f1-857b-116d6e26972c.jpg",
     "published": "2026-12-23T03:03:02+00:00",
-    "age_hours": 4.8,
+    "age_hours": 5.6,
     "score": 0,
     "rank": 2
    },
@@ -1139,7 +1426,7 @@
     "tier": "facts",
     "image": "https://e3.365dm.com/26/12/1920x1080/skynews-estonia-tank_7440190.jpg?20261223014036",
     "published": "2026-12-23T01:32:00+00:00",
-    "age_hours": 6.3,
+    "age_hours": 7.1,
     "score": 0,
     "rank": 2
    },
@@ -1152,7 +1439,7 @@
     "tier": "facts",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e950/live/5292eb70-fe13-11f1-946f-6352b676968a.jpg",
     "published": "2026-12-23T01:18:57+00:00",
-    "age_hours": 6.6,
+    "age_hours": 7.4,
     "score": 0,
     "rank": 2
    },
@@ -1165,48 +1452,9 @@
     "tier": "facts",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb18/live/1f293ae0-fe5f-11f1-87cb-bf3be5f69e8b.jpg",
     "published": "2026-12-23T01:08:35+00:00",
-    "age_hours": 6.7,
+    "age_hours": 7.5,
     "score": 6,
     "rank": 8
-   },
-   {
-    "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
-    "link": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
-    "summary": "The emergence of one of Brazil's uncontacted tribes has raised questions over national policy",
-    "source": "BBC News",
-    "section": "world",
-    "tier": "facts",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f2d5/live/450d3510-fdfe-11f1-b462-6bbda1ac84cb.jpg",
-    "published": "2026-12-23T00:36:26+00:00",
-    "age_hours": 7.3,
-    "score": 0,
-    "rank": 2
-   },
-   {
-    "title": "Somalia's national airline is back, but for how long can it stay airborne?",
-    "link": "https://www.bbc.co.uk/news/articles/cm93rrk0yd0ko?at_medium=RSS&at_campaign=rss",
-    "summary": "Many obstacles remain including insecurity and inadequate aviation infrastructure, analysts say.",
-    "source": "BBC News",
-    "section": "world",
-    "tier": "facts",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e72c/live/32fe8420-fac8-11f1-ae35-e9a3296410f4.jpg",
-    "published": "2026-12-23T00:23:56+00:00",
-    "age_hours": 7.5,
-    "score": 0,
-    "rank": 2
-   },
-   {
-    "title": "Surrogacy ban in Georgia leaves couples racing to save their embryos",
-    "link": "https://www.bbc.co.uk/news/articles/cw7727lxj6v6o?at_medium=RSS&at_campaign=rss",
-    "summary": "As of early December, organising surrogacy or recruiting surrogates in Georgia is a crime punishable by up to six years in prison.",
-    "source": "BBC News",
-    "section": "world",
-    "tier": "facts",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f9c7/live/089b86c0-fb03-11f1-a65e-c357c97eeb8b.jpg",
-    "published": "2026-12-23T00:24:28+00:00",
-    "age_hours": 7.5,
-    "score": 0,
-    "rank": 2
    }
   ]
  },
@@ -1214,32 +1462,32 @@
   {
    "text": ": Greg is GREAT. Jessica is a loser!!! President DJT Quoted Donald J. Trump",
    "link": "https://www.trumpstruth.org/statuses/44042",
-   "age_hours": 4.4
+   "age_hours": 5.2
   },
   {
    "text": "I am pleased to announce that Jarrod Agen will serve as the White House Communications Director beginning in the New Year. Jarrod has done incredible work as the Executive Director of the National Energy Dominance Council by implementing my Agenda to unleash…",
    "link": "https://www.trumpstruth.org/statuses/44041",
-   "age_hours": 4.4
+   "age_hours": 5.2
   },
   {
    "text": "The New York Times wrote another article trying to disparage my many Victories like Greenland, which is effectively a purchase for ZERO Dollars instead of the 10 Trillion Dollars which some say it’s worth or, Venezuela, which was a Complete and Total Victory,…",
    "link": "https://www.trumpstruth.org/statuses/44039",
-   "age_hours": 14.4
+   "age_hours": 15.2
   },
   {
    "text": "A Contract has just been signed by the Trump Library/Museum for the purchase of the Red Cross Building directly adjacent to the White House. Much like the White House itself, which was in very poor condition when I arrived, 23 months ago, and has now been…",
    "link": "https://www.trumpstruth.org/statuses/44038",
-   "age_hours": 15.1
+   "age_hours": 15.9
   },
   {
    "text": "Witness Bombshell: Political bias kept spy agencies from giving intel on China meddling to Trump: https:// justthenews.com/accountability /watchdogs/witness-bombshell-political-bias-kept-spy-agencies-giving-trump-china",
    "link": "https://www.trumpstruth.org/statuses/44037",
-   "age_hours": 18.5
+   "age_hours": 19.3
   },
   {
    "text": "The Corinthian Column top being hoisted into position at the new White House Ballroom. Very exciting! President DONALD J. TRUMP",
    "link": "https://www.trumpstruth.org/statuses/44036",
-   "age_hours": 33.4
+   "age_hours": 34.2
   }
  ],
  "live": {
