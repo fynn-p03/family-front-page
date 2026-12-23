@@ -265,11 +265,30 @@ def maybe_ai_summaries(sections):
     key = os.environ.get("ANTHROPIC_API_KEY")
     if not key:
         return
-    batch = [a for k, v in sections.items() for a in v]
+    # Remember summaries already written, so each story is only summarised once.
+    cache = {}
+    try:
+        with open("data/news.json") as fh:
+            old = json.load(fh)
+        for v in old.get("sections", {}).values():
+            for a in v:
+                if a.get("ai_summary") and a.get("link"):
+                    cache[a["link"]] = a["summary"]
+    except Exception:
+        pass
+    batch = []
+    for v in sections.values():
+        for a in v:
+            if a.get("link") in cache:
+                a["summary"] = cache[a["link"]]; a["ai_summary"] = True
+            else:
+                batch.append(a)
+    if not batch:
+        return
     prompt = ("For each numbered story, write ONE plain-English sentence (max 30 words) in your own "
               "words saying what happened, neutral tone, British spelling. Do not copy the source's wording. "
               "Return JSON: {\"1\": \"...\", ...}\n\n" +
-              "\n".join(f"{i+1}. {a['title']} — {a['summary']}" for i, a in enumerate(batch)))
+              "\n".join(f"{i+1}. {a['title']} \u2014 {a['summary']}" for i, a in enumerate(batch)))
     body = json.dumps({"model": os.environ.get("MODEL", "claude-haiku-5-5"), "max_tokens": 4000,
                        "messages": [{"role": "user", "content": prompt}]}).encode()
     req = urllib.request.Request("https://api.anthropic.com/v1/messages", body,
