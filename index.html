@@ -103,6 +103,7 @@ aside .row small{font-size:.72rem;color:var(--mute);text-transform:uppercase;let
 footer{background:var(--navy);color:#9fb6c6;font-size:.82rem;padding:26px 0}
 footer b{color:#fff}
 .empty{padding:40px 0;color:var(--mute)}
+.xbox{max-width:620px;margin:0 auto}.xbox .note{margin-top:10px}
 </style>
 </head>
 <body>
@@ -129,8 +130,10 @@ footer b{color:#fff}
 </div></footer>
 
 <script>
-const TABS=[["all","Top stories"],["uk","UK"],["us","USA"],["world","World"],["faith","Faith"],["wars","Wars"],["tommy","Tommy Robinson"],["video","Watch"]];
+const TABS=[["all","Top stories"],["uk","UK"],["us","USA"],["world","World"],["faith","Faith"],["wars","Wars"],["tommy","Tommy Robinson"],["video","Watch"],["x","X Updates"]];
 const LABEL={uk:"UK",us:"USA",world:"World",wars:"Wars",faith:"Faith",tommy:"Tommy Robinson",video:"Watch"};
+const XACC=[["TousiTV","Tousi TV"],["RapidResponse47","Rapid Response 47"],["GBNEWS","GB News"],["Nigel_Farage","Nigel Farage"],["reformparty_uk","Reform UK"],["nickshirley","Nick Shirley"]];
+let xsel="TousiTV";
 let D,tab="all",vf="";
 const $=s=>document.querySelector(s);
 const esc=s=>(s||"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
@@ -167,8 +170,11 @@ function render(){
   } else if(tab==="video"){
     const all=D.sections.video||[]; const chs=[...new Set(all.map(a=>a.source))];
     html=`<div class="chips"><button data-v="" class="${vf?"":"on"}">All channels</button>${chs.map(c=>`<button data-v="${esc(c)}" class="${vf===c?"on":""}">${esc(c)}</button>`).join("")}</div>`+layout(all.filter(a=>!vf||a.source===vf));
+  } else if(tab==="x"){
+    html=`<div class="chips">${XACC.map(([h,n])=>`<button data-x="${h}" class="${xsel===h?"on":""}">${n}</button>`).join("")}</div><div class="xbox"><a class="twitter-timeline" data-height="900" data-dnt="true" data-chrome="noheader nofooter" href="https://twitter.com/${xsel}?ref_src=twsrc%5Etfw">Posts by ${xsel}</a><p class="note">Live posts from X. If the box is empty, <a href="https://x.com/${xsel}" target="_blank" rel="noopener">open ${xsel} on X</a>.</p></div>`;
   } else html=layout(D.sections[tab]||[]);
   $("#out").innerHTML=html;
+  if(tab==="x"){ if(window.twttr&&twttr.widgets) twttr.widgets.load($("#out")); else {const s=document.createElement("script");s.src="https://platform.twitter.com/widgets.js";s.async=true;document.body.appendChild(s);} }
   const also=D.sections.also.map(a=>`<a class="row" ${link(a)}><small>${esc(a.source)} · ${ago(a.age_hours)}</small><span>${esc(a.title)}</span></a>`).join("");
   const vids=(D.sections.video||[]).slice(0,3).map(a=>`<a class="row" ${link(a)}><small>${esc(a.source)} · ${ago(a.age_hours)}</small><span>${esc(a.title)}</span></a>`).join("");
   const L=D.live||{};
@@ -181,7 +187,7 @@ function render(){
 fetch("data/news.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{
   D=d;
   $("#nav").innerHTML=TABS.map(([k,l])=>`<button data-t="${k}">${l}</button>`).join("");
-  $("#out").onclick=e=>{const b=e.target.closest(".chips button");if(b){vf=b.dataset.v;render()}};
+  $("#out").onclick=e=>{const b=e.target.closest(".chips button");if(b){if(b.dataset.x){xsel=b.dataset.x}else{vf=b.dataset.v}render()}};
   $("#nav").onclick=e=>{const t=e.target.dataset.t;if(t){tab=t;render();window.scrollTo({top:0})}};
   $("#date").textContent=new Date().toLocaleDateString("en-GB",{weekday:"long",day:"numeric",month:"long",year:"numeric"});
   $("#upd").textContent="Updated "+new Date(d.updated).toLocaleTimeString("en-GB",{hour:"2-digit",minute:"2-digit"})+".";

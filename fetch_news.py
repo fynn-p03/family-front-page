@@ -27,6 +27,7 @@ FEEDS = [
     ("Google News",   "wars",  "main",  "https://news.google.com/rss/search?q=%28Israel+OR+Gaza+OR+Iran+OR+Hezbollah+OR+Lebanon+OR+Houthi%29+%28strike+OR+war+OR+ceasefire%29+when:2d&hl=en-GB&gl=GB&ceid=GB:en"),
     ("Google News",   "wars",  "main",  "https://news.google.com/rss/search?q=%28Sudan+OR+Congo+OR+Myanmar+OR+Taiwan+OR+Syria%29+%28war+OR+fighting+OR+conflict%29+when:2d&hl=en-GB&gl=GB&ceid=GB:en"),
     ("Nigel Farage", "video", "main", "https://www.youtube.com/feeds/videos.xml?channel_id=UCLNgS-wbHodu_lsh1k8DzBQ"),
+    ("Nick Shirley", "video", "main", "https://www.youtube.com/feeds/videos.xml?channel_id=UC2Uioh1tYQkNuHLSBpzdfCg"),
     ("Reform UK", "video", "main", "https://www.youtube.com/feeds/videos.xml?channel_id=UC1uGcWCrFTcoUzAaW7JRRMA"),
     ("PBCC", "video", "main", "https://www.youtube.com/feeds/videos.xml?channel_id=UC76fGueDJBbLvhs988yTBXQ"),
     ("GB News", "video", "main", "https://www.youtube.com/feeds/videos.xml?channel_id=UC0vn8ISa4LKMunLbzaXLnOQ"),
