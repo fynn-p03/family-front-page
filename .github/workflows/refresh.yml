@@ -1,6 +1,6 @@
 name: Refresh news
 on:
-  schedule: [{cron: "*/30 * * * *"}]
+  schedule: [{cron: "0 * * * *"}]
   workflow_dispatch:
 permissions: {contents: write}
 jobs:
