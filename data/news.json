@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T20:25:02.359011+00:00",
+ "updated": "2026-12-25T20:59:39.615570+00:00",
  "sections": {
   "uk": [
    {
@@ -11,7 +11,7 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/69003896/origin.png",
     "published": "2026-12-25T06:00:04+00:00",
-    "age_hours": 14.4,
+    "age_hours": 15.0,
     "score": 10,
     "rank": 11
    },
@@ -24,7 +24,7 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/68996644/origin.jpg",
     "published": "2026-12-24T08:35:46+00:00",
-    "age_hours": 35.8,
+    "age_hours": 36.4,
     "score": 11,
     "rank": 9
    },
@@ -37,7 +37,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-25T10:30:00+00:00",
-    "age_hours": 9.9,
+    "age_hours": 10.5,
     "score": 6,
     "rank": 7
    },
@@ -50,7 +50,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-25T10:17:00+00:00",
-    "age_hours": 10.1,
+    "age_hours": 10.7,
     "score": 6,
     "rank": 7
    },
@@ -63,7 +63,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-25T09:45:00+00:00",
-    "age_hours": 10.7,
+    "age_hours": 11.2,
     "score": 6,
     "rank": 7
    },
@@ -76,7 +76,7 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/69008024/origin.jpg",
     "published": "2026-12-25T07:28:02+00:00",
-    "age_hours": 13.0,
+    "age_hours": 13.5,
     "score": 6,
     "rank": 7
    },
@@ -89,21 +89,8 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/69010735/origin.png",
     "published": "2026-12-25T19:35:34+00:00",
-    "age_hours": 0.8,
+    "age_hours": 1.4,
     "score": 3,
-    "rank": 6
-   },
-   {
-    "title": "UK records warmest Christmas Day morning ever as temperatures climb to 12.8C",
-    "link": "https://www.gbnews.com/weather/uk-weather-christmas-day-warmest-record",
-    "summary": "Temperatures have stayed above 12.8C this morning as the UK recorded its warmest Christmas Day morning ever. A new provisional minimum temperature record, which is the lowest temperature in a day, was set overnight when temperatures remained higher than…",
-    "source": "GB News",
-    "section": "uk",
-    "tier": "main",
-    "image": "https://assets.rbl.ms/69009457/origin.jpg",
-    "published": "2026-12-25T12:53:13+00:00",
-    "age_hours": 7.5,
-    "score": 4,
     "rank": 6
    },
    {
@@ -115,7 +102,7 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/69009012/origin.webp",
     "published": "2026-12-25T11:26:20+00:00",
-    "age_hours": 9.0,
+    "age_hours": 9.6,
     "score": 5,
     "rank": 6
    },
@@ -128,9 +115,22 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/69007172/origin.jpg",
     "published": "2026-12-25T03:28:54+00:00",
-    "age_hours": 16.9,
+    "age_hours": 17.5,
     "score": 6,
     "rank": 6
+   },
+   {
+    "title": "UK records warmest Christmas Day morning ever as temperatures climb to 12.8C",
+    "link": "https://www.gbnews.com/weather/uk-weather-christmas-day-warmest-record",
+    "summary": "Temperatures have stayed above 12.8C this morning as the UK recorded its warmest Christmas Day morning ever. A new provisional minimum temperature record, which is the lowest temperature in a day, was set overnight when temperatures remained higher than…",
+    "source": "GB News",
+    "section": "uk",
+    "tier": "main",
+    "image": "https://assets.rbl.ms/69009457/origin.jpg",
+    "published": "2026-12-25T12:53:13+00:00",
+    "age_hours": 8.1,
+    "score": 4,
+    "rank": 5
    },
    {
     "title": "Piddington's Christmas message to Andy Burnham is simple answer our questions",
@@ -141,9 +141,9 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/68673592/origin.png",
     "published": "2026-12-25T18:01:04+00:00",
-    "age_hours": 2.4,
+    "age_hours": 3.0,
     "score": 2,
-    "rank": 5
+    "rank": 4
    },
    {
     "title": "Scouse identity can create ‘racist’ barrier to belonging, Labour council claims",
@@ -154,9 +154,9 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/69010010/origin.png",
     "published": "2026-12-25T17:39:41+00:00",
-    "age_hours": 2.8,
+    "age_hours": 3.3,
     "score": 2,
-    "rank": 5
+    "rank": 4
    },
    {
     "title": "Children left in tears as £35 Christmas drive-in cinema descends into gridlock with families turned away",
@@ -167,7 +167,7 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/69010485/origin.png",
     "published": "2026-12-25T17:14:58+00:00",
-    "age_hours": 3.2,
+    "age_hours": 3.7,
     "score": 2,
     "rank": 4
    },
@@ -180,7 +180,7 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/69009982/origin.jpg",
     "published": "2026-12-25T14:27:17+00:00",
-    "age_hours": 6.0,
+    "age_hours": 6.5,
     "score": 2,
     "rank": 4
    }
@@ -195,7 +195,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/musa-nigeria-1.jpg?ve=1&tl=1",
     "published": "2026-12-25T11:00:09-05:00",
-    "age_hours": 4.4,
+    "age_hours": 5.0,
     "score": 9,
     "rank": 11
    },
@@ -208,7 +208,7 @@
     "tier": "main",
     "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F153057335.jpg?quality%3D90%26strip%3Dall",
     "published": "2026-12-25T14:11:11-05:00",
-    "age_hours": 1.2,
+    "age_hours": 1.8,
     "score": 6,
     "rank": 9
    },
@@ -221,7 +221,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/1200/675/trump-campaign-rally-midterms.png?ve=1&tl=1",
     "published": "2026-12-25T14:00:57-05:00",
-    "age_hours": 1.4,
+    "age_hours": 2.0,
     "score": 6,
     "rank": 9
    },
@@ -234,7 +234,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/donald-trump-norad-call.jpg?ve=1&tl=1",
     "published": "2026-12-25T11:48:28-05:00",
-    "age_hours": 3.6,
+    "age_hours": 4.2,
     "score": 6,
     "rank": 8
    },
@@ -247,7 +247,7 @@
     "tier": "main",
     "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Ftrump-christmas-comp.jpg?quality%3D90%26strip%3Dall",
     "published": "2026-12-25T11:16:28-05:00",
-    "age_hours": 4.1,
+    "age_hours": 4.7,
     "score": 6,
     "rank": 8
    },
@@ -260,7 +260,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/12/1200/675/donald-trump-marijuana-drug-executive-order-oval-office-white-house-dc-001.jpg?ve=1&tl=1",
     "published": "2026-12-25T06:00:16-05:00",
-    "age_hours": 9.4,
+    "age_hours": 10.0,
     "score": 6,
     "rank": 7
    },
@@ -273,20 +273,7 @@
     "tier": "main",
     "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fus-president-donald-trump-speaks-153038367.jpg?quality%3D90%26strip%3Dall",
     "published": "2026-12-25T00:09:16-05:00",
-    "age_hours": 15.3,
-    "score": 6,
-    "rank": 7
-   },
-   {
-    "title": "Here’s What’s On The Democrats’ Christmas Wish List For 2027",
-    "link": "https://www.dailywire.com/news/whats-on-the-incoming-congresss-democratic-christmas-wish-list",
-    "summary": "The incoming Democratic Congress has a Christmas list a mile long, which has Republicans hoping Santa Trump will deliver a stocking full of vetoes. Incoming Senate Majority Leader Chuck Schumer (D-NY) this month unveiled Democrats’ sweeping agenda, which…",
-    "source": "Daily Wire",
-    "section": "us",
-    "tier": "main",
-    "image": "https://dw-wp-production.imgix.net/2026/12/Gemini_Generated_Image_aabb7443d58febff-1-scaled.jpeg",
-    "published": "2026-12-25T05:00:48+00:00",
-    "age_hours": 15.4,
+    "age_hours": 15.8,
     "score": 6,
     "rank": 7
    },
@@ -299,7 +286,7 @@
     "tier": "main",
     "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2FCOMP-4-2.jpg?quality%3D90%26strip%3Dall",
     "published": "2026-12-24T13:41:07-05:00",
-    "age_hours": 25.7,
+    "age_hours": 26.3,
     "score": 9,
     "rank": 7
    },
@@ -312,8 +299,21 @@
     "tier": "main",
     "image": "https://dw-wp-production.imgix.net/2026/12/GettyImages-2302750302.jpg",
     "published": "2026-12-25T07:56:06+00:00",
-    "age_hours": 12.5,
+    "age_hours": 13.1,
     "score": 5,
+    "rank": 6
+   },
+   {
+    "title": "Here’s What’s On The Democrats’ Christmas Wish List For 2027",
+    "link": "https://www.dailywire.com/news/whats-on-the-incoming-congresss-democratic-christmas-wish-list",
+    "summary": "The incoming Democratic Congress has a Christmas list a mile long, which has Republicans hoping Santa Trump will deliver a stocking full of vetoes. Incoming Senate Majority Leader Chuck Schumer (D-NY) this month unveiled Democrats’ sweeping agenda, which…",
+    "source": "Daily Wire",
+    "section": "us",
+    "tier": "main",
+    "image": "https://dw-wp-production.imgix.net/2026/12/Gemini_Generated_Image_aabb7443d58febff-1-scaled.jpeg",
+    "published": "2026-12-25T05:00:48+00:00",
+    "age_hours": 16.0,
+    "score": 6,
     "rank": 6
    },
    {
@@ -325,7 +325,7 @@
     "tier": "main",
     "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Ftrump-says-likes-john-mcentee-153038556.jpg?quality%3D90%26strip%3Dall",
     "published": "2026-12-24T22:50:44-05:00",
-    "age_hours": 16.6,
+    "age_hours": 17.1,
     "score": 6,
     "rank": 6
    },
@@ -338,7 +338,7 @@
     "tier": "main",
     "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fcomp-GettyImages-2310717976.jpg?quality%3D90%26strip%3Dall",
     "published": "2026-12-24T18:39:32-05:00",
-    "age_hours": 20.8,
+    "age_hours": 21.3,
     "score": 6,
     "rank": 6
    },
@@ -351,7 +351,7 @@
     "tier": "main",
     "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F153028745.jpg?quality%3D90%26strip%3Dall",
     "published": "2026-12-24T18:34:12-05:00",
-    "age_hours": 20.8,
+    "age_hours": 21.4,
     "score": 6,
     "rank": 6
    },
@@ -364,7 +364,7 @@
     "tier": "main",
     "image": "https://dw-wp-production.imgix.net/2026/12/GettyImages-883256548.jpg",
     "published": "2026-12-24T12:15:15+00:00",
-    "age_hours": 32.2,
+    "age_hours": 32.7,
     "score": 7,
     "rank": 5
    }
@@ -379,7 +379,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/trump-melania-NORAD-calls-reporters.jpg?ve=1&tl=1",
     "published": "2026-12-24T18:59:05-05:00",
-    "age_hours": 20.4,
+    "age_hours": 21.0,
     "score": 10,
     "rank": 10
    },
@@ -392,7 +392,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/04/931/523/donald-trump-wh-april-2026.jpg?ve=1&tl=1",
     "published": "2026-12-24T22:10:26-05:00",
-    "age_hours": 17.2,
+    "age_hours": 17.8,
     "score": 6,
     "rank": 6
    },
@@ -405,7 +405,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/Hossein-Mohebbi.jpg?ve=1&tl=1",
     "published": "2026-12-25T14:15:48-05:00",
-    "age_hours": 1.2,
+    "age_hours": 1.7,
     "score": 2,
     "rank": 5
    },
@@ -418,7 +418,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/russian-tanks-kyiv.jpg?ve=1&tl=1",
     "published": "2026-12-25T10:27:46-05:00",
-    "age_hours": 5.0,
+    "age_hours": 5.5,
     "score": 3,
     "rank": 5
    },
@@ -431,7 +431,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/liverpool-christmas-market-st-george-plateau.jpg?ve=1&tl=1",
     "published": "2026-12-24T14:10:39-05:00",
-    "age_hours": 25.2,
+    "age_hours": 25.8,
     "score": 7,
     "rank": 5
    },
@@ -444,7 +444,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/sants-jerusalem.jpg?ve=1&tl=1",
     "published": "2026-12-24T09:53:36-05:00",
-    "age_hours": 29.5,
+    "age_hours": 30.1,
     "score": 7,
     "rank": 5
    },
@@ -457,7 +457,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/zelensky-macron-ballistic-missile-defence-coalition.jpg?ve=1&tl=1",
     "published": "2026-12-24T09:12:42-05:00",
-    "age_hours": 30.2,
+    "age_hours": 30.8,
     "score": 7,
     "rank": 5
    },
@@ -470,22 +470,9 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/trump-g20-presser.jpg?ve=1&tl=1",
     "published": "2026-12-23T20:07:52-05:00",
-    "age_hours": 43.3,
+    "age_hours": 43.9,
     "score": 7,
     "rank": 5
-   },
-   {
-    "title": "Mysterious killing of Iranian scientist puts Tehran’s suspected chemical weapons program in spotlight",
-    "link": "https://www.foxnews.com/world/mysterious-killing-iranian-scientist-puts-tehrans-suspected-chemical-weapons-program-spotlight",
-    "summary": "Donald Trump and Gadi Eisenkot reportedly agreed to expand their Iran strategy beyond nuclear weapons, and Eisenkot vowed chemical weapons use will pay a price.",
-    "source": "Fox News",
-    "section": "world",
-    "tier": "main",
-    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/03/1200/675/iran-missile.jpg?ve=1&tl=1",
-    "published": "2026-12-23T15:56:53-05:00",
-    "age_hours": 47.5,
-    "score": 6,
-    "rank": 4
    },
    {
     "title": "Beirut replaces burned Christmas tree as Hezbollah pauses protests over disarmament standoff",
@@ -496,7 +483,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/beruit-christmas-tree-repair.jpg?ve=1&tl=1",
     "published": "2026-12-24T17:04:48-05:00",
-    "age_hours": 22.3,
+    "age_hours": 22.9,
     "score": 2,
     "rank": 2
    },
@@ -509,7 +496,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/halal-food-advertisement.jpg?ve=1&tl=1",
     "published": "2026-12-24T13:28:26-05:00",
-    "age_hours": 25.9,
+    "age_hours": 26.5,
     "score": 2,
     "rank": 0
    },
@@ -522,7 +509,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/catherine-pollard.jpg?ve=1&tl=1",
     "published": "2026-12-23T19:16:57-05:00",
-    "age_hours": 44.1,
+    "age_hours": 44.7,
     "score": 2,
     "rank": 0
    }
@@ -537,7 +524,7 @@
     "tier": "main",
     "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/31/273123_w_550_367_635_292.jpg?v=20261225135301",
     "published": "2026-12-25T12:01:24-05:00",
-    "age_hours": 3.4,
+    "age_hours": 4.0,
     "score": 7,
     "rank": 9
    },
@@ -550,7 +537,7 @@
     "tier": "main",
     "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273211_w_550_366_475_299.jpg?v=20261225114000",
     "published": "2026-12-25T08:18:34-05:00",
-    "age_hours": 7.1,
+    "age_hours": 7.7,
     "score": 4,
     "rank": 6
    },
@@ -563,7 +550,7 @@
     "tier": "main",
     "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273238_w_550_413_588_437.jpg?v=20261225112335",
     "published": "2026-12-25T00:52:09-05:00",
-    "age_hours": 14.5,
+    "age_hours": 15.1,
     "score": 5,
     "rank": 6
    },
@@ -576,20 +563,7 @@
     "tier": "main",
     "image": "https://i.swncdn.com/media/950w/via/images/2023/11/29/33780/33780-unsplashjessica-fadal_source_file.jpg",
     "published": "2026-12-25T00:06:00-05:00",
-    "age_hours": 15.3,
-    "score": 5,
-    "rank": 6
-   },
-   {
-    "title": "Whose son is Jesus? The Bible gives 5 answers",
-    "link": "https://www.christianpost.com/voices/whose-son-is-jesus-the-bible-gives-5-answers.html",
-    "summary": "Many of us will hear Isaiah's promise this Christmas that \"to us a son is given.\" But whose Son is He? The Bible's five answers show why Christ is all we need Him to be.",
-    "source": "Christian Post",
-    "section": "faith",
-    "tier": "main",
-    "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273232_w_550_309_547_177.jpg?v=20261225002839",
-    "published": "2026-12-25T00:07:01-05:00",
-    "age_hours": 15.3,
+    "age_hours": 15.9,
     "score": 5,
     "rank": 6
    },
@@ -602,7 +576,20 @@
     "tier": "main",
     "image": "https://i.swncdn.com/media/950w/via/images/2022/12/19/28816/28816-istockgetty-images-plusmanaemedia-1_source_file.jpg",
     "published": "2026-12-25T00:03:00-05:00",
-    "age_hours": 15.4,
+    "age_hours": 15.9,
+    "score": 5,
+    "rank": 6
+   },
+   {
+    "title": "Whose son is Jesus? The Bible gives 5 answers",
+    "link": "https://www.christianpost.com/voices/whose-son-is-jesus-the-bible-gives-5-answers.html",
+    "summary": "Many of us will hear Isaiah's promise this Christmas that \"to us a son is given.\" But whose Son is He? The Bible's five answers show why Christ is all we need Him to be.",
+    "source": "Christian Post",
+    "section": "faith",
+    "tier": "main",
+    "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273232_w_550_309_547_177.jpg?v=20261225002839",
+    "published": "2026-12-25T00:07:01-05:00",
+    "age_hours": 15.9,
     "score": 5,
     "rank": 6
    },
@@ -615,7 +602,7 @@
     "tier": "main",
     "image": "https://media.swncdn.com/via/images/2023/11/14/33583/33583-istockgetty-images-plusolga-yefimova_source_file.jpg",
     "published": "2026-12-25T01:05:00-05:00",
-    "age_hours": 14.3,
+    "age_hours": 14.9,
     "score": 4,
     "rank": 5
    },
@@ -628,7 +615,7 @@
     "tier": "main",
     "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273247_w_550_388_653_335.jpg?v=20261225000823",
     "published": "2026-12-24T23:21:53-05:00",
-    "age_hours": 16.1,
+    "age_hours": 16.6,
     "score": 5,
     "rank": 5
    },
@@ -641,7 +628,7 @@
     "tier": "main",
     "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/31/273156_w_550_367_293_88.jpg?v=20261224110629",
     "published": "2026-12-24T11:03:03-05:00",
-    "age_hours": 28.4,
+    "age_hours": 28.9,
     "score": 7,
     "rank": 5
    },
@@ -678,7 +665,7 @@
     "tier": "main",
     "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273239_w_550_299.jpg?v=20261224174228",
     "published": "2026-12-24T17:31:54-05:00",
-    "age_hours": 21.9,
+    "age_hours": 22.5,
     "score": 4,
     "rank": 4
    },
@@ -691,7 +678,7 @@
     "tier": "main",
     "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273243_w_550_309.jpg?v=20261224184917",
     "published": "2026-12-24T16:25:01-05:00",
-    "age_hours": 23.0,
+    "age_hours": 23.6,
     "score": 4,
     "rank": 4
    },
@@ -718,7 +705,7 @@
     "tier": "main",
     "image": "https://i1.ytimg.com/vi/8NRX8BFaS9o/hqdefault.jpg",
     "published": "2026-12-25T11:00:11+00:00",
-    "age_hours": 9.4,
+    "age_hours": 10.0,
     "score": 6,
     "rank": 6
    },
@@ -731,7 +718,7 @@
     "tier": "main",
     "image": "https://i1.ytimg.com/vi/xZGUWgPfkTw/hqdefault.jpg",
     "published": "2026-12-25T08:00:38+00:00",
-    "age_hours": 12.4,
+    "age_hours": 13.0,
     "score": 7,
     "rank": 7
    },
@@ -744,7 +731,7 @@
     "tier": "main",
     "image": "https://i1.ytimg.com/vi/lQrHDpcIkAE/hqdefault.jpg",
     "published": "2026-12-25T04:00:32+00:00",
-    "age_hours": 16.4,
+    "age_hours": 17.0,
     "score": 2,
     "rank": 2
    },
@@ -757,7 +744,7 @@
     "tier": "main",
     "image": "https://i1.ytimg.com/vi/t1-SK0YdWuM/hqdefault.jpg",
     "published": "2026-12-25T02:00:10+00:00",
-    "age_hours": 18.4,
+    "age_hours": 19.0,
     "score": 2,
     "rank": 2
    },
@@ -770,7 +757,7 @@
     "tier": "main",
     "image": "https://i4.ytimg.com/vi/GlD2m7b3IU0/hqdefault.jpg",
     "published": "2026-12-25T01:22:49+00:00",
-    "age_hours": 19.0,
+    "age_hours": 19.6,
     "score": 6,
     "rank": 6
    },
@@ -783,7 +770,7 @@
     "tier": "main",
     "image": "https://i3.ytimg.com/vi/VIfOEl5xCKo/hqdefault.jpg",
     "published": "2026-12-24T22:27:20+00:00",
-    "age_hours": 22.0,
+    "age_hours": 22.5,
     "score": 6,
     "rank": 6
    },
@@ -796,7 +783,7 @@
     "tier": "main",
     "image": "https://i4.ytimg.com/vi/ShHAwTUj9a8/hqdefault.jpg",
     "published": "2026-12-24T19:55:20+00:00",
-    "age_hours": 24.5,
+    "age_hours": 25.1,
     "score": 3,
     "rank": 3
    },
@@ -809,7 +796,7 @@
     "tier": "main",
     "image": "https://i2.ytimg.com/vi/EYJXnuEPY30/hqdefault.jpg",
     "published": "2026-12-24T11:00:38+00:00",
-    "age_hours": 33.4,
+    "age_hours": 34.0,
     "score": 9,
     "rank": 9
    },
@@ -822,7 +809,7 @@
     "tier": "main",
     "image": "https://i2.ytimg.com/vi/uq_ZGNlSLtA/hqdefault.jpg",
     "published": "2026-12-23T12:30:29+00:00",
-    "age_hours": 55.9,
+    "age_hours": 56.5,
     "score": 7,
     "rank": 7
    },
@@ -835,7 +822,7 @@
     "tier": "main",
     "image": "https://i3.ytimg.com/vi/2kWoiE3_qZs/hqdefault.jpg",
     "published": "2026-12-23T11:40:23+00:00",
-    "age_hours": 56.7,
+    "age_hours": 57.3,
     "score": 7,
     "rank": 7
    },
@@ -848,7 +835,7 @@
     "tier": "main",
     "image": "https://i2.ytimg.com/vi/9YoC172HTyA/hqdefault.jpg",
     "published": "2026-12-22T23:48:31+00:00",
-    "age_hours": 68.6,
+    "age_hours": 69.2,
     "score": 7,
     "rank": 7
    },
@@ -861,7 +848,7 @@
     "tier": "main",
     "image": "https://i2.ytimg.com/vi/ukO_m925uDc/hqdefault.jpg",
     "published": "2026-12-22T23:10:27+00:00",
-    "age_hours": 69.2,
+    "age_hours": 69.8,
     "score": 6,
     "rank": 6
    },
@@ -874,7 +861,7 @@
     "tier": "main",
     "image": "https://i3.ytimg.com/vi/Bk6vTGFKPM8/hqdefault.jpg",
     "published": "2026-12-22T08:26:45+00:00",
-    "age_hours": 84.0,
+    "age_hours": 84.5,
     "score": 8,
     "rank": 8
    },
@@ -887,7 +874,7 @@
     "tier": "main",
     "image": "https://i2.ytimg.com/vi/UHxjEKi4iBc/hqdefault.jpg",
     "published": "2026-12-21T23:00:15+00:00",
-    "age_hours": 93.4,
+    "age_hours": 94.0,
     "score": 7,
     "rank": 7
    },
@@ -900,7 +887,7 @@
     "tier": "main",
     "image": "https://i2.ytimg.com/vi/9H7CTbUsrAQ/hqdefault.jpg",
     "published": "2026-12-21T20:39:52+00:00",
-    "age_hours": 95.8,
+    "age_hours": 96.3,
     "score": 6,
     "rank": 6
    },
@@ -913,7 +900,7 @@
     "tier": "main",
     "image": "https://i2.ytimg.com/vi/595kXDNdgWI/hqdefault.jpg",
     "published": "2026-12-18T17:00:25+00:00",
-    "age_hours": 171.4,
+    "age_hours": 172.0,
     "score": 8,
     "rank": 8
    },
@@ -926,7 +913,7 @@
     "tier": "main",
     "image": "https://i4.ytimg.com/vi/7foYvCN28E8/hqdefault.jpg",
     "published": "2026-12-17T16:32:48+00:00",
-    "age_hours": 195.9,
+    "age_hours": 196.4,
     "score": 6,
     "rank": 6
    },
@@ -939,7 +926,7 @@
     "tier": "main",
     "image": "https://i2.ytimg.com/vi/aRl94A3-7Qg/hqdefault.jpg",
     "published": "2026-12-16T13:16:42+00:00",
-    "age_hours": 223.1,
+    "age_hours": 223.7,
     "score": 7,
     "rank": 7
    },
@@ -952,7 +939,7 @@
     "tier": "main",
     "image": "https://i4.ytimg.com/vi/gl1tyOPjyeA/hqdefault.jpg",
     "published": "2026-12-16T11:30:45+00:00",
-    "age_hours": 224.9,
+    "age_hours": 225.5,
     "score": 7,
     "rank": 7
    },
@@ -965,7 +952,7 @@
     "tier": "main",
     "image": "https://i1.ytimg.com/vi/p56UeDrYBKo/hqdefault.jpg",
     "published": "2026-12-15T23:22:20+00:00",
-    "age_hours": 237.0,
+    "age_hours": 237.6,
     "score": 6,
     "rank": 6
    },
@@ -978,7 +965,7 @@
     "tier": "main",
     "image": "https://i2.ytimg.com/vi/udDSH1YHdIw/hqdefault.jpg",
     "published": "2026-12-14T23:00:37+00:00",
-    "age_hours": 261.4,
+    "age_hours": 262.0,
     "score": 7,
     "rank": 7
    },
@@ -991,7 +978,7 @@
     "tier": "main",
     "image": "https://i2.ytimg.com/vi/eQuppChgn-E/hqdefault.jpg",
     "published": "2026-12-14T18:00:04+00:00",
-    "age_hours": 266.4,
+    "age_hours": 267.0,
     "score": 6,
     "rank": 6
    },
@@ -1004,7 +991,7 @@
     "tier": "main",
     "image": "https://i1.ytimg.com/vi/LNZbDtjHtdY/hqdefault.jpg",
     "published": "2026-12-13T18:17:10+00:00",
-    "age_hours": 290.1,
+    "age_hours": 290.7,
     "score": 6,
     "rank": 6
    },
@@ -1017,7 +1004,7 @@
     "tier": "main",
     "image": "https://i2.ytimg.com/vi/9m-6wOtRKSs/hqdefault.jpg",
     "published": "2026-12-12T22:24:02+00:00",
-    "age_hours": 310.0,
+    "age_hours": 310.6,
     "score": 6,
     "rank": 6
    }
@@ -1032,20 +1019,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-25T15:12:21+00:00",
-    "age_hours": 5.2,
-    "score": 2,
-    "rank": 2
-   },
-   {
-    "title": "Full Christmas day menu for prisoners and what they eat behind bars",
-    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOV0VWYWp3TDhpUndNMS1Tc1JrVmlBWGVmOFFHQ1JSb0hENTNNX29QQ21WcXVRVVd1NEw0TjYyRXFndjF4U1hyR0FIazRWZV9MRnpSekFJaVV2a3FFUjJWd0lBTzhBMWZGelNubHg0TFJtSlpha0drZkJGRllCOThaVVdreDVHeTVGWllF?oc=5",
-    "summary": "",
-    "source": "Daily Star",
-    "section": "tommy",
-    "tier": "main",
-    "image": "",
-    "published": "2026-12-25T13:07:00+00:00",
-    "age_hours": 7.3,
+    "age_hours": 5.8,
     "score": 2,
     "rank": 2
    },
@@ -1058,7 +1032,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-25T10:26:44+00:00",
-    "age_hours": 10.0,
+    "age_hours": 10.5,
     "score": 6,
     "rank": 6
    },
@@ -1071,7 +1045,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-25T10:03:26+00:00",
-    "age_hours": 10.4,
+    "age_hours": 10.9,
     "score": 2,
     "rank": 2
    },
@@ -1084,7 +1058,20 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-25T09:11:13+00:00",
-    "age_hours": 11.2,
+    "age_hours": 11.8,
+    "score": 2,
+    "rank": 2
+   },
+   {
+    "title": "Rowan Williams’ Christmas reminder is unfortunate timing for Harry Potter | The Independent - newspaper",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNVTJTbFRfM1lrUXpidzN0Tzg5LVRkRFJaeGV2eE5ScUZVQzNQMkxES1RMRUxGT2Z4QmkyOHFLSXNSdzhyd3BoYWxsRmp6N29kYVNlTTI0SGJRaWRFZU1PNUtjbGU1R3JYM2RKdHpjM1ZjcERmc2xmUVBNNEdQOHc3bmJXSVpuVFZqU3J6RFFjQnVQSzBMRmZhUF9YbEkxT2t1NGg0WGZDV285dWRheDc0eEdHNDl0VENBU1VUbWF6bzVuTm9PUXN3cERn?oc=5",
+    "summary": "",
+    "source": "Magzter",
+    "section": "tommy",
+    "tier": "main",
+    "image": "",
+    "published": "2026-12-25T06:24:34+00:00",
+    "age_hours": 14.6,
     "score": 2,
     "rank": 2
    },
@@ -1097,7 +1084,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-25T05:06:54+00:00",
-    "age_hours": 15.3,
+    "age_hours": 15.9,
     "score": 5,
     "rank": 5
    },
@@ -1110,7 +1097,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-23T08:51:39+00:00",
-    "age_hours": 59.6,
+    "age_hours": 60.1,
     "score": 9,
     "rank": 9
    },
@@ -1123,7 +1110,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-23T05:15:42+00:00",
-    "age_hours": 63.2,
+    "age_hours": 63.7,
     "score": 6,
     "rank": 6
    },
@@ -1136,7 +1123,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-22T12:06:00+00:00",
-    "age_hours": 80.3,
+    "age_hours": 80.9,
     "score": 7,
     "rank": 7
    },
@@ -1149,7 +1136,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-21T18:00:07+00:00",
-    "age_hours": 98.4,
+    "age_hours": 99.0,
     "score": 5,
     "rank": 5
    },
@@ -1162,7 +1149,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-20T00:14:55+00:00",
-    "age_hours": 140.2,
+    "age_hours": 140.7,
     "score": 7,
     "rank": 7
    },
@@ -1175,7 +1162,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-19T22:00:00+00:00",
-    "age_hours": 142.4,
+    "age_hours": 143.0,
     "score": 5,
     "rank": 5
    },
@@ -1188,7 +1175,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-19T19:29:57+00:00",
-    "age_hours": 144.9,
+    "age_hours": 145.5,
     "score": 6,
     "rank": 6
    },
@@ -1201,24 +1188,50 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-19T09:38:00+00:00",
-    "age_hours": 154.8,
+    "age_hours": 155.4,
     "score": 3,
     "rank": 3
    }
   ],
   "wars": [
    {
-    "title": "Frontline Still Violent, Deadly on First Day of Trump Ceasefire in Ukraine",
-    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE50TU1nYzI0eXNGeEVnUzE5bkdYS01qM0RUY1h2dGU1d1hiS0ROal80REFkTGRKMDZ4dEN0MGxEQWxuYXhtWTdJNV81cw?oc=5",
+    "title": "Trump REBUKES Longtime Ally Johnny McEntee For Breaking Ranks On Iran War",
+    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQR2xuajhuLWt3VmRUdHZNVGdTdDNwUFUzR0wtTFgyRE5aSXBDcGxSS21naHR2MHJZbmZvM0VIZEI4a0FsZUhpNVNMSGdkaWI5UThIUXFFQm9RWnpjbjBCTEtQX284cEZ4X2J1RF9hZnQ5UUs1Uzc2Q3JQd0o4NldSZjFwYVpsUUw1azVyLWVEYjlDWDk1ZXU5WGt5MldJVklkbzhzTjZCbVpQaV9Gc1ppLUFlZDRmaHBIdnk4QzBrcDdXZUFRMXVGdk9kcXF6czZ0T2lqOUxaYmhLQ2o0TGEwNTdIdUFwakFfcUHSAe8BQVVfeXFMUC1rYy1pYnBiT3FDOUlGTlhCX05PQUdtUjBSbGRvLU5udUJyYkFHR3dBMi1pZm1rSm5ZdVpCV2ZLQ1ZYY0xqNU1JU2JLQzZ3YnVVZS0tOWxjQnNhcnNTTVFIN0hhcnNXQndycE1UM1dNa0VVXzNSclkzLVpSVUlia09IZHJtOHEzcm5ZVzRvU25MOEg3Nkc2LW1ER0tLWmNuWTREdUc0ZEktakFBWURxTmpvNkltWE10dVltZHdtMkRGanJuYzdaTEVWTEw4a09KdjN5aUpPNndFdFoyUEI4NlJlZWxEMDZOUGNOYW9jeEU?oc=5",
     "summary": "",
-    "source": "Kyiv Post",
+    "source": "The Times of India",
     "section": "wars",
     "tier": "main",
     "image": "",
-    "published": "2026-12-25T16:40:39+00:00",
-    "age_hours": 3.7,
-    "score": 7,
-    "rank": 7
+    "published": "2026-12-25T20:51:01+00:00",
+    "age_hours": 0.1,
+    "score": 6,
+    "rank": 6
+   },
+   {
+    "title": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQR19MSzBPNHoxQ3ROZ0NuWUdyQ0h5RVF3dlY2d3lna2xITGFuU1A0WlFZSVlrdDUzdHFhSTlzYUs4VlRZUVY0eDVkTW9HT0JmcUd5YkJlMmMyMVFWRmU2bjFYd25yb04wSUQyV1FhVUVjQ0M5SDhpeWVBOFFLZWNfYkRNWXgySi1iQmpLaHhGX2tQczdpUmQ1SE4wdVJlTVNKWktFOGZqR2pxeGvSAbABQVVfeXFMT2d4QXhHY1NQRl8zMWZYUjQ3MGZndkNzTVFVYTVvMkt6MHhjd2l4R1lTX0RYMHVoNjBERkd3Zm51MXlsd2V2bGFJUmtRYktFNDVHM2hlaFR5QWRQMTR3Z3hqNnlJcE4xblRHeHlNN3FsOHJvYkQyRGFWdEFWdnZodmkwc3UwOEpacERuV19SckpaWGtjMWRrWEViNmdpelBiUWV2UExhWVZLcExtNEVkWmU?oc=5",
+    "summary": "",
+    "source": "Al Jazeera",
+    "section": "wars",
+    "tier": "main",
+    "image": "",
+    "published": "2026-12-25T20:26:05+00:00",
+    "age_hours": 0.6,
+    "score": 6,
+    "rank": 6
+   },
+   {
+    "title": "Trump vows 'no truce until victory' over Iran & holds crunch talks in 'war room'",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSVZFWkhhV3kzeXBrY3YyNUN0QktLRjhFSVZEQ1RiOWJIbWhNalVRMURhaG1EaWlEemhFaVdaSk15U3JXZnd6SHhYRXllVTRSV0NiaVp6dmxxQTZzazA3MFU1dWhVUDkzWmRoZF9vcjhYbUQ3T2xEYmJKUmJWNnkwcjJQejcyQQ?oc=5",
+    "summary": "",
+    "source": "The Sun",
+    "section": "wars",
+    "tier": "main",
+    "image": "",
+    "published": "2026-12-25T18:20:00+00:00",
+    "age_hours": 2.7,
+    "score": 6,
+    "rank": 6
    },
    {
     "title": "Trump says he likes John McEntee but questions the potential 2028 GOP hopeful's position on Iran",
@@ -1229,7 +1242,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-25T14:57:39+00:00",
-    "age_hours": 5.5,
+    "age_hours": 6.0,
     "score": 6,
     "rank": 6
    },
@@ -1242,7 +1255,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-25T13:57:29+00:00",
-    "age_hours": 6.5,
+    "age_hours": 7.0,
     "score": 7,
     "rank": 7
    },
@@ -1255,22 +1268,9 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-25T12:52:25+00:00",
-    "age_hours": 7.5,
+    "age_hours": 8.1,
     "score": 7,
     "rank": 7
-   },
-   {
-    "title": "Trump vows 'no truce until victory' over Iran & holds crunch talks in 'war room'",
-    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVU5POHB3UWpWQjNxanIycjNCMVJyMTgyNWJKUldUcVJiN3lnRHlGd2dlLU1wTWtVM3lQTmtMeFp5bGtvVml4eUVUeHNWZy1YWmZtQ1NIY1Z3R1hJbU1neUljTm5lWmZid1JGU2ZwWGRfcGxWUWxvNDhCbTJtUDM3Zjg2OGNudw?oc=5",
-    "summary": "",
-    "source": "The Sun",
-    "section": "wars",
-    "tier": "main",
-    "image": "",
-    "published": "2026-12-25T12:46:00+00:00",
-    "age_hours": 7.7,
-    "score": 6,
-    "rank": 6
    },
    {
     "title": "Trump tells troops that they are ‘loving every moment’ of Iran war deployment",
@@ -1281,7 +1281,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-25T12:18:00+00:00",
-    "age_hours": 8.1,
+    "age_hours": 8.7,
     "score": 6,
     "rank": 6
    },
@@ -1294,7 +1294,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-25T10:07:32+00:00",
-    "age_hours": 10.3,
+    "age_hours": 10.9,
     "score": 6,
     "rank": 6
    },
@@ -1307,20 +1307,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-25T08:32:00+00:00",
-    "age_hours": 11.9,
-    "score": 6,
-    "rank": 6
-   },
-   {
-    "title": "Trump praises ‘good guy’ John McEntee — then scolds his former aide over Iran war criticism",
-    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBjWjM4QXp4TElhbDhudEdNeXFoR2VjV0VrdTMwUmJqWnFxYUlZb0RCa0dPbm1WSXFCYjE1UHo2TDFfMWNiY1kyR2JyczVkNjZFV1RGc3B5dUFyZnpMeUdXWVBBWGhzSFVSYzlFUXpyOXIxenpLa2Zj?oc=5",
-    "summary": "",
-    "source": "Yahoo News New Zealand",
-    "section": "wars",
-    "tier": "main",
-    "image": "",
-    "published": "2026-12-25T08:32:36+00:00",
-    "age_hours": 11.9,
+    "age_hours": 12.5,
     "score": 6,
     "rank": 6
    },
@@ -1333,7 +1320,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-25T07:43:53+00:00",
-    "age_hours": 12.7,
+    "age_hours": 13.3,
     "score": 6,
     "rank": 6
    },
@@ -1346,7 +1333,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-25T05:35:32+00:00",
-    "age_hours": 14.8,
+    "age_hours": 15.4,
     "score": 7,
     "rank": 7
    },
@@ -1359,7 +1346,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-25T05:32:03+00:00",
-    "age_hours": 14.9,
+    "age_hours": 15.5,
     "score": 7,
     "rank": 7
    },
@@ -1372,7 +1359,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-24T13:59:03+00:00",
-    "age_hours": 30.4,
+    "age_hours": 31.0,
     "score": 7,
     "rank": 7
    },
@@ -1385,7 +1372,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-24T12:37:00+00:00",
-    "age_hours": 31.8,
+    "age_hours": 32.4,
     "score": 7,
     "rank": 7
    }
@@ -1400,7 +1387,7 @@
     "tier": "facts",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ca2c/live/a98329b0-0091-11f2-ab96-45b32b02d0a2.jpg",
     "published": "2026-12-25T19:26:38+00:00",
-    "age_hours": 1.0,
+    "age_hours": 1.6,
     "score": 0,
     "rank": 3
    },
@@ -1413,22 +1400,9 @@
     "tier": "facts",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png",
     "published": "2026-12-25T17:30:13+00:00",
-    "age_hours": 2.9,
+    "age_hours": 3.5,
     "score": 0,
-    "rank": 3
-   },
-   {
-    "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
-    "link": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
-    "summary": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.",
-    "source": "BBC News",
-    "section": "world",
-    "tier": "facts",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d563/live/787cf3c0-005d-11f2-b462-6bbda1ac84cb.jpg",
-    "published": "2026-12-25T16:09:00+00:00",
-    "age_hours": 4.3,
-    "score": 1,
-    "rank": 3
+    "rank": 2
    },
    {
     "title": "Why are tensions high between the US and Cuba right now?",
@@ -1439,7 +1413,7 @@
     "tier": "facts",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/01fa/live/5b35a180-fe56-11f1-a925-bf6d27287e0d.jpg",
     "published": "2026-12-25T14:55:53+00:00",
-    "age_hours": 5.5,
+    "age_hours": 6.1,
     "score": 4,
     "rank": 6
    },
@@ -1452,7 +1426,7 @@
     "tier": "facts",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg",
     "published": "2026-12-25T14:01:20+00:00",
-    "age_hours": 6.4,
+    "age_hours": 7.0,
     "score": 5,
     "rank": 7
    },
@@ -1465,7 +1439,7 @@
     "tier": "facts",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4f34/live/43824a60-ffe2-11f1-857b-116d6e26972c.png",
     "published": "2026-12-25T00:22:28+00:00",
-    "age_hours": 20.0,
+    "age_hours": 20.6,
     "score": 0,
     "rank": 0
    },
@@ -1478,7 +1452,7 @@
     "tier": "facts",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4781/live/1e7b2140-ffb7-11f1-83aa-1be806eb3ef7.jpg",
     "published": "2026-12-25T00:09:13+00:00",
-    "age_hours": 20.3,
+    "age_hours": 20.8,
     "score": 2,
     "rank": 2
    },
@@ -1491,7 +1465,20 @@
     "tier": "facts",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/136c/live/85d267d0-fe00-11f1-b462-6bbda1ac84cb.jpg",
     "published": "2026-12-25T00:02:53+00:00",
-    "age_hours": 20.4,
+    "age_hours": 20.9,
+    "score": 0,
+    "rank": 0
+   },
+   {
+    "title": "Australian mainland set for first white Christmas in 20 years",
+    "link": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
+    "summary": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.",
+    "source": "BBC News",
+    "section": "world",
+    "tier": "facts",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aa32/live/d2333ba0-ffc1-11f1-857b-116d6e26972c.png",
+    "published": "2026-12-24T23:45:25+00:00",
+    "age_hours": 21.2,
     "score": 0,
     "rank": 0
    }
@@ -1501,32 +1488,32 @@
   {
    "text": "@ realDonaldTrump MERRY CHRISTMAS TO EVERYONE, except for those who rob, murder, and kill innocent people for no reason whatsoever other than, in a certain way, their brains are mixed up, confused, and sick. Our Country has the best Crime Stats in its…",
    "link": "https://www.trumpstruth.org/statuses/44083",
-   "age_hours": 1.9
+   "age_hours": 2.5
   },
   {
    "text": "@ realDonaldTrump MERRY CHRISTMAS TO ALL! Have a great day — It will be an incredible year for America! President DONALD J. TRUMP Reposted Donald J. Trump MERRY CHRISTMAS TO ALL! Have a great day — It will be an incredible year for America! President DONALD…",
    "link": "https://www.trumpstruth.org/statuses/44082",
-   "age_hours": 1.9
+   "age_hours": 2.5
   },
   {
    "text": "Fed’s Warsh may not be able to avoid the Cook case much longer: cnbc.com/2026/12/13/lisa-cook- white-house-hearing-kevin-warsh-fed.html",
    "link": "https://www.trumpstruth.org/statuses/44081",
-   "age_hours": 3.3
+   "age_hours": 3.8
   },
   {
    "text": "MERRY CHRISTMAS TO EVERYONE, except for those who rob, murder, and kill innocent people for no reason whatsoever other than, in a certain way, their brains are mixed up, confused, and sick. Our Country has the best Crime Stats in its History, especially with…",
    "link": "https://www.trumpstruth.org/statuses/44079",
-   "age_hours": 5.0
+   "age_hours": 5.6
   },
   {
    "text": "MERRY CHRISTMAS TO ALL! Have a great day — It will be an incredible year for America! President DONALD J. TRUMP",
    "link": "https://www.trumpstruth.org/statuses/44078",
-   "age_hours": 6.4
+   "age_hours": 7.0
   },
   {
    "text": "Witkoff, Kushner oversee Russia-Ukraine prisoner exchange: https:// abcnews.com/International/witk off-kushner-land-belarus-ahead-russia-ukraine-prisoner/story?utm_source=twitter&utm_medium=social&utm_campaign=dhtwitter&utm_content=null&id=138966597",
    "link": "https://www.trumpstruth.org/statuses/44077",
-   "age_hours": 9.4
+   "age_hours": 10.0
   }
  ],
  "live": {
