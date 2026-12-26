@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T09:59:04.998911+00:00",
+ "updated": "2026-12-26T10:26:40.741666+00:00",
  "sections": {
   "uk": [
    {
@@ -11,9 +11,22 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/69003896/origin.png",
     "published": "2026-12-25T06:00:04+00:00",
-    "age_hours": 28.0,
+    "age_hours": 28.4,
     "score": 10,
     "rank": 8
+   },
+   {
+    "title": "Sunshine could help you live longer as scientists uncover link to lower risk of cancer and heart disease",
+    "link": "https://www.gbnews.com/health/sunshine-live-longer-scientists-cancer-heart-disease",
+    "summary": "Spending more time in the sun could help you live longer, according to new research from the University of Edinburgh. The study found that people exposed to more sunlight were less likely to die and were at lower risk of developing certain cancers and heart…",
+    "source": "GB News",
+    "section": "uk",
+    "tier": "main",
+    "image": "https://assets.rbl.ms/69015959/origin.jpg",
+    "published": "2026-12-26T10:08:12+00:00",
+    "age_hours": 0.3,
+    "score": 4,
+    "rank": 7
    },
    {
     "title": "Britain set to overtake Germany as Europe’s biggest economy in major Brexit win",
@@ -24,7 +37,7 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/69015942/origin.jpg",
     "published": "2026-12-26T09:54:16+00:00",
-    "age_hours": 0.1,
+    "age_hours": 0.5,
     "score": 3,
     "rank": 6
    },
@@ -37,20 +50,7 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/69015522/origin.jpg",
     "published": "2026-12-26T08:39:07+00:00",
-    "age_hours": 1.3,
-    "score": 3,
-    "rank": 6
-   },
-   {
-    "title": "Almost every hospital trust in England failing to meet NHS waiting time target for cancer treatment",
-    "link": "https://www.gbnews.com/health/cancer-treatment-almost-every-hospital-trust-england-failing",
-    "summary": "Almost every hospital trust in England is failing to meet the key NHS waiting time target for cancer treatment. Just 10 NHS acute hospital trusts in the country are treating cancer patients on time, with 107, around 91 per cent, missing the target completely…",
-    "source": "GB News",
-    "section": "uk",
-    "tier": "main",
-    "image": "https://assets.rbl.ms/69015487/origin.jpg",
-    "published": "2026-12-26T07:17:05+00:00",
-    "age_hours": 2.7,
+    "age_hours": 1.8,
     "score": 3,
     "rank": 6
    },
@@ -63,20 +63,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-25T10:30:00+00:00",
-    "age_hours": 23.5,
-    "score": 6,
-    "rank": 6
-   },
-   {
-    "title": "Trump: We have total control of Greenland",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZ2J6eFFSU2IwbXdSYUlVT2lFOW0yY1Q4a3RaRk8wX05DdGljX3pjUGZCUFlaWTZ3Mi1DeDY4ZmphVDZFYUlVQVNqc0NuNGN6YmR0RzhKSklJWndBcGhJemo2N3F4VjZGVzA0a2pqcVFuMWNTNHRUck1tSUtDbFMwSzVqS2JxT0JPSC1xX1ZtQzJscXE2bkE?oc=5",
-    "summary": "",
-    "source": "The Telegraph",
-    "section": "uk",
-    "tier": "main",
-    "image": "",
-    "published": "2026-12-25T10:17:00+00:00",
-    "age_hours": 23.7,
+    "age_hours": 23.9,
     "score": 6,
     "rank": 6
    },
@@ -89,7 +76,7 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/68945598/origin.jpg",
     "published": "2026-12-26T09:03:54+00:00",
-    "age_hours": 0.9,
+    "age_hours": 1.4,
     "score": 2,
     "rank": 5
    },
@@ -102,8 +89,21 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/69015719/origin.jpg",
     "published": "2026-12-26T08:42:05+00:00",
-    "age_hours": 1.3,
+    "age_hours": 1.7,
     "score": 2,
+    "rank": 5
+   },
+   {
+    "title": "Almost every hospital trust in England failing to meet NHS waiting time target for cancer treatment",
+    "link": "https://www.gbnews.com/health/cancer-treatment-almost-every-hospital-trust-england-failing",
+    "summary": "Almost every hospital trust in England is failing to meet the key NHS waiting time target for cancer treatment. Just 10 NHS acute hospital trusts in the country are treating cancer patients on time, with 107, around 91 per cent, missing the target completely…",
+    "source": "GB News",
+    "section": "uk",
+    "tier": "main",
+    "image": "https://assets.rbl.ms/69015487/origin.jpg",
+    "published": "2026-12-26T07:17:05+00:00",
+    "age_hours": 3.2,
+    "score": 3,
     "rank": 5
    },
    {
@@ -115,7 +115,7 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/68974898/origin.png",
     "published": "2026-12-26T06:00:03+00:00",
-    "age_hours": 4.0,
+    "age_hours": 4.4,
     "score": 3,
     "rank": 5
    },
@@ -128,7 +128,7 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/69014669/origin.jpg",
     "published": "2026-12-26T03:33:57+00:00",
-    "age_hours": 6.4,
+    "age_hours": 6.9,
     "score": 3,
     "rank": 5
    },
@@ -141,7 +141,7 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/69014263/origin.jpg",
     "published": "2026-12-26T01:00:07+00:00",
-    "age_hours": 9.0,
+    "age_hours": 9.4,
     "score": 4,
     "rank": 5
    },
@@ -154,21 +154,21 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/69009012/origin.webp",
     "published": "2026-12-25T11:26:20+00:00",
-    "age_hours": 22.5,
+    "age_hours": 23.0,
     "score": 5,
     "rank": 5
    },
    {
-    "title": "Andy Burnham is declaring war on the countryside while Britain faces far bigger problems",
-    "link": "https://www.gbnews.com/opinion/andy-burnham-labour-war-countryside-britain-fox-hunting-boxing-day-mo-metcalf-fisher",
-    "summary": "Every Boxing Day, thousands of people turn out in support of their local hunt meet. It is a proper festive tradition that brings people from all walks of life together. This Boxing Day, horses and hounds are riding out under the threat of a ban on trial…",
-    "source": "GB News",
+    "title": "Trump: We have total control of Greenland",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZ2J6eFFSU2IwbXdSYUlVT2lFOW0yY1Q4a3RaRk8wX05DdGljX3pjUGZCUFlaWTZ3Mi1DeDY4ZmphVDZFYUlVQVNqc0NuNGN6YmR0RzhKSklJWndBcGhJemo2N3F4VjZGVzA0a2pqcVFuMWNTNHRUck1tSUtDbFMwSzVqS2JxT0JPSC1xX1ZtQzJscXE2bkE?oc=5",
+    "summary": "",
+    "source": "The Telegraph",
     "section": "uk",
     "tier": "main",
-    "image": "https://assets.rbl.ms/53076477/origin.jpg",
-    "published": "2026-12-26T06:00:03+00:00",
-    "age_hours": 4.0,
-    "score": 2,
+    "image": "",
+    "published": "2026-12-25T10:17:00+00:00",
+    "age_hours": 24.2,
+    "score": 6,
     "rank": 4
    },
    {
@@ -180,7 +180,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-25T09:45:00+00:00",
-    "age_hours": 24.2,
+    "age_hours": 24.7,
     "score": 6,
     "rank": 4
    }
@@ -195,7 +195,7 @@
     "tier": "main",
     "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F153082809.jpg?quality%3D90%26strip%3Dall",
     "published": "2026-12-26T04:52:09-05:00",
-    "age_hours": 0.1,
+    "age_hours": 0.6,
     "score": 6,
     "rank": 9
    },
@@ -208,7 +208,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/musa-nigeria-1.jpg?ve=1&tl=1",
     "published": "2026-12-25T11:00:09-05:00",
-    "age_hours": 18.0,
+    "age_hours": 18.4,
     "score": 9,
     "rank": 9
    },
@@ -221,7 +221,7 @@
     "tier": "main",
     "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F153073065.jpg?quality%3D90%26strip%3Dall",
     "published": "2026-12-25T19:52:35-05:00",
-    "age_hours": 9.1,
+    "age_hours": 9.6,
     "score": 6,
     "rank": 7
    },
@@ -234,7 +234,7 @@
     "tier": "main",
     "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F153057335.jpg?quality%3D90%26strip%3Dall",
     "published": "2026-12-25T14:11:11-05:00",
-    "age_hours": 14.8,
+    "age_hours": 15.3,
     "score": 6,
     "rank": 7
    },
@@ -247,7 +247,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/1200/675/trump-campaign-rally-midterms.png?ve=1&tl=1",
     "published": "2026-12-25T14:00:57-05:00",
-    "age_hours": 15.0,
+    "age_hours": 15.4,
     "score": 6,
     "rank": 7
    },
@@ -260,7 +260,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/donald-trump-norad-call.jpg?ve=1&tl=1",
     "published": "2026-12-25T11:48:28-05:00",
-    "age_hours": 17.2,
+    "age_hours": 17.6,
     "score": 6,
     "rank": 6
    },
@@ -273,7 +273,7 @@
     "tier": "main",
     "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Ftrump-christmas-comp.jpg?quality%3D90%26strip%3Dall",
     "published": "2026-12-25T11:16:28-05:00",
-    "age_hours": 17.7,
+    "age_hours": 18.2,
     "score": 6,
     "rank": 6
    },
@@ -286,7 +286,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/12/1200/675/donald-trump-marijuana-drug-executive-order-oval-office-white-house-dc-001.jpg?ve=1&tl=1",
     "published": "2026-12-25T06:00:16-05:00",
-    "age_hours": 23.0,
+    "age_hours": 23.4,
     "score": 6,
     "rank": 6
    },
@@ -299,7 +299,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/05/1200/675/Brooke-Rollins-podium.png?ve=1&tl=1",
     "published": "2026-12-24T12:11:07-05:00",
-    "age_hours": 40.8,
+    "age_hours": 41.3,
     "score": 8,
     "rank": 6
    },
@@ -312,7 +312,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/1200/675/robert-garcia_001.jpg?ve=1&tl=1",
     "published": "2026-12-25T21:42:18-05:00",
-    "age_hours": 7.3,
+    "age_hours": 7.7,
     "score": 3,
     "rank": 5
    },
@@ -325,7 +325,7 @@
     "tier": "main",
     "image": "https://dw-wp-production.imgix.net/2026/12/GettyImages-883256548.jpg",
     "published": "2026-12-24T12:15:15+00:00",
-    "age_hours": 45.7,
+    "age_hours": 46.2,
     "score": 7,
     "rank": 5
    },
@@ -338,7 +338,20 @@
     "tier": "main",
     "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Frussia-strike-kyiv.jpg?quality%3D90%26strip%3Dall",
     "published": "2026-12-25T23:28:53-05:00",
-    "age_hours": 5.5,
+    "age_hours": 6.0,
+    "score": 2,
+    "rank": 4
+   },
+   {
+    "title": "Why It’s Good For Your Kids To Play Video Games",
+    "link": "https://www.dailywire.com/news/why-its-good-for-your-kids-to-play-video-games-2",
+    "summary": "Before he turned 30, Palmer Luckey sold his virtual reality startup, Oculus VR, for millions. For most people, that would be the epitome of a tech career. But even after successfully pivoting into defense technology by co-founding Anduril Industries, he never…",
+    "source": "Daily Wire",
+    "section": "us",
+    "tier": "main",
+    "image": "https://dw-wp-production.imgix.net/2026/12/Punch-Video-Games-scaled.jpg",
+    "published": "2026-12-26T04:15:42+00:00",
+    "age_hours": 6.2,
     "score": 2,
     "rank": 4
    },
@@ -351,20 +364,7 @@
     "tier": "main",
     "image": "https://dw-wp-production.imgix.net/2026/12/Gemini_Generated_Image_aabb7443d58febff-1-scaled.jpeg",
     "published": "2026-12-25T05:00:48+00:00",
-    "age_hours": 29.0,
-    "score": 6,
-    "rank": 4
-   },
-   {
-    "title": "Trump To Troops On Christmas: ‘I Love Being With All Of You’",
-    "link": "https://www.dailywire.com/news/trump-to-troops-on-christmas-i-love-being-with-all-of-you",
-    "summary": "President Donald Trump spent part of his Christmas Eve making phone calls to American service members deployed overseas — and he made it clear to them that there was nowhere else that he would rather be. Speaking to the paratroopers of 1st Brigade Combat…",
-    "source": "Daily Wire",
-    "section": "us",
-    "tier": "main",
-    "image": "https://dw-wp-production.imgix.net/2026/12/GettyImages-2311580312.jpg",
-    "published": "2026-12-24T20:05:23+00:00",
-    "age_hours": 37.9,
+    "age_hours": 29.4,
     "score": 6,
     "rank": 4
    }
@@ -379,7 +379,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/scotland-christmas-carols-school-assemblies.jpg?ve=1&tl=1",
     "published": "2026-12-25T20:43:40-05:00",
-    "age_hours": 8.3,
+    "age_hours": 8.7,
     "score": 9,
     "rank": 10
    },
@@ -392,7 +392,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/trump-melania-NORAD-calls-reporters.jpg?ve=1&tl=1",
     "published": "2026-12-24T18:59:05-05:00",
-    "age_hours": 34.0,
+    "age_hours": 34.5,
     "score": 10,
     "rank": 8
    },
@@ -405,7 +405,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/09/931/523/cuba-power.png?ve=1&tl=1",
     "published": "2026-12-25T20:09:36-05:00",
-    "age_hours": 8.8,
+    "age_hours": 9.3,
     "score": 6,
     "rank": 7
    },
@@ -418,7 +418,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/kim-jong-un-samjiyon-ski-resort-opening.jpg?ve=1&tl=1",
     "published": "2026-12-25T23:11:58-05:00",
-    "age_hours": 5.8,
+    "age_hours": 6.2,
     "score": 4,
     "rank": 6
    },
@@ -431,7 +431,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/liverpool-christmas-market-st-george-plateau.jpg?ve=1&tl=1",
     "published": "2026-12-24T14:10:39-05:00",
-    "age_hours": 38.8,
+    "age_hours": 39.3,
     "score": 7,
     "rank": 5
    },
@@ -444,7 +444,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/sants-jerusalem.jpg?ve=1&tl=1",
     "published": "2026-12-24T09:53:36-05:00",
-    "age_hours": 43.1,
+    "age_hours": 43.6,
     "score": 7,
     "rank": 5
    },
@@ -457,7 +457,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/zelensky-macron-ballistic-missile-defence-coalition.jpg?ve=1&tl=1",
     "published": "2026-12-24T09:12:42-05:00",
-    "age_hours": 43.8,
+    "age_hours": 44.2,
     "score": 7,
     "rank": 5
    },
@@ -470,7 +470,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/12/1200/675/vladimir-putin-valery-gerasimov.jpg?ve=1&tl=1",
     "published": "2026-12-25T18:22:46-05:00",
-    "age_hours": 10.6,
+    "age_hours": 11.1,
     "score": 3,
     "rank": 4
    },
@@ -483,7 +483,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/04/931/523/donald-trump-wh-april-2026.jpg?ve=1&tl=1",
     "published": "2026-12-24T22:10:26-05:00",
-    "age_hours": 30.8,
+    "age_hours": 31.3,
     "score": 6,
     "rank": 4
    },
@@ -496,7 +496,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/04/931/523/TRINIDAD-TOBAGO-TRAVEL-ADVISORY-CRIME-TERRORISM-WHAT-TO-KNOW-4.jpeg?ve=1&tl=1",
     "published": "2026-12-25T18:15:50-05:00",
-    "age_hours": 10.7,
+    "age_hours": 11.2,
     "score": 2,
     "rank": 3
    },
@@ -509,7 +509,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/Hossein-Mohebbi.jpg?ve=1&tl=1",
     "published": "2026-12-25T14:15:48-05:00",
-    "age_hours": 14.7,
+    "age_hours": 15.2,
     "score": 2,
     "rank": 3
    },
@@ -522,7 +522,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/russian-tanks-kyiv.jpg?ve=1&tl=1",
     "published": "2026-12-25T10:27:46-05:00",
-    "age_hours": 18.5,
+    "age_hours": 19.0,
     "score": 3,
     "rank": 3
    },
@@ -535,7 +535,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/beruit-christmas-tree-repair.jpg?ve=1&tl=1",
     "published": "2026-12-24T17:04:48-05:00",
-    "age_hours": 35.9,
+    "age_hours": 36.4,
     "score": 2,
     "rank": 0
    },
@@ -548,7 +548,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/halal-food-advertisement.jpg?ve=1&tl=1",
     "published": "2026-12-24T13:28:26-05:00",
-    "age_hours": 39.5,
+    "age_hours": 40.0,
     "score": 2,
     "rank": 0
    }
@@ -563,7 +563,7 @@
     "tier": "main",
     "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273245_w_550_308_680_330.jpg?v=20261226001552",
     "published": "2026-12-26T00:07:09-05:00",
-    "age_hours": 4.9,
+    "age_hours": 5.3,
     "score": 8,
     "rank": 10
    },
@@ -576,22 +576,9 @@
     "tier": "main",
     "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273252_w_550_363_528_265.jpg?v=20261225172208",
     "published": "2026-12-25T16:56:59-05:00",
-    "age_hours": 12.0,
+    "age_hours": 12.5,
     "score": 7,
     "rank": 8
-   },
-   {
-    "title": "The 10 Best Christian Moves of 2026",
-    "link": "https://www.christianity.com/wiki/current-events/the-10-best-christian-moves-of-2026.html",
-    "summary": "",
-    "source": "Christianity.com",
-    "section": "faith",
-    "tier": "main",
-    "image": "https://i.swncdn.com/media/950w/via/images/2024/11/21/38962/38962-text-article-image-1200-x-627-px-18_source_file.jpg",
-    "published": "2026-12-26T00:03:00-05:00",
-    "age_hours": 4.9,
-    "score": 5,
-    "rank": 7
    },
    {
     "title": "‘God’s Kingdom is growing’: FCA saw nearly 50K decisions for Christ during latest fiscal year",
@@ -602,7 +589,20 @@
     "tier": "main",
     "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273201_w_550_389_473_128.jpg?v=20261226001814",
     "published": "2026-12-26T00:01:10-05:00",
-    "age_hours": 5.0,
+    "age_hours": 5.4,
+    "score": 5,
+    "rank": 7
+   },
+   {
+    "title": "The 10 Best Christian Moves of 2026",
+    "link": "https://www.christianity.com/wiki/current-events/the-10-best-christian-moves-of-2026.html",
+    "summary": "",
+    "source": "Christianity.com",
+    "section": "faith",
+    "tier": "main",
+    "image": "https://i.swncdn.com/media/950w/via/images/2024/11/21/38962/38962-text-article-image-1200-x-627-px-18_source_file.jpg",
+    "published": "2026-12-26T00:03:00-05:00",
+    "age_hours": 5.4,
     "score": 5,
     "rank": 7
    },
@@ -615,7 +615,7 @@
     "tier": "main",
     "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/31/273123_w_550_367_635_292.jpg?v=20261225165608",
     "published": "2026-12-25T12:01:24-05:00",
-    "age_hours": 17.0,
+    "age_hours": 17.4,
     "score": 7,
     "rank": 7
    },
@@ -628,7 +628,7 @@
     "tier": "main",
     "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273219_w_550_287.jpg?v=20261225225839",
     "published": "2026-12-25T22:30:56-05:00",
-    "age_hours": 6.5,
+    "age_hours": 6.9,
     "score": 4,
     "rank": 6
    },
@@ -641,7 +641,7 @@
     "tier": "main",
     "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273242_w_550_367_724_308.jpg?v=20261225235249",
     "published": "2026-12-25T16:25:15-05:00",
-    "age_hours": 12.6,
+    "age_hours": 13.0,
     "score": 4,
     "rank": 5
    },
@@ -654,7 +654,7 @@
     "tier": "main",
     "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/31/273156_w_550_367_293_88.jpg?v=20261224110629",
     "published": "2026-12-24T11:03:03-05:00",
-    "age_hours": 41.9,
+    "age_hours": 42.4,
     "score": 7,
     "rank": 5
    },
@@ -691,7 +691,7 @@
     "tier": "main",
     "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273251_w_550_367_576_395.jpg?v=20261226001634",
     "published": "2026-12-26T00:09:03-05:00",
-    "age_hours": 4.8,
+    "age_hours": 5.3,
     "score": 2,
     "rank": 4
    },
@@ -704,7 +704,7 @@
     "tier": "main",
     "image": "https://i.swncdn.com/media/950w/via/images/2022/12/16/28798/28798-gettyimages-985050652-sdiproductions_source_file.jpeg",
     "published": "2026-12-26T00:05:00-05:00",
-    "age_hours": 4.9,
+    "age_hours": 5.4,
     "score": 2,
     "rank": 4
    },
@@ -729,7 +729,7 @@
     "tier": "main",
     "image": "https://i.swncdn.com/media/950w/via/images/2023/11/29/33780/33780-unsplashjessica-fadal_source_file.jpg",
     "published": "2026-12-25T00:06:00-05:00",
-    "age_hours": 28.9,
+    "age_hours": 29.3,
     "score": 5,
     "rank": 3
    }
@@ -744,7 +744,7 @@
     "tier": "main",
     "image": "https://i4.ytimg.com/vi/ouez9CfJ3nI/hqdefault.jpg",
     "published": "2026-12-26T07:06:00+00:00",
-    "age_hours": 2.9,
+    "age_hours": 3.3,
     "score": 5,
     "rank": 5
    },
@@ -757,7 +757,7 @@
     "tier": "main",
     "image": "https://i4.ytimg.com/vi/ogVIDHj3e9U/hqdefault.jpg",
     "published": "2026-12-25T23:58:53+00:00",
-    "age_hours": 10.0,
+    "age_hours": 10.5,
     "score": 2,
     "rank": 2
    },
@@ -770,7 +770,7 @@
     "tier": "main",
     "image": "https://i4.ytimg.com/vi/O7GUSDg84TI/hqdefault.jpg",
     "published": "2026-12-25T21:17:24+00:00",
-    "age_hours": 12.7,
+    "age_hours": 13.2,
     "score": 2,
     "rank": 2
    },
@@ -783,7 +783,7 @@
     "tier": "main",
     "image": "https://i1.ytimg.com/vi/lQrHDpcIkAE/hqdefault.jpg",
     "published": "2026-12-25T04:00:32+00:00",
-    "age_hours": 30.0,
+    "age_hours": 30.4,
     "score": 2,
     "rank": 2
    },
@@ -796,7 +796,7 @@
     "tier": "main",
     "image": "https://i4.ytimg.com/vi/GlD2m7b3IU0/hqdefault.jpg",
     "published": "2026-12-25T01:22:49+00:00",
-    "age_hours": 32.6,
+    "age_hours": 33.1,
     "score": 6,
     "rank": 6
    },
@@ -809,7 +809,7 @@
     "tier": "main",
     "image": "https://i3.ytimg.com/vi/VIfOEl5xCKo/hqdefault.jpg",
     "published": "2026-12-24T22:27:20+00:00",
-    "age_hours": 35.5,
+    "age_hours": 36.0,
     "score": 6,
     "rank": 6
    },
@@ -822,7 +822,7 @@
     "tier": "main",
     "image": "https://i4.ytimg.com/vi/ShHAwTUj9a8/hqdefault.jpg",
     "published": "2026-12-24T19:55:20+00:00",
-    "age_hours": 38.1,
+    "age_hours": 38.5,
     "score": 3,
     "rank": 3
    },
@@ -835,7 +835,7 @@
     "tier": "main",
     "image": "https://i2.ytimg.com/vi/EYJXnuEPY30/hqdefault.jpg",
     "published": "2026-12-24T11:00:38+00:00",
-    "age_hours": 47.0,
+    "age_hours": 47.4,
     "score": 9,
     "rank": 9
    },
@@ -848,7 +848,7 @@
     "tier": "main",
     "image": "https://i2.ytimg.com/vi/uq_ZGNlSLtA/hqdefault.jpg",
     "published": "2026-12-23T12:30:29+00:00",
-    "age_hours": 69.5,
+    "age_hours": 69.9,
     "score": 7,
     "rank": 7
    },
@@ -861,7 +861,7 @@
     "tier": "main",
     "image": "https://i3.ytimg.com/vi/2kWoiE3_qZs/hqdefault.jpg",
     "published": "2026-12-23T11:40:23+00:00",
-    "age_hours": 70.3,
+    "age_hours": 70.8,
     "score": 7,
     "rank": 7
    },
@@ -874,7 +874,7 @@
     "tier": "main",
     "image": "https://i2.ytimg.com/vi/9YoC172HTyA/hqdefault.jpg",
     "published": "2026-12-22T23:48:31+00:00",
-    "age_hours": 82.2,
+    "age_hours": 82.6,
     "score": 7,
     "rank": 7
    },
@@ -887,7 +887,7 @@
     "tier": "main",
     "image": "https://i2.ytimg.com/vi/ukO_m925uDc/hqdefault.jpg",
     "published": "2026-12-22T23:10:27+00:00",
-    "age_hours": 82.8,
+    "age_hours": 83.3,
     "score": 6,
     "rank": 6
    },
@@ -900,7 +900,7 @@
     "tier": "main",
     "image": "https://i3.ytimg.com/vi/Bk6vTGFKPM8/hqdefault.jpg",
     "published": "2026-12-22T08:26:45+00:00",
-    "age_hours": 97.5,
+    "age_hours": 98.0,
     "score": 8,
     "rank": 8
    },
@@ -913,7 +913,7 @@
     "tier": "main",
     "image": "https://i2.ytimg.com/vi/UHxjEKi4iBc/hqdefault.jpg",
     "published": "2026-12-21T23:00:15+00:00",
-    "age_hours": 107.0,
+    "age_hours": 107.4,
     "score": 7,
     "rank": 7
    },
@@ -926,7 +926,7 @@
     "tier": "main",
     "image": "https://i2.ytimg.com/vi/9H7CTbUsrAQ/hqdefault.jpg",
     "published": "2026-12-21T20:39:52+00:00",
-    "age_hours": 109.3,
+    "age_hours": 109.8,
     "score": 6,
     "rank": 6
    },
@@ -939,7 +939,7 @@
     "tier": "main",
     "image": "https://i2.ytimg.com/vi/595kXDNdgWI/hqdefault.jpg",
     "published": "2026-12-18T17:00:25+00:00",
-    "age_hours": 185.0,
+    "age_hours": 185.4,
     "score": 8,
     "rank": 8
    },
@@ -952,7 +952,7 @@
     "tier": "main",
     "image": "https://i4.ytimg.com/vi/7foYvCN28E8/hqdefault.jpg",
     "published": "2026-12-17T16:32:48+00:00",
-    "age_hours": 209.4,
+    "age_hours": 209.9,
     "score": 6,
     "rank": 6
    },
@@ -965,7 +965,7 @@
     "tier": "main",
     "image": "https://i2.ytimg.com/vi/aRl94A3-7Qg/hqdefault.jpg",
     "published": "2026-12-16T13:16:42+00:00",
-    "age_hours": 236.7,
+    "age_hours": 237.2,
     "score": 7,
     "rank": 7
    },
@@ -978,7 +978,7 @@
     "tier": "main",
     "image": "https://i4.ytimg.com/vi/gl1tyOPjyeA/hqdefault.jpg",
     "published": "2026-12-16T11:30:45+00:00",
-    "age_hours": 238.5,
+    "age_hours": 238.9,
     "score": 7,
     "rank": 7
    },
@@ -991,7 +991,7 @@
     "tier": "main",
     "image": "https://i1.ytimg.com/vi/p56UeDrYBKo/hqdefault.jpg",
     "published": "2026-12-15T23:22:20+00:00",
-    "age_hours": 250.6,
+    "age_hours": 251.1,
     "score": 6,
     "rank": 6
    },
@@ -1004,7 +1004,7 @@
     "tier": "main",
     "image": "https://i2.ytimg.com/vi/udDSH1YHdIw/hqdefault.jpg",
     "published": "2026-12-14T23:00:37+00:00",
-    "age_hours": 275.0,
+    "age_hours": 275.4,
     "score": 7,
     "rank": 7
    },
@@ -1017,7 +1017,7 @@
     "tier": "main",
     "image": "https://i2.ytimg.com/vi/eQuppChgn-E/hqdefault.jpg",
     "published": "2026-12-14T18:00:04+00:00",
-    "age_hours": 280.0,
+    "age_hours": 280.4,
     "score": 6,
     "rank": 6
    },
@@ -1030,7 +1030,7 @@
     "tier": "main",
     "image": "https://i1.ytimg.com/vi/LNZbDtjHtdY/hqdefault.jpg",
     "published": "2026-12-13T18:17:10+00:00",
-    "age_hours": 303.7,
+    "age_hours": 304.2,
     "score": 6,
     "rank": 6
    },
@@ -1043,7 +1043,7 @@
     "tier": "main",
     "image": "https://i2.ytimg.com/vi/9m-6wOtRKSs/hqdefault.jpg",
     "published": "2026-12-12T22:24:02+00:00",
-    "age_hours": 323.6,
+    "age_hours": 324.0,
     "score": 6,
     "rank": 6
    }
@@ -1058,7 +1058,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-25T15:55:41+00:00",
-    "age_hours": 18.1,
+    "age_hours": 18.5,
     "score": 2,
     "rank": 2
    },
@@ -1071,20 +1071,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-25T15:12:21+00:00",
-    "age_hours": 18.8,
-    "score": 2,
-    "rank": 2
-   },
-   {
-    "title": "12 months of Labor blunders that got under our skin",
-    "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNdi1IY0V4eXdnSEZTbUVCTll1TVh0MWx1b2c4Zk0wdUJQVDZJN3JIZk0wYjlnbXRxTXhyM2FjTVQzV3V3Mk00MGtIb2NMcWNHMldNMllrbktRRDlKRUwySGlhRkMyb1ZGUnU0NXhaZVdQMUNTX1cxa2JMSUtrM0ktZnhieFFLVFZPWngtUmNsdTlBOGFoX0JsV2dxa1pKbkxRaW1WbXhHcHhOYS12OEVPRWFsbzgybGVhWWI1UnItaDVMcUxIQnJNVUtZV3o0TW9sMHdXU0hNVzQ2cnVTLWEtM1dfQUJzTm0wbjZocEJrSGtoWXh0Unc3ak5uOERuWWNfMVlzWEE2bUgwM3dGUUZreUU4OA?oc=5",
-    "summary": "",
-    "source": "Townsville Bulletin",
-    "section": "tommy",
-    "tier": "main",
-    "image": "",
-    "published": "2026-12-25T12:02:22+00:00",
-    "age_hours": 21.9,
+    "age_hours": 19.2,
     "score": 2,
     "rank": 2
    },
@@ -1097,7 +1084,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-25T10:26:44+00:00",
-    "age_hours": 23.5,
+    "age_hours": 24.0,
     "score": 6,
     "rank": 6
    },
@@ -1110,7 +1097,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-25T10:03:26+00:00",
-    "age_hours": 23.9,
+    "age_hours": 24.4,
     "score": 2,
     "rank": 2
    },
@@ -1123,7 +1110,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-25T06:24:34+00:00",
-    "age_hours": 27.6,
+    "age_hours": 28.0,
     "score": 2,
     "rank": 2
    },
@@ -1136,7 +1123,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-25T05:06:54+00:00",
-    "age_hours": 28.9,
+    "age_hours": 29.3,
     "score": 5,
     "rank": 5
    },
@@ -1149,7 +1136,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-25T00:01:30+00:00",
-    "age_hours": 34.0,
+    "age_hours": 34.4,
     "score": 2,
     "rank": 2
    },
@@ -1162,9 +1149,22 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-24T17:03:37+00:00",
-    "age_hours": 40.9,
+    "age_hours": 41.4,
     "score": 3,
     "rank": 3
+   },
+   {
+    "title": "Reform UK Christmas Advert Promotes Christian Imagery and Traditional Values",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPcDB2Qk94S2tPMThuakpINzB2Rld0RUJ3LXM0N1N0azJfVkU0bVgzaWluZWJOZVFNeFJBYnRzY0Y1V0sxd0s2QzlQeHh0ODFMTFpwMk1tbTRzajBFeU9LaTBIUTJhNFl2VjIwS2Y2U25fUHhmSVFuSE9tXzZhcGFuUGE0MzA1QQ?oc=5",
+    "summary": "",
+    "source": "gadget.qoo10.co.id",
+    "section": "tommy",
+    "tier": "main",
+    "image": "",
+    "published": "2026-12-23T08:51:39+00:00",
+    "age_hours": 73.6,
+    "score": 9,
+    "rank": 9
    },
    {
     "title": "The hard right want to hijack Christmas – and Christianity. The Church of England should tell them where to go",
@@ -1175,7 +1175,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-22T12:06:00+00:00",
-    "age_hours": 93.9,
+    "age_hours": 94.3,
     "score": 7,
     "rank": 7
    },
@@ -1188,7 +1188,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-21T18:00:07+00:00",
-    "age_hours": 112.0,
+    "age_hours": 112.4,
     "score": 5,
     "rank": 5
    },
@@ -1201,7 +1201,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-20T00:14:55+00:00",
-    "age_hours": 153.7,
+    "age_hours": 154.2,
     "score": 7,
     "rank": 7
    },
@@ -1214,7 +1214,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-19T22:00:00+00:00",
-    "age_hours": 156.0,
+    "age_hours": 156.4,
     "score": 5,
     "rank": 5
    },
@@ -1227,7 +1227,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-19T19:29:57+00:00",
-    "age_hours": 158.5,
+    "age_hours": 158.9,
     "score": 6,
     "rank": 6
    }
@@ -1242,7 +1242,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-26T09:48:23+00:00",
-    "age_hours": 0.2,
+    "age_hours": 0.6,
     "score": 4,
     "rank": 4
    },
@@ -1255,7 +1255,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-26T08:57:19+00:00",
-    "age_hours": 1.0,
+    "age_hours": 1.5,
     "score": 4,
     "rank": 4
    },
@@ -1268,7 +1268,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-26T07:11:40+00:00",
-    "age_hours": 2.8,
+    "age_hours": 3.3,
     "score": 7,
     "rank": 7
    },
@@ -1281,7 +1281,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-26T05:11:03+00:00",
-    "age_hours": 4.8,
+    "age_hours": 5.3,
     "score": 6,
     "rank": 6
    },
@@ -1294,7 +1294,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-26T00:11:52+00:00",
-    "age_hours": 9.8,
+    "age_hours": 10.2,
     "score": 7,
     "rank": 7
    },
@@ -1307,7 +1307,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-25T20:37:07+00:00",
-    "age_hours": 13.4,
+    "age_hours": 13.8,
     "score": 6,
     "rank": 6
    },
@@ -1320,7 +1320,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-25T19:17:00+00:00",
-    "age_hours": 14.7,
+    "age_hours": 15.2,
     "score": 6,
     "rank": 6
    },
@@ -1333,7 +1333,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-25T16:24:00+00:00",
-    "age_hours": 17.6,
+    "age_hours": 18.0,
     "score": 6,
     "rank": 6
    },
@@ -1346,7 +1346,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-25T12:18:00+00:00",
-    "age_hours": 21.7,
+    "age_hours": 22.1,
     "score": 6,
     "rank": 6
    },
@@ -1359,7 +1359,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-25T11:34:52+00:00",
-    "age_hours": 22.4,
+    "age_hours": 22.9,
     "score": 5,
     "rank": 5
    },
@@ -1372,7 +1372,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-25T08:32:00+00:00",
-    "age_hours": 25.5,
+    "age_hours": 25.9,
     "score": 6,
     "rank": 6
    },
@@ -1385,7 +1385,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-25T05:35:32+00:00",
-    "age_hours": 28.4,
+    "age_hours": 28.9,
     "score": 7,
     "rank": 7
    },
@@ -1398,7 +1398,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-24T13:59:03+00:00",
-    "age_hours": 44.0,
+    "age_hours": 44.5,
     "score": 7,
     "rank": 7
    },
@@ -1411,7 +1411,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-24T12:37:00+00:00",
-    "age_hours": 45.4,
+    "age_hours": 45.8,
     "score": 7,
     "rank": 7
    }
@@ -1426,7 +1426,7 @@
     "tier": "facts",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7fa6/live/9b1275a0-0101-11f2-9db5-ed6319a9baa4.jpg",
     "published": "2026-12-26T08:34:20+00:00",
-    "age_hours": 1.4,
+    "age_hours": 1.9,
     "score": 2,
     "rank": 5
    },
@@ -1439,9 +1439,9 @@
     "tier": "facts",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6144/live/3b3918f0-00f2-11f2-90a9-3de1c2e05833.jpg",
     "published": "2026-12-26T07:05:51+00:00",
-    "age_hours": 2.9,
+    "age_hours": 3.3,
     "score": 0,
-    "rank": 3
+    "rank": 2
    },
    {
     "title": "At least 14 elderly killed in retirement home fire in southern Brazil",
@@ -1452,7 +1452,7 @@
     "tier": "facts",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e610/live/1228ab80-00e6-11f2-9620-f7e23a01e4fb.png",
     "published": "2026-12-26T05:23:39+00:00",
-    "age_hours": 4.6,
+    "age_hours": 5.1,
     "score": 0,
     "rank": 2
    },
@@ -1465,7 +1465,7 @@
     "tier": "facts",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5af8/live/7bf06a30-010e-11f2-854d-b36a61839c45.jpg",
     "published": "2026-12-26T05:10:00+00:00",
-    "age_hours": 4.8,
+    "age_hours": 5.3,
     "score": 0,
     "rank": 2
    },
@@ -1478,7 +1478,7 @@
     "tier": "facts",
     "image": "https://e3.365dm.com/26/12/1920x1080/skynews-ecuador-landslides_7441463.jpg?20261226051912",
     "published": "2026-12-26T04:55:00+00:00",
-    "age_hours": 5.1,
+    "age_hours": 5.5,
     "score": 0,
     "rank": 2
    },
@@ -1491,7 +1491,7 @@
     "tier": "facts",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8f17/live/7fc05ec0-00de-11f2-857b-116d6e26972c.jpg",
     "published": "2026-12-26T03:50:18+00:00",
-    "age_hours": 6.1,
+    "age_hours": 6.6,
     "score": 0,
     "rank": 2
    },
@@ -1504,7 +1504,7 @@
     "tier": "facts",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4238/live/54a85750-feaa-11f1-83aa-1be806eb3ef7.jpg",
     "published": "2026-12-26T02:46:24+00:00",
-    "age_hours": 7.2,
+    "age_hours": 7.7,
     "score": 0,
     "rank": 2
    },
@@ -1517,7 +1517,7 @@
     "tier": "facts",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png",
     "published": "2026-12-25T21:15:05+00:00",
-    "age_hours": 12.7,
+    "age_hours": 13.2,
     "score": 0,
     "rank": 1
    }
@@ -1527,36 +1527,36 @@
   {
    "text": "New Yorkers cannot settle for a subway that’s dirty, unsafe and frightening — not to mention expensive: https:// nypost.com/2026/12/23/lifestyl e/new-yorkers-cannot-settle-for-a-subway-thats-dirty-unsafe-and-frightening-not-to-mention-expensive/",
    "link": "https://www.trumpstruth.org/statuses/44086",
-   "age_hours": 8.1
+   "age_hours": 8.6
   },
   {
    "text": "@ realDonaldTrump MERRY CHRISTMAS TO EVERYONE, except for those who rob, murder, and kill innocent people for no reason whatsoever other than, in a certain way, their brains are mixed up, confused, and sick. Our Country has the best Crime Stats in its…",
    "link": "https://www.trumpstruth.org/statuses/44083",
-   "age_hours": 15.5
+   "age_hours": 16.0
   },
   {
    "text": "@ realDonaldTrump MERRY CHRISTMAS TO ALL! Have a great day — It will be an incredible year for America! President DONALD J. TRUMP Reposted Donald J. Trump MERRY CHRISTMAS TO ALL! Have a great day — It will be an incredible year for America! President DONALD…",
    "link": "https://www.trumpstruth.org/statuses/44082",
-   "age_hours": 15.5
+   "age_hours": 16.0
   },
   {
    "text": "Fed’s Warsh may not be able to avoid the Cook case much longer: cnbc.com/2026/12/13/lisa-cook- white-house-hearing-kevin-warsh-fed.html",
    "link": "https://www.trumpstruth.org/statuses/44081",
-   "age_hours": 16.8
+   "age_hours": 17.3
   },
   {
    "text": "MERRY CHRISTMAS TO EVERYONE, except for those who rob, murder, and kill innocent people for no reason whatsoever other than, in a certain way, their brains are mixed up, confused, and sick. Our Country has the best Crime Stats in its History, especially with…",
    "link": "https://www.trumpstruth.org/statuses/44079",
-   "age_hours": 18.6
+   "age_hours": 19.0
   },
   {
    "text": "MERRY CHRISTMAS TO ALL! Have a great day — It will be an incredible year for America! President DONALD J. TRUMP",
    "link": "https://www.trumpstruth.org/statuses/44078",
-   "age_hours": 20.0
+   "age_hours": 20.4
   }
  ],
  "live": {
-  "live": true,
-  "url": "https://www.youtube.com/watch?v=w7GxZRQISds"
+  "live": false,
+  "url": "https://www.youtube.com/@WhiteHouse/live"
  }
 }
