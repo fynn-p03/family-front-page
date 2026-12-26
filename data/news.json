@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T17:24:12.336754+00:00",
+ "updated": "2026-12-26T17:53:27.146139+00:00",
  "sections": {
   "uk": [
    {
@@ -11,7 +11,7 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/69017566/origin.jpg",
     "published": "2026-12-26T16:32:03+00:00",
-    "age_hours": 0.9,
+    "age_hours": 1.4,
     "score": 10,
     "rank": 13
    },
@@ -24,7 +24,7 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/69016381/origin.jpg",
     "published": "2026-12-26T11:19:54+00:00",
-    "age_hours": 6.1,
+    "age_hours": 6.6,
     "score": 6,
     "rank": 8
    },
@@ -37,22 +37,9 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/69003896/origin.png",
     "published": "2026-12-25T06:00:04+00:00",
-    "age_hours": 35.4,
+    "age_hours": 35.9,
     "score": 10,
     "rank": 8
-   },
-   {
-    "title": "MoD spent almost £100,000 at Chinese-owned hotel feared to be spying on RAF base",
-    "link": "https://www.gbnews.com/news/mod-spending-chinese-owned-hotel-fears-spying-raf-base",
-    "summary": "The Ministry of Defence has spent nearly six figures on a hotel used by China to spy on an RAF base, it is understood. The MoD is said to have spent almost £100,000 at the City of Dreams Mediterranean in Limassol, Cyprus. The five-star hotel is just four…",
-    "source": "GB News",
-    "section": "uk",
-    "tier": "main",
-    "image": "https://assets.rbl.ms/69016872/origin.jpg",
-    "published": "2026-12-26T14:28:51+00:00",
-    "age_hours": 2.9,
-    "score": 3,
-    "rank": 6
    },
    {
     "title": "Sunshine could help you live longer as scientists uncover link to lower risk of cancer and heart disease",
@@ -63,9 +50,22 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/69015959/origin.jpg",
     "published": "2026-12-26T10:08:12+00:00",
-    "age_hours": 7.3,
+    "age_hours": 7.8,
     "score": 4,
     "rank": 6
+   },
+   {
+    "title": "SAS veteran and Falklands War hero who led daring 1980 Iranian Embassy siege rescue dies aged 79",
+    "link": "https://www.gbnews.com/news/hector-gullan-dead-sas-veteran-falklands-war-hero-1980-iranian-embassy-siege-rescue-aged-79",
+    "summary": "Lt Col Hector Gullan, the SAS officer who directed the dramatic storming of the Iranian embassy in London in 1980, has died aged 79. He died on Christmas Day, December 25, 2026. The cause of death has not been disclosed. As a 32-year-old major in command of B…",
+    "source": "GB News",
+    "section": "uk",
+    "tier": "main",
+    "image": "https://assets.rbl.ms/69017841/origin.jpg",
+    "published": "2026-12-26T17:27:48+00:00",
+    "age_hours": 0.4,
+    "score": 2,
+    "rank": 5
    },
    {
     "title": "Ollie Robinson commended after England on top in second Test against South Africa",
@@ -76,7 +76,7 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/69017575/origin.jpg",
     "published": "2026-12-26T16:56:14+00:00",
-    "age_hours": 0.5,
+    "age_hours": 1.0,
     "score": 2,
     "rank": 5
    },
@@ -89,7 +89,7 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/69017284/origin.jpg",
     "published": "2026-12-26T15:41:23+00:00",
-    "age_hours": 1.7,
+    "age_hours": 2.2,
     "score": 2,
     "rank": 5
    },
@@ -102,7 +102,7 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/69017286/origin.jpg",
     "published": "2026-12-26T15:17:45+00:00",
-    "age_hours": 2.1,
+    "age_hours": 2.6,
     "score": 2,
     "rank": 5
    },
@@ -115,8 +115,21 @@
     "tier": "main",
     "image": "https://www.gbnews.com/media-library/police-scotland.png?id=61509467&width=980",
     "published": "2026-12-26T15:03:59+00:00",
-    "age_hours": 2.3,
+    "age_hours": 2.8,
     "score": 2,
+    "rank": 5
+   },
+   {
+    "title": "MoD spent almost £100,000 at Chinese-owned hotel feared to be spying on RAF base",
+    "link": "https://www.gbnews.com/news/mod-spending-chinese-owned-hotel-fears-spying-raf-base",
+    "summary": "The Ministry of Defence has spent nearly six figures on a hotel used by China to spy on an RAF base, it is understood. The MoD is said to have spent almost £100,000 at the City of Dreams Mediterranean in Limassol, Cyprus. The five-star hotel is just four…",
+    "source": "GB News",
+    "section": "uk",
+    "tier": "main",
+    "image": "https://assets.rbl.ms/69016872/origin.jpg",
+    "published": "2026-12-26T14:28:51+00:00",
+    "age_hours": 3.4,
+    "score": 3,
     "rank": 5
    },
    {
@@ -128,20 +141,7 @@
     "tier": "main",
     "image": "https://www.gbnews.com/media-library/university-of-leicester.png?id=64978034&width=980",
     "published": "2026-12-26T13:31:36+00:00",
-    "age_hours": 3.9,
-    "score": 3,
-    "rank": 5
-   },
-   {
-    "title": "Britain set to overtake Germany as Europe’s biggest economy in major Brexit win",
-    "link": "https://www.gbnews.com/money/britain-overtake-german-economy-brexit",
-    "summary": "Britain is poised to become Europe's largest economy, with new projections showing the UK surpassing Germany by 2044. The latest forecast from the Centre for Economics and Business Research expects the shift as Germany struggles with a declining, ageing…",
-    "source": "GB News",
-    "section": "uk",
-    "tier": "main",
-    "image": "https://assets.rbl.ms/69015942/origin.jpg",
-    "published": "2026-12-26T09:54:16+00:00",
-    "age_hours": 7.5,
+    "age_hours": 4.4,
     "score": 3,
     "rank": 5
    },
@@ -154,7 +154,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-25T10:30:00+00:00",
-    "age_hours": 30.9,
+    "age_hours": 31.4,
     "score": 6,
     "rank": 4
    },
@@ -167,7 +167,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-25T10:17:00+00:00",
-    "age_hours": 31.1,
+    "age_hours": 31.6,
     "score": 6,
     "rank": 4
    },
@@ -180,7 +180,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-25T09:45:00+00:00",
-    "age_hours": 31.7,
+    "age_hours": 32.1,
     "score": 6,
     "rank": 4
    }
@@ -195,20 +195,20 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/05/1200/675/president-trump-teaching-students-dance-move.jpg?ve=1&tl=1",
     "published": "2026-12-26T06:00:07-05:00",
-    "age_hours": 6.4,
+    "age_hours": 6.9,
     "score": 10,
     "rank": 12
    },
    {
-    "title": "January sales expected to trump Boxing Day",
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMHEzM3MzS3dyTml0U2w2TWpibHo5UWZ4UUx1Vkc2cHAyWjNUTEMwN2RzYUY1bTNUSFBEdjZhdU1LcGZscmFpcmRjWWE2MGFMY2tyVWowTXdYUEJHVm5sUkR0RXpReE1nVmtOYURrbmtrWVFtRGc4UUlqaGZhTzViY3lLUzhuOGpjSzVud0lCa0c?oc=5",
-    "summary": "",
-    "source": "The Telegraph",
+    "title": "Trump's intel chief backs feds' plan to ensure New York City subway safety",
+    "link": "https://www.foxnews.com/politics/trumps-intel-chief-backs-feds-plan-ensure-new-york-city-subway-safety",
+    "summary": "DNI Jay Clayton says the federal government will step in if New York City officials can't deliver subway safety after chef Jacky Liang's fatal beating.",
+    "source": "Fox News",
     "section": "us",
     "tier": "main",
-    "image": "",
-    "published": "2026-12-26T15:55:00+00:00",
-    "age_hours": 1.5,
+    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/jay-clayton-dni.jpg?ve=1&tl=1",
+    "published": "2026-12-26T12:44:10-05:00",
+    "age_hours": 0.2,
     "score": 6,
     "rank": 9
    },
@@ -221,7 +221,7 @@
     "tier": "main",
     "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Ftrump-comp_8c3e6b.jpg?quality%3D90%26strip%3Dall",
     "published": "2026-12-26T10:41:07-05:00",
-    "age_hours": 1.7,
+    "age_hours": 2.2,
     "score": 6,
     "rank": 9
    },
@@ -234,9 +234,9 @@
     "tier": "main",
     "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F153082809.jpg?quality%3D90%26strip%3Dall",
     "published": "2026-12-26T04:52:09-05:00",
-    "age_hours": 7.5,
+    "age_hours": 8.0,
     "score": 6,
-    "rank": 8
+    "rank": 7
    },
    {
     "title": "Best Of 2026: EXCLUSIVE — Talarico’s Pastor Says Jesus Didn’t Die For Sins, Slanders Virgin Mary",
@@ -247,7 +247,7 @@
     "tier": "main",
     "image": "https://dw-wp-production.imgix.net/2026/12/babs-2026-.jpg",
     "published": "2026-12-26T05:00:34+00:00",
-    "age_hours": 12.4,
+    "age_hours": 12.9,
     "score": 6,
     "rank": 7
    },
@@ -260,9 +260,22 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/musa-nigeria-1.jpg?ve=1&tl=1",
     "published": "2026-12-25T11:00:09-05:00",
-    "age_hours": 25.4,
+    "age_hours": 25.9,
     "score": 9,
     "rank": 7
+   },
+   {
+    "title": "Eagles frontman Don Henley went past legal limit with $43K donation to anti-Israel PAC: fed",
+    "link": "https://nypost.com/2026/12/26/us-news/eagles-frontman-don-henley-went-past-legal-limit-with-43k-donation-to-anti-israel-pac-fed/",
+    "summary": "Eagles frontman Don Henley gave 43 donations to Citizens Against AIPAC Corruption, a group dedicated to countering the pro-Israel PAC during the midterms, campaign finance reports reveal.",
+    "source": "NY Post",
+    "section": "us",
+    "tier": "main",
+    "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F153027825-1.jpg?quality%3D90%26strip%3Dall",
+    "published": "2026-12-26T12:47:43-05:00",
+    "age_hours": 0.1,
+    "score": 3,
+    "rank": 6
    },
    {
     "title": "DOJ rebuffs incoming Dem oversight chairman’s ‘performative’ Epstein files request in pointed response",
@@ -273,7 +286,7 @@
     "tier": "main",
     "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F153073065.jpg?quality%3D90%26strip%3Dall",
     "published": "2026-12-25T19:52:35-05:00",
-    "age_hours": 16.5,
+    "age_hours": 17.0,
     "score": 6,
     "rank": 6
    },
@@ -286,7 +299,7 @@
     "tier": "main",
     "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F153057335.jpg?quality%3D90%26strip%3Dall",
     "published": "2026-12-25T14:11:11-05:00",
-    "age_hours": 22.2,
+    "age_hours": 22.7,
     "score": 6,
     "rank": 6
    },
@@ -299,9 +312,22 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/1200/675/trump-campaign-rally-midterms.png?ve=1&tl=1",
     "published": "2026-12-25T14:00:57-05:00",
-    "age_hours": 22.4,
+    "age_hours": 22.9,
     "score": 6,
     "rank": 6
+   },
+   {
+    "title": "White House warns Cuba’s communist regime ‘falling apart’ — as US Navy warship spotted off nation’s coast",
+    "link": "https://nypost.com/2026/12/26/us-news/cubas-communist-regime-falling-apart-white-house/",
+    "summary": "“The regime is losing its footing, it’s shaky,” UN Ambassador Mike Waltz, who takes over as White House press secretary Jan. 1, posted on X.",
+    "source": "NY Post",
+    "section": "us",
+    "tier": "main",
+    "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2FCUBA.jpg?quality%3D90%26strip%3Dall",
+    "published": "2026-12-26T12:26:22-05:00",
+    "age_hours": 0.5,
+    "score": 2,
+    "rank": 5
    },
    {
     "title": "From federal raids to fiery hearings: 6 moments that defined Capitol Hill in 2026",
@@ -312,47 +338,8 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/captiol-building-money-.png?ve=1&tl=1",
     "published": "2026-12-26T11:00:31-05:00",
-    "age_hours": 1.4,
+    "age_hours": 1.9,
     "score": 2,
-    "rank": 5
-   },
-   {
-    "title": "Spencer Pratt calls out Mamdani over Christmas Day message: ‘cheap socialist points’",
-    "link": "https://www.foxnews.com/politics/spencer-pratt-calls-out-mamdanis-christmas-day-message-cheap-socialist-points",
-    "summary": "Spencer Pratt accused NYC Mayor Zohran Mamdani of hijacking Christmas to score cheap socialist points, as the mayor's office stayed silent on the clash.",
-    "source": "Fox News",
-    "section": "us",
-    "tier": "main",
-    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/spencer-pratt-amfest-1.jpg?ve=1&tl=1",
-    "published": "2026-12-26T10:50:20-05:00",
-    "age_hours": 1.6,
-    "score": 2,
-    "rank": 5
-   },
-   {
-    "title": "Cuba's regime is 'shaky' and 'losing its footing,' UN Ambassador Mike Waltz says",
-    "link": "https://www.foxnews.com/politics/cuba-regime-shaky-losing-footing-un-ambassador-mike-waltz-says",
-    "summary": "Mike Waltz claims the Cuban regime is \"shaky\" and more isolated than ever, as a U.S. Navy warship was spotted off Cuba on Christmas Eve amid tensions.",
-    "source": "Fox News",
-    "section": "us",
-    "tier": "main",
-    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/miguel-diaz-canel-bay-of-pigs-anniversary.jpg?ve=1&tl=1",
-    "published": "2026-12-26T10:25:28-05:00",
-    "age_hours": 2.0,
-    "score": 2,
-    "rank": 5
-   },
-   {
-    "title": "Russia Renews Strikes On Kyiv Immediately After Christmas Truce Ends",
-    "link": "https://www.dailywire.com/news/russia-renews-strikes-on-kyiv-immediately-after-christmas-truce-ends",
-    "summary": "Russia launched a fresh barrage of missiles and drones against Ukraine shortly after a 48-hour Christmas ceasefire expired Friday night, killing at least one person in Kyiv, injuring more than a dozen others and knocking out water and electricity across parts…",
-    "source": "Daily Wire",
-    "section": "us",
-    "tier": "main",
-    "image": "https://dw-wp-production.imgix.net/2026/12/GettyImages-2310770153.jpg",
-    "published": "2026-12-26T09:44:43+00:00",
-    "age_hours": 7.7,
-    "score": 3,
     "rank": 5
    },
    {
@@ -364,25 +351,25 @@
     "tier": "main",
     "image": "https://dw-wp-production.imgix.net/2026/12/GettyImages-2187912786.jpg",
     "published": "2026-12-26T10:00:20+00:00",
-    "age_hours": 7.4,
+    "age_hours": 7.9,
     "score": 2,
+    "rank": 4
+   },
+   {
+    "title": "Russia Renews Strikes On Kyiv Immediately After Christmas Truce Ends",
+    "link": "https://www.dailywire.com/news/russia-renews-strikes-on-kyiv-immediately-after-christmas-truce-ends",
+    "summary": "Russia launched a fresh barrage of missiles and drones against Ukraine shortly after a 48-hour Christmas ceasefire expired Friday night, killing at least one person in Kyiv, injuring more than a dozen others and knocking out water and electricity across parts…",
+    "source": "Daily Wire",
+    "section": "us",
+    "tier": "main",
+    "image": "https://dw-wp-production.imgix.net/2026/12/GettyImages-2310770153.jpg",
+    "published": "2026-12-26T09:44:43+00:00",
+    "age_hours": 8.1,
+    "score": 3,
     "rank": 4
    }
   ],
   "world": [
-   {
-    "title": "Scotland's proposed school guidance could push Christmas carols out of assemblies, Christian group warns",
-    "link": "https://www.foxnews.com/world/scotland-proposed-school-guidance-push-christmas-carols-assemblies-christian-group-warns",
-    "summary": "Christian Concern warns \"Silent Night\" and \"O Come All Ye Faithful\" may vanish from Scottish school assemblies under new guidance on religious observance.",
-    "source": "Fox News",
-    "section": "world",
-    "tier": "main",
-    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/scotland-christmas-carols-school-assemblies.jpg?ve=1&tl=1",
-    "published": "2026-12-25T20:43:40-05:00",
-    "age_hours": 15.7,
-    "score": 9,
-    "rank": 10
-   },
    {
     "title": "Russia launches deadly ballistic missile attack on Ukraine immediately after Christmas ceasefire ends",
     "link": "https://www.foxnews.com/world/russia-launches-deadly-ballistic-missile-attack-ukraine-immediately-after-christmas-ceasefire-ends",
@@ -392,8 +379,21 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/Ukraine-attack-Vladimir-Putin.jpg?ve=1&tl=1",
     "published": "2026-12-26T08:06:43-05:00",
-    "age_hours": 4.3,
+    "age_hours": 4.8,
     "score": 7,
+    "rank": 9
+   },
+   {
+    "title": "Scotland's proposed school guidance could push Christmas carols out of assemblies, Christian group warns",
+    "link": "https://www.foxnews.com/world/scotland-proposed-school-guidance-push-christmas-carols-assemblies-christian-group-warns",
+    "summary": "Christian Concern warns \"Silent Night\" and \"O Come All Ye Faithful\" may vanish from Scottish school assemblies under new guidance on religious observance.",
+    "source": "Fox News",
+    "section": "world",
+    "tier": "main",
+    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/scotland-christmas-carols-school-assemblies.jpg?ve=1&tl=1",
+    "published": "2026-12-25T20:43:40-05:00",
+    "age_hours": 16.2,
+    "score": 9,
     "rank": 9
    },
    {
@@ -405,7 +405,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/trump-melania-NORAD-calls-reporters.jpg?ve=1&tl=1",
     "published": "2026-12-24T18:59:05-05:00",
-    "age_hours": 41.4,
+    "age_hours": 41.9,
     "score": 10,
     "rank": 8
    },
@@ -418,7 +418,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/09/931/523/cuba-power.png?ve=1&tl=1",
     "published": "2026-12-25T20:09:36-05:00",
-    "age_hours": 16.2,
+    "age_hours": 16.7,
     "score": 6,
     "rank": 6
    },
@@ -431,7 +431,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/kim-jong-un-samjiyon-ski-resort-opening.jpg?ve=1&tl=1",
     "published": "2026-12-25T23:11:58-05:00",
-    "age_hours": 13.2,
+    "age_hours": 13.7,
     "score": 4,
     "rank": 5
    },
@@ -444,7 +444,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/liverpool-christmas-market-st-george-plateau.jpg?ve=1&tl=1",
     "published": "2026-12-24T14:10:39-05:00",
-    "age_hours": 46.2,
+    "age_hours": 46.7,
     "score": 7,
     "rank": 5
    },
@@ -457,7 +457,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/us-warship-cuba.jpg?ve=1&tl=1",
     "published": "2026-12-26T08:32:25-05:00",
-    "age_hours": 3.9,
+    "age_hours": 4.4,
     "score": 2,
     "rank": 4
    },
@@ -470,7 +470,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/04/931/523/donald-trump-wh-april-2026.jpg?ve=1&tl=1",
     "published": "2026-12-24T22:10:26-05:00",
-    "age_hours": 38.2,
+    "age_hours": 38.7,
     "score": 6,
     "rank": 4
    },
@@ -483,7 +483,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/12/1200/675/vladimir-putin-valery-gerasimov.jpg?ve=1&tl=1",
     "published": "2026-12-25T18:22:46-05:00",
-    "age_hours": 18.0,
+    "age_hours": 18.5,
     "score": 3,
     "rank": 3
    },
@@ -496,7 +496,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/04/931/523/TRINIDAD-TOBAGO-TRAVEL-ADVISORY-CRIME-TERRORISM-WHAT-TO-KNOW-4.jpeg?ve=1&tl=1",
     "published": "2026-12-25T18:15:50-05:00",
-    "age_hours": 18.1,
+    "age_hours": 18.6,
     "score": 2,
     "rank": 2
    },
@@ -509,7 +509,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/Hossein-Mohebbi.jpg?ve=1&tl=1",
     "published": "2026-12-25T14:15:48-05:00",
-    "age_hours": 22.1,
+    "age_hours": 22.6,
     "score": 2,
     "rank": 2
    },
@@ -522,7 +522,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/russian-tanks-kyiv.jpg?ve=1&tl=1",
     "published": "2026-12-25T10:27:46-05:00",
-    "age_hours": 25.9,
+    "age_hours": 26.4,
     "score": 3,
     "rank": 1
    },
@@ -535,7 +535,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/beruit-christmas-tree-repair.jpg?ve=1&tl=1",
     "published": "2026-12-24T17:04:48-05:00",
-    "age_hours": 43.3,
+    "age_hours": 43.8,
     "score": 2,
     "rank": 0
    },
@@ -548,7 +548,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/halal-food-advertisement.jpg?ve=1&tl=1",
     "published": "2026-12-24T13:28:26-05:00",
-    "age_hours": 46.9,
+    "age_hours": 47.4,
     "score": 2,
     "rank": 0
    }
@@ -563,9 +563,22 @@
     "tier": "main",
     "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273245_w_550_308_680_330.jpg?v=20261226001552",
     "published": "2026-12-26T00:07:09-05:00",
-    "age_hours": 12.3,
+    "age_hours": 12.8,
     "score": 8,
     "rank": 9
+   },
+   {
+    "title": "James Talarico’s church alters Christmas hymns, omitting Jesus as King, Lord",
+    "link": "https://www.christianpost.com/news/talaricos-church-drops-king-lord-from-christmas-hymns.html",
+    "summary": "The longtime Austin church where U.S. Senator-elect James Talarico is a member altered carols at its Christmas Eve service to remove Jesus’ titles of King and Lord.",
+    "source": "Christian Post",
+    "section": "faith",
+    "tier": "main",
+    "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273254_w_550_335_456_179.jpg?v=20261226112833",
+    "published": "2026-12-26T11:25:12-05:00",
+    "age_hours": 1.5,
+    "score": 4,
+    "rank": 7
    },
    {
     "title": "Archaeologists reach floor of Sudan's 'Great Church of Jesus,' largest church in medieval Nubia",
@@ -576,21 +589,21 @@
     "tier": "main",
     "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273252_w_550_363_528_265.jpg?v=20261225172208",
     "published": "2026-12-25T16:56:59-05:00",
-    "age_hours": 19.5,
+    "age_hours": 19.9,
     "score": 7,
     "rank": 7
    },
    {
-    "title": "‘God’s Kingdom is growing’: FCA saw nearly 50K decisions for Christ during latest fiscal year",
-    "link": "https://www.christianpost.com/news/fca-saw-nearly-50k-decisions-for-christ-during-latest-fiscal-year.html",
-    "summary": "The Fellowship of Christian Athletes, an international Christian athlete outreach organization, has reported almost 50,000 decisions to follow Jesus Christ during its most recent fiscal year.",
+    "title": "IDF general says at High Court hearing that he’s ‘ashamed’ of military’s failure to stop violence in Judea and Samaria",
+    "link": "https://www.christianpost.com/news/idf-general-ashamed-of-failure-to-stop-violence-in-west-bank.html",
+    "summary": "The IDF general responsible for Judea and Samaria told the High Court of Justice he was “ashamed” of the military’s failure to rein in the attacks against Palestinian civilians by radical settler activists in a first hearing on the issue.",
     "source": "Christian Post",
     "section": "faith",
     "tier": "main",
-    "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273201_w_550_389_473_128.jpg?v=20261226001814",
-    "published": "2026-12-26T00:01:10-05:00",
-    "age_hours": 12.4,
-    "score": 5,
+    "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273255_w_550_367_364_215.jpg?v=20261226113412",
+    "published": "2026-12-26T11:33:09-05:00",
+    "age_hours": 1.3,
+    "score": 3,
     "rank": 6
    },
    {
@@ -602,7 +615,20 @@
     "tier": "main",
     "image": "https://i.swncdn.com/media/950w/via/images/2024/11/21/38962/38962-text-article-image-1200-x-627-px-18_source_file.jpg",
     "published": "2026-12-26T00:03:00-05:00",
-    "age_hours": 12.4,
+    "age_hours": 12.8,
+    "score": 5,
+    "rank": 6
+   },
+   {
+    "title": "‘God’s Kingdom is growing’: FCA saw nearly 50K decisions for Christ during latest fiscal year",
+    "link": "https://www.christianpost.com/news/fca-saw-nearly-50k-decisions-for-christ-during-latest-fiscal-year.html",
+    "summary": "The Fellowship of Christian Athletes, an international Christian athlete outreach organization, has reported almost 50,000 decisions to follow Jesus Christ during its most recent fiscal year.",
+    "source": "Christian Post",
+    "section": "faith",
+    "tier": "main",
+    "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273201_w_550_389_473_128.jpg?v=20261226001814",
+    "published": "2026-12-26T00:01:10-05:00",
+    "age_hours": 12.9,
     "score": 5,
     "rank": 6
    },
@@ -615,7 +641,7 @@
     "tier": "main",
     "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273219_w_550_287.jpg?v=20261225225839",
     "published": "2026-12-25T22:30:56-05:00",
-    "age_hours": 13.9,
+    "age_hours": 14.4,
     "score": 4,
     "rank": 5
    },
@@ -628,7 +654,7 @@
     "tier": "main",
     "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/31/273123_w_550_367_635_292.jpg?v=20261225165608",
     "published": "2026-12-25T12:01:24-05:00",
-    "age_hours": 24.4,
+    "age_hours": 24.9,
     "score": 7,
     "rank": 5
    },
@@ -665,7 +691,7 @@
     "tier": "main",
     "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273242_w_550_367_724_308.jpg?v=20261225235249",
     "published": "2026-12-25T16:25:15-05:00",
-    "age_hours": 20.0,
+    "age_hours": 20.5,
     "score": 4,
     "rank": 4
    },
@@ -690,33 +716,7 @@
     "tier": "main",
     "image": "https://i.swncdn.com/media/950w/via/images/2022/12/16/28798/28798-gettyimages-985050652-sdiproductions_source_file.jpeg",
     "published": "2026-12-26T00:05:00-05:00",
-    "age_hours": 12.3,
-    "score": 2,
-    "rank": 3
-   },
-   {
-    "title": "Are we machines or gods? Christmas has a better answer",
-    "link": "https://www.christianpost.com/voices/are-we-machines-or-gods-christmas-has-a-better-answer.html",
-    "summary": "Culture tells us we are only machines, then insists we are the gods of our own small worlds. We cannot be both. Christmas clears the fog and shows us who we really are.",
-    "source": "Christian Post",
-    "section": "faith",
-    "tier": "main",
-    "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273251_w_550_367_576_395.jpg?v=20261226001634",
-    "published": "2026-12-26T00:09:03-05:00",
-    "age_hours": 12.3,
-    "score": 2,
-    "rank": 3
-   },
-   {
-    "title": "The real war on Christmas is in Nigeria",
-    "link": "https://www.christianpost.com/voices/the-real-war-on-christmas-is-in-nigeria.html",
-    "summary": "How many times do the terrorists have to explain to us whom they are targeting before we believe them?",
-    "source": "Christian Post",
-    "section": "faith",
-    "tier": "main",
-    "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273234_w_550_367_554_386.jpg?v=20261226001517",
-    "published": "2026-12-26T00:05:37-05:00",
-    "age_hours": 12.3,
+    "age_hours": 12.8,
     "score": 2,
     "rank": 3
    },
@@ -729,14 +729,14 @@
     "tier": "main",
     "image": "https://i.swncdn.com/media/950w/via/images/2023/11/29/33780/33780-unsplashjessica-fadal_source_file.jpg",
     "published": "2026-12-25T00:06:00-05:00",
-    "age_hours": 36.3,
+    "age_hours": 36.8,
     "score": 5,
     "rank": 3
    }
   ],
   "video": [
    {
-    "title": "Is this the end of traditional hunting in the UK? | GB News",
+    "title": "Row ERUPTS over Labour’s plans - Is this the end of traditional hunting in the UK? | GB News",
     "link": "https://www.youtube.com/watch?v=HGWWggniC3g",
     "summary": "Nigel Farage has criticised the proposed trail hunting ban, warning it threatens a significant aspect of British life. Reform UK leader Nigel Farage has voiced his strong opposition to the government's plans to outlaw trail hunting. As thousands of supporters…",
     "source": "GB News",
@@ -744,7 +744,7 @@
     "tier": "main",
     "image": "https://i1.ytimg.com/vi/HGWWggniC3g/hqdefault.jpg",
     "published": "2026-12-26T16:36:46+00:00",
-    "age_hours": 0.8,
+    "age_hours": 1.3,
     "score": 10,
     "rank": 10
    },
@@ -757,7 +757,7 @@
     "tier": "main",
     "image": "https://i2.ytimg.com/vi/yy6urCMfeBg/hqdefault.jpg",
     "published": "2026-12-26T16:21:58+00:00",
-    "age_hours": 1.0,
+    "age_hours": 1.5,
     "score": 12,
     "rank": 12
    },
@@ -770,7 +770,7 @@
     "tier": "main",
     "image": "https://i2.ytimg.com/vi/y32CyCC_sm8/hqdefault.jpg",
     "published": "2026-12-26T16:00:13+00:00",
-    "age_hours": 1.4,
+    "age_hours": 1.9,
     "score": 6,
     "rank": 6
    },
@@ -783,7 +783,7 @@
     "tier": "main",
     "image": "https://i4.ytimg.com/vi/_lIrI0NgHtQ/hqdefault.jpg",
     "published": "2026-12-26T14:00:30+00:00",
-    "age_hours": 3.4,
+    "age_hours": 3.9,
     "score": 6,
     "rank": 6
    },
@@ -796,7 +796,7 @@
     "tier": "main",
     "image": "https://i4.ytimg.com/vi/s85LgqWO0II/hqdefault.jpg",
     "published": "2026-12-26T12:07:44+00:00",
-    "age_hours": 5.3,
+    "age_hours": 5.8,
     "score": 6,
     "rank": 6
    },
@@ -809,7 +809,7 @@
     "tier": "main",
     "image": "https://i4.ytimg.com/vi/GlD2m7b3IU0/hqdefault.jpg",
     "published": "2026-12-25T01:22:49+00:00",
-    "age_hours": 40.0,
+    "age_hours": 40.5,
     "score": 6,
     "rank": 6
    },
@@ -822,7 +822,7 @@
     "tier": "main",
     "image": "https://i3.ytimg.com/vi/VIfOEl5xCKo/hqdefault.jpg",
     "published": "2026-12-24T22:27:20+00:00",
-    "age_hours": 42.9,
+    "age_hours": 43.4,
     "score": 6,
     "rank": 6
    },
@@ -835,7 +835,7 @@
     "tier": "main",
     "image": "https://i4.ytimg.com/vi/ShHAwTUj9a8/hqdefault.jpg",
     "published": "2026-12-24T19:55:20+00:00",
-    "age_hours": 45.5,
+    "age_hours": 46.0,
     "score": 3,
     "rank": 3
    },
@@ -848,7 +848,7 @@
     "tier": "main",
     "image": "https://i2.ytimg.com/vi/EYJXnuEPY30/hqdefault.jpg",
     "published": "2026-12-24T11:00:38+00:00",
-    "age_hours": 54.4,
+    "age_hours": 54.9,
     "score": 9,
     "rank": 9
    },
@@ -861,7 +861,7 @@
     "tier": "main",
     "image": "https://i2.ytimg.com/vi/uq_ZGNlSLtA/hqdefault.jpg",
     "published": "2026-12-23T12:30:29+00:00",
-    "age_hours": 76.9,
+    "age_hours": 77.4,
     "score": 7,
     "rank": 7
    },
@@ -874,7 +874,7 @@
     "tier": "main",
     "image": "https://i3.ytimg.com/vi/2kWoiE3_qZs/hqdefault.jpg",
     "published": "2026-12-23T11:40:23+00:00",
-    "age_hours": 77.7,
+    "age_hours": 78.2,
     "score": 7,
     "rank": 7
    },
@@ -887,7 +887,7 @@
     "tier": "main",
     "image": "https://i2.ytimg.com/vi/9YoC172HTyA/hqdefault.jpg",
     "published": "2026-12-22T23:48:31+00:00",
-    "age_hours": 89.6,
+    "age_hours": 90.1,
     "score": 7,
     "rank": 7
    },
@@ -900,7 +900,7 @@
     "tier": "main",
     "image": "https://i2.ytimg.com/vi/ukO_m925uDc/hqdefault.jpg",
     "published": "2026-12-22T23:10:27+00:00",
-    "age_hours": 90.2,
+    "age_hours": 90.7,
     "score": 6,
     "rank": 6
    },
@@ -913,7 +913,7 @@
     "tier": "main",
     "image": "https://i3.ytimg.com/vi/Bk6vTGFKPM8/hqdefault.jpg",
     "published": "2026-12-22T08:26:45+00:00",
-    "age_hours": 105.0,
+    "age_hours": 105.4,
     "score": 8,
     "rank": 8
    },
@@ -926,7 +926,7 @@
     "tier": "main",
     "image": "https://i2.ytimg.com/vi/UHxjEKi4iBc/hqdefault.jpg",
     "published": "2026-12-21T23:00:15+00:00",
-    "age_hours": 114.4,
+    "age_hours": 114.9,
     "score": 7,
     "rank": 7
    },
@@ -939,7 +939,7 @@
     "tier": "main",
     "image": "https://i2.ytimg.com/vi/9H7CTbUsrAQ/hqdefault.jpg",
     "published": "2026-12-21T20:39:52+00:00",
-    "age_hours": 116.7,
+    "age_hours": 117.2,
     "score": 6,
     "rank": 6
    },
@@ -952,7 +952,7 @@
     "tier": "main",
     "image": "https://i4.ytimg.com/vi/7foYvCN28E8/hqdefault.jpg",
     "published": "2026-12-17T16:32:48+00:00",
-    "age_hours": 216.9,
+    "age_hours": 217.3,
     "score": 6,
     "rank": 6
    },
@@ -965,7 +965,7 @@
     "tier": "main",
     "image": "https://i2.ytimg.com/vi/aRl94A3-7Qg/hqdefault.jpg",
     "published": "2026-12-16T13:16:42+00:00",
-    "age_hours": 244.1,
+    "age_hours": 244.6,
     "score": 7,
     "rank": 7
    },
@@ -978,7 +978,7 @@
     "tier": "main",
     "image": "https://i4.ytimg.com/vi/gl1tyOPjyeA/hqdefault.jpg",
     "published": "2026-12-16T11:30:45+00:00",
-    "age_hours": 245.9,
+    "age_hours": 246.4,
     "score": 7,
     "rank": 7
    },
@@ -991,7 +991,7 @@
     "tier": "main",
     "image": "https://i1.ytimg.com/vi/p56UeDrYBKo/hqdefault.jpg",
     "published": "2026-12-15T23:22:20+00:00",
-    "age_hours": 258.0,
+    "age_hours": 258.5,
     "score": 6,
     "rank": 6
    },
@@ -1004,7 +1004,7 @@
     "tier": "main",
     "image": "https://i2.ytimg.com/vi/udDSH1YHdIw/hqdefault.jpg",
     "published": "2026-12-14T23:00:37+00:00",
-    "age_hours": 282.4,
+    "age_hours": 282.9,
     "score": 7,
     "rank": 7
    },
@@ -1017,7 +1017,7 @@
     "tier": "main",
     "image": "https://i2.ytimg.com/vi/eQuppChgn-E/hqdefault.jpg",
     "published": "2026-12-14T18:00:04+00:00",
-    "age_hours": 287.4,
+    "age_hours": 287.9,
     "score": 6,
     "rank": 6
    },
@@ -1030,7 +1030,7 @@
     "tier": "main",
     "image": "https://i1.ytimg.com/vi/LNZbDtjHtdY/hqdefault.jpg",
     "published": "2026-12-13T18:17:10+00:00",
-    "age_hours": 311.1,
+    "age_hours": 311.6,
     "score": 6,
     "rank": 6
    },
@@ -1043,7 +1043,7 @@
     "tier": "main",
     "image": "https://i2.ytimg.com/vi/9m-6wOtRKSs/hqdefault.jpg",
     "published": "2026-12-12T22:24:02+00:00",
-    "age_hours": 331.0,
+    "age_hours": 331.5,
     "score": 6,
     "rank": 6
    }
@@ -1058,7 +1058,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-25T15:55:41+00:00",
-    "age_hours": 25.5,
+    "age_hours": 26.0,
     "score": 2,
     "rank": 2
    },
@@ -1071,7 +1071,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-25T15:12:21+00:00",
-    "age_hours": 26.2,
+    "age_hours": 26.7,
     "score": 2,
     "rank": 2
    },
@@ -1084,7 +1084,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-25T13:07:00+00:00",
-    "age_hours": 28.3,
+    "age_hours": 28.8,
     "score": 2,
     "rank": 2
    },
@@ -1097,22 +1097,9 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-25T12:02:22+00:00",
-    "age_hours": 29.4,
+    "age_hours": 29.9,
     "score": 2,
     "rank": 2
-   },
-   {
-    "title": "Christmas Eve calls see Trump discuss Iran, Venezuela and watches",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZ2dBM1laYWVJNjJjWUptSlhKQjVIRUFqUHlRR3dDS0c4Qlpjd2ZkQVVESGEyeU15VU9XaEw4bnk5R2REQmtYYUJmcXFoTWxRVkd2c2pjMjBjUmZvTnBZd1k3UnQyQ3IzdXJfbmxSWXY2S29rTk95bUtBeUYwSmxySHFDVDBwdUxDZ19VMXZnNGplU3c5U1BFMkIyYW0?oc=5",
-    "summary": "",
-    "source": "The Daily Tribunal",
-    "section": "tommy",
-    "tier": "main",
-    "image": "",
-    "published": "2026-12-25T10:26:44+00:00",
-    "age_hours": 31.0,
-    "score": 6,
-    "rank": 6
    },
    {
     "title": "On Christmas Day, spare a moment to think of Danny Tommo",
@@ -1123,7 +1110,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-25T10:03:26+00:00",
-    "age_hours": 31.3,
+    "age_hours": 31.8,
     "score": 2,
     "rank": 2
    },
@@ -1136,9 +1123,22 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-25T05:06:54+00:00",
-    "age_hours": 36.3,
+    "age_hours": 36.8,
     "score": 5,
     "rank": 5
+   },
+   {
+    "title": "Archbishop to warn world ‘teeters precariously on brink of disaster’ in Christmas message",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOLTBIb1NYbmNheFVFSU5Fd1F5MS1iVnFIYXo4RU11X1B2WElGT3p4aUtXUHFnVm93WmVsT2c2Z19RSF81Wmd1c2c4cEM0RGtGMXV3b2NzdWtjTUJNV21URzBJdXhDbnVveUVrRDk5THc4TFE4M0ViVnVwU1YwSlgxQW5kTVZxcUJ2c21ZVnY5eFk4NEFBMjJaQVF4cTJSZk1DUHNMTUl1aTF0bUF4OER6YlZoSEdXM3M?oc=5",
+    "summary": "",
+    "source": "Newswav",
+    "section": "tommy",
+    "tier": "main",
+    "image": "",
+    "published": "2026-12-25T00:01:30+00:00",
+    "age_hours": 41.9,
+    "score": 2,
+    "rank": 2
    },
    {
     "title": "Two UK Labour councilors suspended over posts calling Israel a 'Jewish supremacist state'",
@@ -1149,7 +1149,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-24T17:03:37+00:00",
-    "age_hours": 48.3,
+    "age_hours": 48.8,
     "score": 3,
     "rank": 3
    },
@@ -1162,7 +1162,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-23T22:52:00+00:00",
-    "age_hours": 66.5,
+    "age_hours": 67.0,
     "score": 6,
     "rank": 6
    },
@@ -1175,7 +1175,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-22T12:06:00+00:00",
-    "age_hours": 101.3,
+    "age_hours": 101.8,
     "score": 7,
     "rank": 7
    },
@@ -1188,7 +1188,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-21T18:00:07+00:00",
-    "age_hours": 119.4,
+    "age_hours": 119.9,
     "score": 5,
     "rank": 5
    },
@@ -1201,7 +1201,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-20T00:48:04+00:00",
-    "age_hours": 160.6,
+    "age_hours": 161.1,
     "score": 6,
     "rank": 6
    },
@@ -1214,7 +1214,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-20T00:14:55+00:00",
-    "age_hours": 161.2,
+    "age_hours": 161.6,
     "score": 7,
     "rank": 7
    },
@@ -1227,12 +1227,25 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-19T22:00:00+00:00",
-    "age_hours": 163.4,
+    "age_hours": 163.9,
     "score": 5,
     "rank": 5
    }
   ],
   "wars": [
+   {
+    "title": "Ethiopia calls Sudan border conflict alarming",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNM1lMM2VtZlp2Zk9VT3kyVVRHcHlzX0JyNVJvWVlqZFAtSS1HcEpES2pZV1FJaDBFVHJfc3lrc1F0ejBQVC1MeWU4Z2VkbkQ4TDA1bmp1bUFfU3lhakZ0VDQ0MXVndWgxcEdkSTNNRWtpeDhabUxZMW1lUHZsSjNOcDhTVjNyM00yclJYNmZHSjlUTm9KN19JZGVNMGtiZ2syZFIxTNIBWkFVX3lxTE1NOWo0Y1J0WGpxTjdWWjhnaGIzbjJiSE01Q1owODFCS3owcUQzUElLN1hHUnZ0dVlPeklmbnh4R2VGRmF1ZGwtTHppcHlOTmVmV1FFZ2xFTi1Sdw?oc=5",
+    "summary": "",
+    "source": "Oman Observer",
+    "section": "wars",
+    "tier": "main",
+    "image": "",
+    "published": "2026-12-26T17:22:10+00:00",
+    "age_hours": 0.5,
+    "score": 4,
+    "rank": 4
+   },
    {
     "title": "Sudan–Ethiopia Border Clashes: Who Claims What Ahead of UNSC",
     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVFc1eS1pa1JfcHhNdUhxV3llTmc3clRwWXRfV3Vwcjg4QTk4enAybkdJeDZKRUdyeUlWQVhWS0VjdzFmVmNiOVE4bkwtUlBfeGJ6eDJRU0lqQXl5OG5WRkRCRzFVN2N2MTR6ckd3UmpmS2E2YzVKUXJBMUZxTHBlSDdsbGpRWUowV2xPZW11dUZLUVN4Nzl0dFF1S05CTG1HMzFNTmFDa1pMYVdHYWdqM2pXbDFvV3V0Z3lZVmdQTmpkZw?oc=5",
@@ -1242,7 +1255,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-26T16:20:00+00:00",
-    "age_hours": 1.1,
+    "age_hours": 1.6,
     "score": 4,
     "rank": 4
    },
@@ -1255,7 +1268,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-26T16:08:25+00:00",
-    "age_hours": 1.3,
+    "age_hours": 1.8,
     "score": 4,
     "rank": 4
    },
@@ -1268,7 +1281,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-26T15:48:48+00:00",
-    "age_hours": 1.6,
+    "age_hours": 2.1,
     "score": 4,
     "rank": 4
    },
@@ -1281,20 +1294,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-26T14:39:02+00:00",
-    "age_hours": 2.8,
-    "score": 4,
-    "rank": 4
-   },
-   {
-    "title": "Sudan calls RSF border attacks a declaration of war by Ethiopia",
-    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5kTmRhOUpqNHBDUlVka2hNV09NQ3lvQUdnSXc4LUJNSE9CRlA2WXJEOTJ6U2U3eEQzZDQyWHRFX0tMNEJ4NldQNmNWQktqYlRE?oc=5",
-    "summary": "",
-    "source": "Sudan Tribune",
-    "section": "wars",
-    "tier": "main",
-    "image": "",
-    "published": "2026-12-26T13:48:13+00:00",
-    "age_hours": 3.6,
+    "age_hours": 3.2,
     "score": 4,
     "rank": 4
    },
@@ -1307,7 +1307,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-26T12:47:51+00:00",
-    "age_hours": 4.6,
+    "age_hours": 5.1,
     "score": 6,
     "rank": 6
    },
@@ -1320,7 +1320,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-26T12:40:16+00:00",
-    "age_hours": 4.7,
+    "age_hours": 5.2,
     "score": 6,
     "rank": 6
    },
@@ -1333,7 +1333,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-26T10:24:00+00:00",
-    "age_hours": 7.0,
+    "age_hours": 7.5,
     "score": 6,
     "rank": 6
    },
@@ -1346,7 +1346,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-26T00:11:52+00:00",
-    "age_hours": 17.2,
+    "age_hours": 17.7,
     "score": 7,
     "rank": 7
    },
@@ -1359,7 +1359,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-25T20:37:07+00:00",
-    "age_hours": 20.8,
+    "age_hours": 21.3,
     "score": 6,
     "rank": 6
    },
@@ -1372,7 +1372,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-25T12:18:00+00:00",
-    "age_hours": 29.1,
+    "age_hours": 29.6,
     "score": 6,
     "rank": 6
    },
@@ -1385,7 +1385,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-25T11:34:52+00:00",
-    "age_hours": 29.8,
+    "age_hours": 30.3,
     "score": 5,
     "rank": 5
    },
@@ -1398,7 +1398,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-25T08:32:00+00:00",
-    "age_hours": 32.9,
+    "age_hours": 33.4,
     "score": 6,
     "rank": 6
    },
@@ -1411,7 +1411,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-25T05:35:32+00:00",
-    "age_hours": 35.8,
+    "age_hours": 36.3,
     "score": 7,
     "rank": 7
    }
@@ -1426,7 +1426,7 @@
     "tier": "facts",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/01fa/live/5b35a180-fe56-11f1-a925-bf6d27287e0d.jpg",
     "published": "2026-12-26T17:10:46+00:00",
-    "age_hours": 0.2,
+    "age_hours": 0.7,
     "score": 4,
     "rank": 7
    },
@@ -1439,7 +1439,20 @@
     "tier": "facts",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6630/live/dca7bb10-012e-11f2-b23c-992667df8a33.jpg",
     "published": "2026-12-26T16:48:08+00:00",
-    "age_hours": 0.6,
+    "age_hours": 1.1,
+    "score": 0,
+    "rank": 3
+   },
+   {
+    "title": "Almost 40 people killed in crushes in Nigeria",
+    "link": "https://news.sky.com/story/almost-40-people-killed-in-crushes-in-nigeria-13627546",
+    "summary": "Almost 40 people have been killed in two crushes in Nigeria over the Christmas period.",
+    "source": "Sky News",
+    "section": "world",
+    "tier": "facts",
+    "image": "https://e3.365dm.com/26/12/1920x1080/skynews-nigeria-bauchi-crush_7441854.jpg?20261226163727",
+    "published": "2026-12-26T16:32:00+00:00",
+    "age_hours": 1.4,
     "score": 0,
     "rank": 3
    },
@@ -1452,7 +1465,7 @@
     "tier": "facts",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7863/live/ff0de870-0136-11f2-a84a-8b8cbb0ee789.jpg",
     "published": "2026-12-26T16:14:23+00:00",
-    "age_hours": 1.2,
+    "age_hours": 1.7,
     "score": 2,
     "rank": 5
    },
@@ -1465,7 +1478,7 @@
     "tier": "facts",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7fa6/live/9b1275a0-0101-11f2-9db5-ed6319a9baa4.jpg",
     "published": "2026-12-26T15:19:58+00:00",
-    "age_hours": 2.1,
+    "age_hours": 2.6,
     "score": 2,
     "rank": 5
    },
@@ -1478,9 +1491,22 @@
     "tier": "facts",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png",
     "published": "2026-12-26T15:12:08+00:00",
-    "age_hours": 2.2,
+    "age_hours": 2.7,
     "score": 0,
     "rank": 3
+   },
+   {
+    "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+    "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+    "summary": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
+    "source": "BBC News",
+    "section": "world",
+    "tier": "facts",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/059e/live/aa107fb0-010c-11f2-854d-b36a61839c45.jpg",
+    "published": "2026-12-26T13:05:14+00:00",
+    "age_hours": 4.8,
+    "score": 0,
+    "rank": 2
    },
    {
     "title": "At least 14 elderly people killed in retirement home fire in Brazil",
@@ -1491,33 +1517,7 @@
     "tier": "facts",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/38d2/live/b5e692a0-0113-11f2-a6a4-ffccd7c10ff2.jpg",
     "published": "2026-12-26T12:10:29+00:00",
-    "age_hours": 5.2,
-    "score": 0,
-    "rank": 2
-   },
-   {
-    "title": "Burnham's devolution arguments 'insulting' to people of Wales, says constitutional expert",
-    "link": "https://www.bbc.co.uk/news/articles/c6799neqzpylo?at_medium=RSS&at_campaign=rss",
-    "summary": "The prime minister and Welsh secretary are accused of being \"dishonest\" in arguing against more devolution.",
-    "source": "BBC News",
-    "section": "uk",
-    "tier": "facts",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/10bc/live/0e7bb860-fede-11f1-9964-5fae67907ab3.jpg",
-    "published": "2026-12-26T11:12:48+00:00",
-    "age_hours": 6.2,
-    "score": 0,
-    "rank": 2
-   },
-   {
-    "title": "New national walking routes to be created alongside rivers in England",
-    "link": "https://www.bbc.co.uk/news/articles/cqvggxd45rkeo?at_medium=RSS&at_campaign=rss",
-    "summary": "The government said it will fund a new two-mile walk along the River Brent that will connect parks.",
-    "source": "BBC News",
-    "section": "uk",
-    "tier": "facts",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4eba/live/5d4edd90-0114-11f2-a6a4-ffccd7c10ff2.jpg",
-    "published": "2026-12-26T10:59:20+00:00",
-    "age_hours": 6.4,
+    "age_hours": 5.7,
     "score": 0,
     "rank": 2
    }
@@ -1527,32 +1527,32 @@
   {
    "text": "New Yorkers cannot settle for a subway that’s dirty, unsafe and frightening — not to mention expensive: https:// nypost.com/2026/12/23/lifestyl e/new-yorkers-cannot-settle-for-a-subway-thats-dirty-unsafe-and-frightening-not-to-mention-expensive/",
    "link": "https://www.trumpstruth.org/statuses/44086",
-   "age_hours": 15.5
+   "age_hours": 16.0
   },
   {
    "text": "@ realDonaldTrump MERRY CHRISTMAS TO EVERYONE, except for those who rob, murder, and kill innocent people for no reason whatsoever other than, in a certain way, their brains are mixed up, confused, and sick. Our Country has the best Crime Stats in its…",
    "link": "https://www.trumpstruth.org/statuses/44083",
-   "age_hours": 22.9
+   "age_hours": 23.4
   },
   {
    "text": "@ realDonaldTrump MERRY CHRISTMAS TO ALL! Have a great day — It will be an incredible year for America! President DONALD J. TRUMP Reposted Donald J. Trump MERRY CHRISTMAS TO ALL! Have a great day — It will be an incredible year for America! President DONALD…",
    "link": "https://www.trumpstruth.org/statuses/44082",
-   "age_hours": 22.9
+   "age_hours": 23.4
   },
   {
    "text": "Fed’s Warsh may not be able to avoid the Cook case much longer: cnbc.com/2026/12/13/lisa-cook- white-house-hearing-kevin-warsh-fed.html",
    "link": "https://www.trumpstruth.org/statuses/44081",
-   "age_hours": 24.2
+   "age_hours": 24.7
   },
   {
    "text": "MERRY CHRISTMAS TO EVERYONE, except for those who rob, murder, and kill innocent people for no reason whatsoever other than, in a certain way, their brains are mixed up, confused, and sick. Our Country has the best Crime Stats in its History, especially with…",
    "link": "https://www.trumpstruth.org/statuses/44079",
-   "age_hours": 26.0
+   "age_hours": 26.5
   },
   {
    "text": "MERRY CHRISTMAS TO ALL! Have a great day — It will be an incredible year for America! President DONALD J. TRUMP",
    "link": "https://www.trumpstruth.org/statuses/44078",
-   "age_hours": 27.4
+   "age_hours": 27.9
   }
  ],
  "live": {
