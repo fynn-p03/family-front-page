@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T06:01:56.029265+00:00",
+ "updated": "2026-12-26T07:28:17.567673+00:00",
  "sections": {
   "uk": [
    {
@@ -11,7 +11,7 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/68996644/origin.jpg",
     "published": "2026-12-24T08:35:46+00:00",
-    "age_hours": 45.4,
+    "age_hours": 46.9,
     "score": 11,
     "rank": 9
    },
@@ -24,9 +24,22 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/69003896/origin.png",
     "published": "2026-12-25T06:00:04+00:00",
-    "age_hours": 24.0,
+    "age_hours": 25.5,
     "score": 10,
     "rank": 8
+   },
+   {
+    "title": "Almost every hospital trust in England failing to meet NHS waiting time target for cancer treatment",
+    "link": "https://www.gbnews.com/health/almost-every-hospital-trust-in-england-failing-to-meet-nhs-waiting-time-target-for-cancer-treatment",
+    "summary": "Almost every hospital trust in England is failing to meet the key NHS waiting time target for cancer treatment. Just 10 NHS acute hospital trusts in the country are treating cancer patients on time, with 107, around 91 per cent, missing the target completely…",
+    "source": "GB News",
+    "section": "uk",
+    "tier": "main",
+    "image": "https://assets.rbl.ms/69015487/origin.jpg",
+    "published": "2026-12-26T07:17:05+00:00",
+    "age_hours": 0.2,
+    "score": 3,
+    "rank": 6
    },
    {
     "title": "Andy Burnham is a bull in a china shop and our constitution is paying the price",
@@ -37,20 +50,7 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/68974898/origin.png",
     "published": "2026-12-26T06:00:03+00:00",
-    "age_hours": 0.0,
-    "score": 3,
-    "rank": 6
-   },
-   {
-    "title": "Labour's 'dire' economic performance laid bare with Britons facing surging household costs and jobs bloodbath in 2027",
-    "link": "https://www.gbnews.com/politics/labour-sputtering-economic-performance",
-    "summary": "A damning new report has exposed weaknesses in Britain's economy under Labour, warning of a looming slump next year, soaring household bills, and widespread job losses. Analysis by the Centre for Economics and Business Research (CEBR) predicts that Gross…",
-    "source": "GB News",
-    "section": "uk",
-    "tier": "main",
-    "image": "https://assets.rbl.ms/69014669/origin.jpg",
-    "published": "2026-12-26T03:33:57+00:00",
-    "age_hours": 2.5,
+    "age_hours": 1.5,
     "score": 3,
     "rank": 6
    },
@@ -63,7 +63,7 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/69014263/origin.jpg",
     "published": "2026-12-26T01:00:07+00:00",
-    "age_hours": 5.0,
+    "age_hours": 6.5,
     "score": 4,
     "rank": 6
    },
@@ -76,7 +76,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-25T10:30:00+00:00",
-    "age_hours": 19.5,
+    "age_hours": 21.0,
     "score": 6,
     "rank": 6
    },
@@ -89,7 +89,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-25T10:17:00+00:00",
-    "age_hours": 19.7,
+    "age_hours": 21.2,
     "score": 6,
     "rank": 6
    },
@@ -102,20 +102,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-25T09:45:00+00:00",
-    "age_hours": 20.3,
-    "score": 6,
-    "rank": 6
-   },
-   {
-    "title": "Donald Trump warns Iran ‘won’t be around very long’ in chilling Christmas threat",
-    "link": "https://www.gbnews.com/politics/us/donald-trump-iran-war-christmas-message",
-    "summary": "Donald Trump has warned Iran \"won't be around very long\" in a chilling Christmas threat. The US President heaped praise on his involvement in the war in Iran while receiving calls in the North American Aerospace Defence Command (Norad) Santa tracker. Mr Trump…",
-    "source": "GB News",
-    "section": "uk",
-    "tier": "main",
-    "image": "https://assets.rbl.ms/69008024/origin.jpg",
-    "published": "2026-12-25T07:28:02+00:00",
-    "age_hours": 22.6,
+    "age_hours": 21.7,
     "score": 6,
     "rank": 6
    },
@@ -128,7 +115,7 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/53076477/origin.jpg",
     "published": "2026-12-26T06:00:03+00:00",
-    "age_hours": 0.0,
+    "age_hours": 1.5,
     "score": 2,
     "rank": 5
    },
@@ -141,21 +128,21 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/67588894/origin.png",
     "published": "2026-12-26T05:48:13+00:00",
-    "age_hours": 0.2,
+    "age_hours": 1.7,
     "score": 2,
     "rank": 5
    },
    {
-    "title": "Charity set up by Henry Nowak’s mother to be renamed to protect bereaved families",
-    "link": "https://www.gbnews.com/news/henry-nowak-charity-set-up-renamed-protect-bereaved-families",
-    "summary": "A charity established by Henry Nowak's family is to be renamed to protect bereaved families. The Henry Nowak Foundation, founded by the teenager's mother, Lucy Ross, in memory of her son, will now be known as Henry’s Foundation. The killing in December last…",
+    "title": "Labour's 'dire' economic performance laid bare with Britons facing surging household costs and jobs bloodbath in 2027",
+    "link": "https://www.gbnews.com/politics/labour-sputtering-economic-performance",
+    "summary": "A damning new report has exposed weaknesses in Britain's economy under Labour, warning of a looming slump next year, soaring household bills, and widespread job losses. Analysis by the Centre for Economics and Business Research (CEBR) predicts that Gross…",
     "source": "GB News",
     "section": "uk",
     "tier": "main",
-    "image": "https://assets.rbl.ms/66861818/origin.webp",
-    "published": "2026-12-26T04:21:42+00:00",
-    "age_hours": 1.7,
-    "score": 2,
+    "image": "https://assets.rbl.ms/69014669/origin.jpg",
+    "published": "2026-12-26T03:33:57+00:00",
+    "age_hours": 3.9,
+    "score": 3,
     "rank": 5
    },
    {
@@ -167,7 +154,7 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/69014272/origin.jpg",
     "published": "2026-12-26T01:41:04+00:00",
-    "age_hours": 4.3,
+    "age_hours": 5.8,
     "score": 3,
     "rank": 5
    },
@@ -180,9 +167,22 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/69009012/origin.webp",
     "published": "2026-12-25T11:26:20+00:00",
-    "age_hours": 18.6,
+    "age_hours": 20.0,
     "score": 5,
     "rank": 5
+   },
+   {
+    "title": "Charity set up by Henry Nowak’s mother to be renamed to protect bereaved families",
+    "link": "https://www.gbnews.com/news/henry-nowak-charity-set-up-renamed-protect-bereaved-families",
+    "summary": "A charity established by Henry Nowak's family is to be renamed to protect bereaved families. The Henry Nowak Foundation, founded by the teenager's mother, Lucy Ross, in memory of her son, will now be known as Henry’s Foundation. The killing in December last…",
+    "source": "GB News",
+    "section": "uk",
+    "tier": "main",
+    "image": "https://assets.rbl.ms/66861818/origin.webp",
+    "published": "2026-12-26T04:21:42+00:00",
+    "age_hours": 3.1,
+    "score": 2,
+    "rank": 4
    }
   ],
   "us": [
@@ -195,7 +195,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/musa-nigeria-1.jpg?ve=1&tl=1",
     "published": "2026-12-25T11:00:09-05:00",
-    "age_hours": 14.0,
+    "age_hours": 15.5,
     "score": 9,
     "rank": 10
    },
@@ -207,8 +207,8 @@
     "section": "us",
     "tier": "main",
     "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F153073065.jpg?quality%3D90%26strip%3Dall",
-    "published": "2026-12-25T16:52:35-08:00",
-    "age_hours": 5.2,
+    "published": "2026-12-25T19:52:35-05:00",
+    "age_hours": 6.6,
     "score": 6,
     "rank": 8
    },
@@ -220,8 +220,8 @@
     "section": "us",
     "tier": "main",
     "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F153057335.jpg?quality%3D90%26strip%3Dall",
-    "published": "2026-12-25T11:11:11-08:00",
-    "age_hours": 10.8,
+    "published": "2026-12-25T14:11:11-05:00",
+    "age_hours": 12.3,
     "score": 6,
     "rank": 7
    },
@@ -234,7 +234,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/1200/675/trump-campaign-rally-midterms.png?ve=1&tl=1",
     "published": "2026-12-25T14:00:57-05:00",
-    "age_hours": 11.0,
+    "age_hours": 12.5,
     "score": 6,
     "rank": 7
    },
@@ -247,7 +247,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/donald-trump-norad-call.jpg?ve=1&tl=1",
     "published": "2026-12-25T11:48:28-05:00",
-    "age_hours": 13.2,
+    "age_hours": 14.7,
     "score": 6,
     "rank": 7
    },
@@ -259,8 +259,8 @@
     "section": "us",
     "tier": "main",
     "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Ftrump-christmas-comp.jpg?quality%3D90%26strip%3Dall",
-    "published": "2026-12-25T08:16:28-08:00",
-    "age_hours": 13.8,
+    "published": "2026-12-25T11:16:28-05:00",
+    "age_hours": 15.2,
     "score": 6,
     "rank": 7
    },
@@ -273,7 +273,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/12/1200/675/donald-trump-marijuana-drug-executive-order-oval-office-white-house-dc-001.jpg?ve=1&tl=1",
     "published": "2026-12-25T06:00:16-05:00",
-    "age_hours": 19.0,
+    "age_hours": 20.5,
     "score": 6,
     "rank": 6
    },
@@ -286,35 +286,9 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/05/1200/675/Brooke-Rollins-podium.png?ve=1&tl=1",
     "published": "2026-12-24T12:11:07-05:00",
-    "age_hours": 36.8,
+    "age_hours": 38.3,
     "score": 8,
     "rank": 6
-   },
-   {
-    "title": "Russia bombards Ukrainian capital with ballistic missiles minutes after cease-fire ends",
-    "link": "https://nypost.com/2026/12/25/us-news/russia-bombards-ukrainian-capital-with-ballistic-missiles-minutes-after-cease-fire-ends/",
-    "summary": "Kyiv was hit about 10 minutes after the first of three 48-hour cease-fires expired, leaving a residential building damaged and 11 people injured, the Kyiv Independent reported, citing city officials.",
-    "source": "NY Post",
-    "section": "us",
-    "tier": "main",
-    "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F153077884.jpg?quality%3D90%26strip%3Dall",
-    "published": "2026-12-25T20:28:53-08:00",
-    "age_hours": 1.6,
-    "score": 2,
-    "rank": 5
-   },
-   {
-    "title": "US warship spotted off Cuba over Christmas amid potential military strike",
-    "link": "https://nypost.com/2026/12/25/world-news/us-warship-spotted-off-cuba-over-christmas-amid-potential-military-strike/",
-    "summary": "The US Navy warship Hershel \"Woody\" Williams was spotted 12 kilometers off the coast of Cuba amid growing fears of a US military strike.",
-    "source": "NY Post",
-    "section": "us",
-    "tier": "main",
-    "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F6009737-coordinates-video-filmed-located-153076479.jpg?quality%3D90%26strip%3Dall",
-    "published": "2026-12-25T19:33:40-08:00",
-    "age_hours": 2.5,
-    "score": 2,
-    "rank": 5
    },
    {
     "title": "DOJ exposes Rep. Robert Garcia's Epstein files claim, says Democrat looked at records twice in 11 months",
@@ -325,7 +299,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/1200/675/robert-garcia_001.jpg?ve=1&tl=1",
     "published": "2026-12-25T21:42:18-05:00",
-    "age_hours": 3.3,
+    "age_hours": 4.8,
     "score": 3,
     "rank": 5
    },
@@ -338,7 +312,7 @@
     "tier": "main",
     "image": "https://dw-wp-production.imgix.net/2026/12/GettyImages-2302750302.jpg",
     "published": "2026-12-25T07:56:06+00:00",
-    "age_hours": 22.1,
+    "age_hours": 23.5,
     "score": 5,
     "rank": 5
    },
@@ -351,22 +325,48 @@
     "tier": "main",
     "image": "https://dw-wp-production.imgix.net/2026/12/GettyImages-883256548.jpg",
     "published": "2026-12-24T12:15:15+00:00",
-    "age_hours": 41.8,
+    "age_hours": 43.2,
     "score": 7,
     "rank": 5
    },
    {
-    "title": "The Christian Singer Who Can’t Get Enough Of Christmas",
-    "link": "https://www.dailywire.com/news/the-christian-singer-who-cant-get-enough-of-christmas",
-    "summary": "Riley Clemmons sings about heartbreak, faith, and redemption. But her favorite songs only hit airwaves once a year. “I’m a Christmas lover to my core,” she tells The Daily Wire. “I love Christmas music so much for the evergreen — pun intended — quality that…",
+    "title": "Russia bombards Ukrainian capital with ballistic missiles minutes after cease-fire ends",
+    "link": "https://nypost.com/2026/12/25/us-news/russia-bombards-ukrainian-capital-with-ballistic-missiles-minutes-after-cease-fire-ends/",
+    "summary": "Kyiv was hit about 10 minutes after the first of three 48-hour cease-fires expired, leaving a residential building damaged and 11 people injured, the Kyiv Independent reported, citing city officials.",
+    "source": "NY Post",
+    "section": "us",
+    "tier": "main",
+    "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F153077884.jpg?quality%3D90%26strip%3Dall",
+    "published": "2026-12-25T23:28:53-05:00",
+    "age_hours": 3.0,
+    "score": 2,
+    "rank": 4
+   },
+   {
+    "title": "US warship spotted off Cuba over Christmas amid potential military strike",
+    "link": "https://nypost.com/2026/12/25/world-news/us-warship-spotted-off-cuba-over-christmas-amid-potential-military-strike/",
+    "summary": "The US Navy warship Hershel \"Woody\" Williams was spotted 12 kilometers off the coast of Cuba amid growing fears of a US military strike.",
+    "source": "NY Post",
+    "section": "us",
+    "tier": "main",
+    "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F6009737-coordinates-video-filmed-located-153076479.jpg?quality%3D90%26strip%3Dall",
+    "published": "2026-12-25T22:33:40-05:00",
+    "age_hours": 3.9,
+    "score": 2,
+    "rank": 4
+   },
+   {
+    "title": "Here’s What’s On The Democrats’ Christmas Wish List For 2027",
+    "link": "https://www.dailywire.com/news/whats-on-the-incoming-congresss-democratic-christmas-wish-list",
+    "summary": "The incoming Democratic Congress has a Christmas list a mile long, which has Republicans hoping Santa Trump will deliver a stocking full of vetoes. Incoming Senate Majority Leader Chuck Schumer (D-NY) this month unveiled Democrats’ sweeping agenda, which…",
     "source": "Daily Wire",
     "section": "us",
     "tier": "main",
-    "image": "https://dw-wp-production.imgix.net/2026/12/unnamed-1.jpg",
-    "published": "2026-12-24T07:00:36+00:00",
-    "age_hours": 47.0,
-    "score": 7,
-    "rank": 5
+    "image": "https://dw-wp-production.imgix.net/2026/12/Gemini_Generated_Image_aabb7443d58febff-1-scaled.jpeg",
+    "published": "2026-12-25T05:00:48+00:00",
+    "age_hours": 26.5,
+    "score": 6,
+    "rank": 4
    }
   ],
   "world": [
@@ -379,7 +379,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/scotland-christmas-carols-school-assemblies.jpg?ve=1&tl=1",
     "published": "2026-12-25T20:43:40-05:00",
-    "age_hours": 4.3,
+    "age_hours": 5.7,
     "score": 9,
     "rank": 11
    },
@@ -392,7 +392,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/09/931/523/cuba-power.png?ve=1&tl=1",
     "published": "2026-12-25T20:09:36-05:00",
-    "age_hours": 4.9,
+    "age_hours": 6.3,
     "score": 6,
     "rank": 8
    },
@@ -405,7 +405,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/trump-melania-NORAD-calls-reporters.jpg?ve=1&tl=1",
     "published": "2026-12-24T18:59:05-05:00",
-    "age_hours": 30.0,
+    "age_hours": 31.5,
     "score": 10,
     "rank": 8
    },
@@ -418,22 +418,9 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/kim-jong-un-samjiyon-ski-resort-opening.jpg?ve=1&tl=1",
     "published": "2026-12-25T23:11:58-05:00",
-    "age_hours": 1.8,
+    "age_hours": 3.3,
     "score": 4,
-    "rank": 7
-   },
-   {
-    "title": "Putin orders massive military draft for 2027 in second-largest Russian call-up in a decade: report",
-    "link": "https://www.foxnews.com/world/putin-orders-massive-military-draft-2027-second-largest-russian-call-up-decade-report",
-    "summary": "Vladimir Putin ordered 286,000 citizens conscripted in 2027, a 10% jump from 2026, according to The Moscow Times, as a U.S.-brokered truce in Ukraine frays.",
-    "source": "Fox News",
-    "section": "world",
-    "tier": "main",
-    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/12/1200/675/vladimir-putin-valery-gerasimov.jpg?ve=1&tl=1",
-    "published": "2026-12-25T18:22:46-05:00",
-    "age_hours": 6.7,
-    "score": 3,
-    "rank": 5
+    "rank": 6
    },
    {
     "title": "UK city council tells Christmas markets not to be too Christian: report",
@@ -444,7 +431,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/liverpool-christmas-market-st-george-plateau.jpg?ve=1&tl=1",
     "published": "2026-12-24T14:10:39-05:00",
-    "age_hours": 34.9,
+    "age_hours": 36.3,
     "score": 7,
     "rank": 5
    },
@@ -457,7 +444,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/sants-jerusalem.jpg?ve=1&tl=1",
     "published": "2026-12-24T09:53:36-05:00",
-    "age_hours": 39.1,
+    "age_hours": 40.6,
     "score": 7,
     "rank": 5
    },
@@ -470,33 +457,20 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/zelensky-macron-ballistic-missile-defence-coalition.jpg?ve=1&tl=1",
     "published": "2026-12-24T09:12:42-05:00",
-    "age_hours": 39.8,
+    "age_hours": 41.3,
     "score": 7,
     "rank": 5
    },
    {
-    "title": "Caribbean nation downgrades diplomatic ties with Cuba as US military tensions mount",
-    "link": "https://www.foxnews.com/world/caribbean-nation-downgrades-diplomatic-ties-cuba-us-military-tensions-mount",
-    "summary": "The Caribbean nation is withdrawing its diplomats from Havana and downgrading more than 50 years of ties with Cuba amid mounting U.S. military tensions.",
+    "title": "Putin orders massive military draft for 2027 in second-largest Russian call-up in a decade: report",
+    "link": "https://www.foxnews.com/world/putin-orders-massive-military-draft-2027-second-largest-russian-call-up-decade-report",
+    "summary": "Vladimir Putin ordered 286,000 citizens conscripted in 2027, a 10% jump from 2026, according to The Moscow Times, as a U.S.-brokered truce in Ukraine frays.",
     "source": "Fox News",
     "section": "world",
     "tier": "main",
-    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/04/931/523/TRINIDAD-TOBAGO-TRAVEL-ADVISORY-CRIME-TERRORISM-WHAT-TO-KNOW-4.jpeg?ve=1&tl=1",
-    "published": "2026-12-25T18:15:50-05:00",
-    "age_hours": 6.8,
-    "score": 2,
-    "rank": 4
-   },
-   {
-    "title": "Russia, Ukraine trade blame over drone strikes violating Christmas ceasefire",
-    "link": "https://www.foxnews.com/world/russia-ukraine-trade-blame-over-drone-strikes-violating-christmas-ceasefire",
-    "summary": "Volodymyr Zelenskyy says Russia used drones, artillery and firearms along the line of contact as the U.S.-brokered Christmas ceasefire appeared to unravel.",
-    "source": "Fox News",
-    "section": "world",
-    "tier": "main",
-    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/russian-tanks-kyiv.jpg?ve=1&tl=1",
-    "published": "2026-12-25T10:27:46-05:00",
-    "age_hours": 14.6,
+    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/12/1200/675/vladimir-putin-valery-gerasimov.jpg?ve=1&tl=1",
+    "published": "2026-12-25T18:22:46-05:00",
+    "age_hours": 8.1,
     "score": 3,
     "rank": 4
    },
@@ -509,9 +483,22 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/04/931/523/donald-trump-wh-april-2026.jpg?ve=1&tl=1",
     "published": "2026-12-24T22:10:26-05:00",
-    "age_hours": 26.9,
+    "age_hours": 28.3,
     "score": 6,
     "rank": 4
+   },
+   {
+    "title": "Caribbean nation downgrades diplomatic ties with Cuba as US military tensions mount",
+    "link": "https://www.foxnews.com/world/caribbean-nation-downgrades-diplomatic-ties-cuba-us-military-tensions-mount",
+    "summary": "The Caribbean nation is withdrawing its diplomats from Havana and downgrading more than 50 years of ties with Cuba amid mounting U.S. military tensions.",
+    "source": "Fox News",
+    "section": "world",
+    "tier": "main",
+    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/04/931/523/TRINIDAD-TOBAGO-TRAVEL-ADVISORY-CRIME-TERRORISM-WHAT-TO-KNOW-4.jpeg?ve=1&tl=1",
+    "published": "2026-12-25T18:15:50-05:00",
+    "age_hours": 8.2,
+    "score": 2,
+    "rank": 3
    },
    {
     "title": "Iran vows to destroy US artificial intelligence infrastructure if war resumes",
@@ -522,8 +509,21 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/Hossein-Mohebbi.jpg?ve=1&tl=1",
     "published": "2026-12-25T14:15:48-05:00",
-    "age_hours": 10.8,
+    "age_hours": 12.2,
     "score": 2,
+    "rank": 3
+   },
+   {
+    "title": "Russia, Ukraine trade blame over drone strikes violating Christmas ceasefire",
+    "link": "https://www.foxnews.com/world/russia-ukraine-trade-blame-over-drone-strikes-violating-christmas-ceasefire",
+    "summary": "Volodymyr Zelenskyy says Russia used drones, artillery and firearms along the line of contact as the U.S.-brokered Christmas ceasefire appeared to unravel.",
+    "source": "Fox News",
+    "section": "world",
+    "tier": "main",
+    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/russian-tanks-kyiv.jpg?ve=1&tl=1",
+    "published": "2026-12-25T10:27:46-05:00",
+    "age_hours": 16.0,
+    "score": 3,
     "rank": 3
    },
    {
@@ -535,7 +535,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/beruit-christmas-tree-repair.jpg?ve=1&tl=1",
     "published": "2026-12-24T17:04:48-05:00",
-    "age_hours": 32.0,
+    "age_hours": 33.4,
     "score": 2,
     "rank": 0
    },
@@ -548,7 +548,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/halal-food-advertisement.jpg?ve=1&tl=1",
     "published": "2026-12-24T13:28:26-05:00",
-    "age_hours": 35.6,
+    "age_hours": 37.0,
     "score": 2,
     "rank": 0
    }
@@ -563,22 +563,9 @@
     "tier": "main",
     "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273245_w_550_308_680_330.jpg?v=20261226001552",
     "published": "2026-12-26T00:07:09-05:00",
-    "age_hours": 0.9,
+    "age_hours": 2.4,
     "score": 8,
     "rank": 11
-   },
-   {
-    "title": "‘God’s Kingdom is growing’: FCA saw nearly 50K decisions for Christ during latest fiscal year",
-    "link": "https://www.christianpost.com/news/fca-saw-nearly-50k-decisions-for-christ-during-latest-fiscal-year.html",
-    "summary": "The Fellowship of Christian Athletes, an international Christian athlete outreach organization, has reported almost 50,000 decisions to follow Jesus Christ during its most recent fiscal year.",
-    "source": "Christian Post",
-    "section": "faith",
-    "tier": "main",
-    "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273201_w_550_389_473_128.jpg?v=20261226001814",
-    "published": "2026-12-26T00:01:10-05:00",
-    "age_hours": 1.0,
-    "score": 5,
-    "rank": 8
    },
    {
     "title": "The 10 Best Christian Moves of 2026",
@@ -589,7 +576,20 @@
     "tier": "main",
     "image": "https://i.swncdn.com/media/950w/via/images/2024/11/21/38962/38962-text-article-image-1200-x-627-px-18_source_file.jpg",
     "published": "2026-12-26T00:03:00-05:00",
-    "age_hours": 1.0,
+    "age_hours": 2.4,
+    "score": 5,
+    "rank": 8
+   },
+   {
+    "title": "‘God’s Kingdom is growing’: FCA saw nearly 50K decisions for Christ during latest fiscal year",
+    "link": "https://www.christianpost.com/news/fca-saw-nearly-50k-decisions-for-christ-during-latest-fiscal-year.html",
+    "summary": "The Fellowship of Christian Athletes, an international Christian athlete outreach organization, has reported almost 50,000 decisions to follow Jesus Christ during its most recent fiscal year.",
+    "source": "Christian Post",
+    "section": "faith",
+    "tier": "main",
+    "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273201_w_550_389_473_128.jpg?v=20261226001814",
+    "published": "2026-12-26T00:01:10-05:00",
+    "age_hours": 2.5,
     "score": 5,
     "rank": 8
    },
@@ -602,7 +602,7 @@
     "tier": "main",
     "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273252_w_550_363_528_265.jpg?v=20261225172208",
     "published": "2026-12-25T16:56:59-05:00",
-    "age_hours": 8.1,
+    "age_hours": 9.5,
     "score": 7,
     "rank": 8
    },
@@ -615,7 +615,7 @@
     "tier": "main",
     "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/31/273123_w_550_367_635_292.jpg?v=20261225165608",
     "published": "2026-12-25T12:01:24-05:00",
-    "age_hours": 13.0,
+    "age_hours": 14.4,
     "score": 7,
     "rank": 8
    },
@@ -628,22 +628,9 @@
     "tier": "main",
     "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273219_w_550_287.jpg?v=20261225225839",
     "published": "2026-12-25T22:30:56-05:00",
-    "age_hours": 2.5,
+    "age_hours": 4.0,
     "score": 4,
-    "rank": 7
-   },
-   {
-    "title": "7 Ways to Carry the Christmas Spirit throughout the Whole Year",
-    "link": "https://www.christianity.com/wiki/holidays/7-ways-to-carry-the-christmas-spirit-throughout-the-whole-year.html",
-    "summary": "",
-    "source": "Christianity.com",
-    "section": "faith",
-    "tier": "main",
-    "image": "https://i.swncdn.com/media/950w/via/images/2022/12/16/28798/28798-gettyimages-985050652-sdiproductions_source_file.jpeg",
-    "published": "2026-12-26T00:05:00-05:00",
-    "age_hours": 0.9,
-    "score": 2,
-    "rank": 5
+    "rank": 6
    },
    {
     "title": "Are we machines or gods? Christmas has a better answer",
@@ -654,7 +641,20 @@
     "tier": "main",
     "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273251_w_550_367_576_395.jpg?v=20261226001634",
     "published": "2026-12-26T00:09:03-05:00",
-    "age_hours": 0.9,
+    "age_hours": 2.3,
+    "score": 2,
+    "rank": 5
+   },
+   {
+    "title": "7 Ways to Carry the Christmas Spirit throughout the Whole Year",
+    "link": "https://www.christianity.com/wiki/holidays/7-ways-to-carry-the-christmas-spirit-throughout-the-whole-year.html",
+    "summary": "",
+    "source": "Christianity.com",
+    "section": "faith",
+    "tier": "main",
+    "image": "https://i.swncdn.com/media/950w/via/images/2022/12/16/28798/28798-gettyimages-985050652-sdiproductions_source_file.jpeg",
+    "published": "2026-12-26T00:05:00-05:00",
+    "age_hours": 2.4,
     "score": 2,
     "rank": 5
    },
@@ -667,7 +667,7 @@
     "tier": "main",
     "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273234_w_550_367_554_386.jpg?v=20261226001517",
     "published": "2026-12-26T00:05:37-05:00",
-    "age_hours": 0.9,
+    "age_hours": 2.4,
     "score": 2,
     "rank": 5
    },
@@ -680,7 +680,7 @@
     "tier": "main",
     "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273242_w_550_367_724_308.jpg?v=20261225235249",
     "published": "2026-12-25T16:25:15-05:00",
-    "age_hours": 8.6,
+    "age_hours": 10.1,
     "score": 4,
     "rank": 5
    },
@@ -709,19 +709,6 @@
     "rank": 5
    },
    {
-    "title": "A Christmas Prayer of Praise to the Son - Advent Devotional - December 25",
-    "link": "https://www.christianity.com/devotionals/todays-devotionals/advent-devotional-december-25.html",
-    "summary": "On this Christmas Day, we praise You, Jesus, as the Son of God!",
-    "source": "Christianity.com",
-    "section": "faith",
-    "tier": "main",
-    "image": "https://media.swncdn.com/via/images/2023/11/14/33583/33583-istockgetty-images-plusolga-yefimova_source_file.jpg",
-    "published": "2026-12-25T01:05:00-05:00",
-    "age_hours": 23.9,
-    "score": 4,
-    "rank": 4
-   },
-   {
     "title": "Faith In Action | Episode #10 | Highs and Lows of 2026",
     "link": "https://www.christian.org.uk/resource/faith-in-action-episode-10-highs-and-lows-of-2026/",
     "summary": "",
@@ -732,86 +719,73 @@
     "published": "",
     "score": 4,
     "rank": 4
+   },
+   {
+    "title": "5 Verses from the Bible That Illuminate the Meaning of Christmas",
+    "link": "https://www.christianity.com/wiki/holidays/5-verses-from-the-bible-that-illuminate-the-meaning-of-christmas.html",
+    "summary": "",
+    "source": "Christianity.com",
+    "section": "faith",
+    "tier": "main",
+    "image": "https://i.swncdn.com/media/950w/via/images/2023/11/29/33780/33780-unsplashjessica-fadal_source_file.jpg",
+    "published": "2026-12-25T00:06:00-05:00",
+    "age_hours": 26.4,
+    "score": 5,
+    "rank": 3
    }
   ],
   "video": [
    {
-    "title": "Lee Anderson Christmas Special | Friday 25th December",
-    "link": "https://www.youtube.com/watch?v=O7GUSDg84TI",
-    "summary": "Watch GB News live. https://www.gbnews.com",
-    "source": "GB News",
+    "title": "President Trump and the First Lady Participate in Calls to Service Members",
+    "link": "https://www.youtube.com/watch?v=GlD2m7b3IU0",
+    "summary": "Palm Beach, FL",
+    "source": "The White House",
     "section": "video",
     "tier": "main",
-    "image": "https://i4.ytimg.com/vi/O7GUSDg84TI/hqdefault.jpg",
-    "published": "2026-12-25T21:17:24+00:00",
-    "age_hours": 8.7,
-    "score": 2,
-    "rank": 2
-   },
-   {
-    "title": "Nigel Farage issues heartfelt message to GB News viewers on Christmas Day | GB News",
-    "link": "https://www.youtube.com/shorts/8NRX8BFaS9o",
-    "summary": "For more content go to https://www.gbnews.com or download the GB News app: https://www.gbnews.com/app Become a Friend of GB News: gbnews.com/friend SUBSCRIBE to our YouTube channel for more videos: https://www.youtube.com/@GBNewsOnline Follow us on X…",
-    "source": "GB News",
-    "section": "video",
-    "tier": "main",
-    "image": "https://i1.ytimg.com/vi/8NRX8BFaS9o/hqdefault.jpg",
-    "published": "2026-12-25T11:00:11+00:00",
-    "age_hours": 19.0,
+    "image": "https://i4.ytimg.com/vi/GlD2m7b3IU0/hqdefault.jpg",
+    "published": "2026-12-25T01:22:49+00:00",
+    "age_hours": 30.1,
     "score": 6,
     "rank": 6
    },
    {
-    "title": "IRGC Admit Defeat In Iran - Israel Launch Strikes On Hezbollah | BREAKING",
-    "link": "https://www.youtube.com/watch?v=ShHAwTUj9a8",
-    "summary": "🔴 Use promo code CHRISTMAS to get 50% off Tousi TV+ Annual Memberships: https://tousitvplus.tv/annual-plan ⭐ Explore Tousi Capital: https://tousicapital.com X: @TousiTVOfficial Instagram: @TousiTV TikTok: @TousiTVOfficial",
-    "source": "Tousi TV",
+    "title": "President Trump and the First Lady Participate in NORAD Santa Calls",
+    "link": "https://www.youtube.com/watch?v=VIfOEl5xCKo",
+    "summary": "Palm Beach, FL",
+    "source": "The White House",
     "section": "video",
     "tier": "main",
-    "image": "https://i4.ytimg.com/vi/ShHAwTUj9a8/hqdefault.jpg",
-    "published": "2026-12-24T19:55:20+00:00",
-    "age_hours": 34.1,
-    "score": 3,
-    "rank": 3
-   },
-   {
-    "title": "U.S. Strikes IRGC Ships As Trump Plans 'Iran War' With Eisenkot | LIVE Coverage",
-    "link": "https://www.youtube.com/watch?v=ukO_m925uDc",
-    "summary": "🔴 Become a member of Tousi TV+ at https://tousi.tv ⭐ Explore Tousi Capital: https://tousicapital.com X: @TousiTVOfficial Instagram: @TousiTV TikTok: @TousiTVOfficial",
-    "source": "Tousi TV",
-    "section": "video",
-    "tier": "main",
-    "image": "https://i2.ytimg.com/vi/ukO_m925uDc/hqdefault.jpg",
-    "published": "2026-12-22T23:10:27+00:00",
-    "age_hours": 78.9,
+    "image": "https://i3.ytimg.com/vi/VIfOEl5xCKo/hqdefault.jpg",
+    "published": "2026-12-24T22:27:20+00:00",
+    "age_hours": 33.0,
     "score": 6,
     "rank": 6
    },
    {
-    "title": "Trump Assassinates IRGC Leaders As Regime In Iran Prepares Retaliation | BREAKING",
-    "link": "https://www.youtube.com/watch?v=9H7CTbUsrAQ",
-    "summary": "🔴 Become a member of Tousi TV+ at https://tousi.tv ⭐ Explore Tousi Capital: https://tousicapital.com X: @TousiTVOfficial Instagram: @TousiTV TikTok: @TousiTVOfficial",
-    "source": "Tousi TV",
+    "title": "President Trump Greets the Prime Minister of the State of Israel",
+    "link": "https://www.youtube.com/watch?v=2kWoiE3_qZs",
+    "summary": "Palm Beach, FL",
+    "source": "The White House",
     "section": "video",
     "tier": "main",
-    "image": "https://i2.ytimg.com/vi/9H7CTbUsrAQ/hqdefault.jpg",
-    "published": "2026-12-21T20:39:52+00:00",
-    "age_hours": 105.4,
-    "score": 6,
-    "rank": 6
+    "image": "https://i3.ytimg.com/vi/2kWoiE3_qZs/hqdefault.jpg",
+    "published": "2026-12-23T11:40:23+00:00",
+    "age_hours": 67.8,
+    "score": 7,
+    "rank": 7
    },
    {
-    "title": "IRAN GOES DARK - Nationwide Blackouts - Trump Suffocating IRGC",
-    "link": "https://www.youtube.com/watch?v=p56UeDrYBKo",
-    "summary": "🔴 Become a member of Tousi TV+ at https://tousi.tv ⭐ Explore Tousi Capital: https://tousicapital.com X: @TousiTVOfficial Instagram: @TousiTV TikTok: @TousiTVOfficial",
-    "source": "Tousi TV",
+    "title": "President Trump Participates in a Working Visit with the Prime Minister of the State of Israel",
+    "link": "https://www.youtube.com/watch?v=9YoC172HTyA",
+    "summary": "Palm Beach, FL",
+    "source": "The White House",
     "section": "video",
     "tier": "main",
-    "image": "https://i1.ytimg.com/vi/p56UeDrYBKo/hqdefault.jpg",
-    "published": "2026-12-15T23:22:20+00:00",
-    "age_hours": 246.7,
-    "score": 6,
-    "rank": 6
+    "image": "https://i2.ytimg.com/vi/9YoC172HTyA/hqdefault.jpg",
+    "published": "2026-12-22T23:48:31+00:00",
+    "age_hours": 79.7,
+    "score": 7,
+    "rank": 7
    }
   ],
   "tommy": [
@@ -824,7 +798,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-25T15:55:41+00:00",
-    "age_hours": 14.1,
+    "age_hours": 15.5,
     "score": 2,
     "rank": 2
    },
@@ -837,7 +811,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-25T15:12:21+00:00",
-    "age_hours": 14.8,
+    "age_hours": 16.3,
     "score": 2,
     "rank": 2
    },
@@ -850,7 +824,20 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-25T13:07:00+00:00",
-    "age_hours": 16.9,
+    "age_hours": 18.4,
+    "score": 2,
+    "rank": 2
+   },
+   {
+    "title": "12 months of Labor blunders that got under our skin",
+    "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNdi1IY0V4eXdnSEZTbUVCTll1TVh0MWx1b2c4Zk0wdUJQVDZJN3JIZk0wYjlnbXRxTXhyM2FjTVQzV3V3Mk00MGtIb2NMcWNHMldNMllrbktRRDlKRUwySGlhRkMyb1ZGUnU0NXhaZVdQMUNTX1cxa2JMSUtrM0ktZnhieFFLVFZPWngtUmNsdTlBOGFoX0JsV2dxa1pKbkxRaW1WbXhHcHhOYS12OEVPRWFsbzgybGVhWWI1UnItaDVMcUxIQnJNVUtZV3o0TW9sMHdXU0hNVzQ2cnVTLWEtM1dfQUJzTm0wbjZocEJrSGtoWXh0Unc3ak5uOERuWWNfMVlzWEE2bUgwM3dGUUZreUU4OA?oc=5",
+    "summary": "",
+    "source": "Townsville Bulletin",
+    "section": "tommy",
+    "tier": "main",
+    "image": "",
+    "published": "2026-12-25T12:02:22+00:00",
+    "age_hours": 19.4,
     "score": 2,
     "rank": 2
    },
@@ -863,22 +850,9 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-25T10:26:44+00:00",
-    "age_hours": 19.6,
+    "age_hours": 21.0,
     "score": 6,
     "rank": 6
-   },
-   {
-    "title": "On Christmas Day, spare a moment to think of Danny Tommo",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNd0xleHIxTkZYQ0lLRVloRzFfRjhOZkRheFJ3M29qQmtEX29zTVZXeXNhS2dPT2thVzZCd251WFBwTGNrWndaUU04UzdVcUhZUTl5QUxyTGdlMDZnNFRMZDRsekkwZl8yQ2NQYnNPX1Q3eFEwX2loYWtxVDlCMlJCT01rZkRwbDF2?oc=5",
-    "summary": "",
-    "source": "Rebel News",
-    "section": "tommy",
-    "tier": "main",
-    "image": "",
-    "published": "2026-12-25T10:03:26+00:00",
-    "age_hours": 20.0,
-    "score": 2,
-    "rank": 2
    },
    {
     "title": "UK Home Office shortlisted as ‘Tyrant of the Year’ by free speech watchdog",
@@ -889,7 +863,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-25T05:06:54+00:00",
-    "age_hours": 24.9,
+    "age_hours": 26.4,
     "score": 5,
     "rank": 5
    },
@@ -902,7 +876,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-24T17:03:37+00:00",
-    "age_hours": 37.0,
+    "age_hours": 38.4,
     "score": 3,
     "rank": 3
    },
@@ -915,7 +889,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-23T08:51:39+00:00",
-    "age_hours": 69.2,
+    "age_hours": 70.6,
     "score": 9,
     "rank": 9
    },
@@ -928,7 +902,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-22T12:06:00+00:00",
-    "age_hours": 89.9,
+    "age_hours": 91.4,
     "score": 7,
     "rank": 7
    },
@@ -941,9 +915,22 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-21T18:00:07+00:00",
-    "age_hours": 108.0,
+    "age_hours": 109.5,
     "score": 5,
     "rank": 5
+   },
+   {
+    "title": "Donald Trump - Latest news, photos and analysis of the former US President - The Mirror - Page 175",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9rZ1Yta3ZHcGF3ZUZwOV9jMHJ0Y2cyVHFQcXN4S1dJbE0zSWRNQnNfeXN1dzZ3WDFKdUpnQXJTWGZUSW5SUF9WcHVSUHlkVWxKSkYzSVZtX0hLclgxOTI1RlduemtGSXNEUjhjVVBMUUw?oc=5",
+    "summary": "",
+    "source": "The Mirror",
+    "section": "tommy",
+    "tier": "main",
+    "image": "",
+    "published": "2026-12-20T00:48:04+00:00",
+    "age_hours": 150.7,
+    "score": 6,
+    "rank": 6
    },
    {
     "title": "UK far right embraces Christianity, unsettling Church",
@@ -954,7 +941,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-20T00:14:55+00:00",
-    "age_hours": 149.8,
+    "age_hours": 151.2,
     "score": 7,
     "rank": 7
    },
@@ -967,22 +954,9 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-19T22:00:00+00:00",
-    "age_hours": 152.0,
+    "age_hours": 153.5,
     "score": 5,
     "rank": 5
-   },
-   {
-    "title": "Donald Trump - Latest news, photos and analysis of the former US President - The Mirror - Page 156",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE81el91Rmx6Tl9tRjJaQjhYSVhpekVUTjZpZVJyZld4czFwQy02cGtIbC04T2FSTjhjNnpNSHdMMzJMTHhKLVQxbXAwc2hXbDZ4VlQ0M3NyNHBqZDVETHhicFNfa1Z5QUN0SWVZSld4dlA?oc=5",
-    "summary": "",
-    "source": "The Mirror",
-    "section": "tommy",
-    "tier": "main",
-    "image": "",
-    "published": "2026-12-19T19:29:57+00:00",
-    "age_hours": 154.5,
-    "score": 6,
-    "rank": 6
    },
    {
     "title": "HMRC inheritance tax rule lets 1,740 households pass down money tax-free",
@@ -993,12 +967,38 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-19T09:38:00+00:00",
-    "age_hours": 164.4,
+    "age_hours": 165.8,
     "score": 3,
     "rank": 3
    }
   ],
   "wars": [
+   {
+    "title": "Putin 'Plays Trump Like A Fool' As Russia Bombs Ukraine 4 Minutes After Ceasefire Ends",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVnFYWFF2ZnFOUWZ3VmpvQXo3ZUZXV3pkX3NzSFRDWGpVVUxNZmZOckpvVnZBWjBjdUtQbUFpb1pkVDVLYUlzTWZMdlgyTVlyTU81MW1ObW1mSml6a1YtS0RyMWMtdFoxZGNYSjdhRy1RbGtZdnhzR2dpbTgxaWNSa2dhOTRaOUJDQWNNd1MtaVl4a18yU0ZJNV95T0FmQWYwUE8zdjhRRjdfVl9kdnNnX3h1UjJsdkYx?oc=5",
+    "summary": "",
+    "source": "HuffPost UK",
+    "section": "wars",
+    "tier": "main",
+    "image": "",
+    "published": "2026-12-26T07:11:40+00:00",
+    "age_hours": 0.3,
+    "score": 7,
+    "rank": 7
+   },
+   {
+    "title": "All the signs Putin could abandon Trump’s ‘holiday ceasefires’",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWWZFZ2hVN3pBdFN5TTduV2ptcWlMeWM3ajBYQXBfWDdsY3JvbEE4OXFGZDVIS010SmZhcVRSc2djM2xEVzMtSDl4MVdlQ05VMy1pWUZVd3ZxZmU0MmJLWEhlSHJnelR5WE40Y1IyLWNDcUdjb0drMGtlOVplc0N0ZUM0S1ZqY2NmVDV0X2ZoQmU2OFFR?oc=5",
+    "summary": "",
+    "source": "The i Paper",
+    "section": "wars",
+    "tier": "main",
+    "image": "",
+    "published": "2026-12-26T06:00:00+00:00",
+    "age_hours": 1.5,
+    "score": 6,
+    "rank": 6
+   },
    {
     "title": "2026 Year in Review: How political and security obstacles have complicated Trump’s peace plan for Gaza",
     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNcjg3YzRxa2tFdHhVMnJYMG9rRVp1RkVxSXNqanZXZWRORzFfazhLMXB2R29iQVV5VVpUNS1FUWNIb0F0SjIyWXNQWmhmYzQtS2U4bkNDck9WcDdPMEVJV0JxRzgzcURnbXdhNW5KZHkxbXZUYVUtaTk4Yks3SEk3VWNoMk1ma050X0lwVUNJeVc2UENCeFFvYjFSTFVoUTNnRHlPdkJ1cjY3LVRSMHc3d2l2dWJaLTFQU0thZFV5N19qY2Y4MFlrbTNEQUVXYnZyYXoxbXNTY3FlRUxwYWdWeA?oc=5",
@@ -1008,9 +1008,22 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-26T05:11:03+00:00",
-    "age_hours": 0.8,
+    "age_hours": 2.3,
     "score": 6,
     "rank": 6
+   },
+   {
+    "title": "Byzantine Mosaic Found Beneath War Rubble in Syria May Have Belonged to an Early Christian Church",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSHRfTGlnRkV2MUdqbEJQckdWVm1EUXVOQXBheGtsRVdzRDJTSGsyZDJrTkE2aEE2bkg5Mi1qZjVmUDJ6VmM1UzR2UlJSYk83dlFMUHdVWFZidlUxbEE4QkVGaXFYX0Z2X1hZRG5LUGVneTAxamlXWENEdUllckFaX08tVTRwWkR1TWg0VlhWMHZBREk5SlRyVjVwS0lPSGhJQWxkUHZKRkYtVUtUUVo4bVo2MXhiSEFFWUVZTg?oc=5",
+    "summary": "",
+    "source": "Arkeonews",
+    "section": "wars",
+    "tier": "main",
+    "image": "",
+    "published": "2026-12-26T00:11:52+00:00",
+    "age_hours": 7.3,
+    "score": 7,
+    "rank": 7
    },
    {
     "title": "Russia attacks Ukraine power plants after Trump 'ceasefire' announcement",
@@ -1021,22 +1034,9 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-25T23:53:00+00:00",
-    "age_hours": 6.1,
+    "age_hours": 7.6,
     "score": 7,
     "rank": 7
-   },
-   {
-    "title": "Trump REBUKES Longtime Ally Johnny McEntee For Breaking Ranks On Iran War",
-    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQR2xuajhuLWt3VmRUdHZNVGdTdDNwUFUzR0wtTFgyRE5aSXBDcGxSS21naHR2MHJZbmZvM0VIZEI4a0FsZUhpNVNMSGdkaWI5UThIUXFFQm9RWnpjbjBCTEtQX284cEZ4X2J1RF9hZnQ5UUs1Uzc2Q3JQd0o4NldSZjFwYVpsUUw1azVyLWVEYjlDWDk1ZXU5WGt5MldJVklkbzhzTjZCbVpQaV9Gc1ppLUFlZDRmaHBIdnk4QzBrcDdXZUFRMXVGdk9kcXF6czZ0T2lqOUxaYmhLQ2o0TGEwNTdIdUFwakFfcUHSAe8BQVVfeXFMUC1rYy1pYnBiT3FDOUlGTlhCX05PQUdtUjBSbGRvLU5udUJyYkFHR3dBMi1pZm1rSm5ZdVpCV2ZLQ1ZYY0xqNU1JU2JLQzZ3YnVVZS0tOWxjQnNhcnNTTVFIN0hhcnNXQndycE1UM1dNa0VVXzNSclkzLVpSVUlia09IZHJtOHEzcm5ZVzRvU25MOEg3Nkc2LW1ER0tLWmNuWTREdUc0ZEktakFBWURxTmpvNkltWE10dVltZHdtMkRGanJuYzdaTEVWTEw4a09KdjN5aUpPNndFdFoyUEI4NlJlZWxEMDZOUGNOYW9jeEU?oc=5",
-    "summary": "",
-    "source": "The Times of India",
-    "section": "wars",
-    "tier": "main",
-    "image": "",
-    "published": "2026-12-25T20:51:01+00:00",
-    "age_hours": 9.2,
-    "score": 6,
-    "rank": 6
    },
    {
     "title": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
@@ -1047,7 +1047,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-25T20:37:07+00:00",
-    "age_hours": 9.4,
+    "age_hours": 10.9,
     "score": 6,
     "rank": 6
    },
@@ -1060,7 +1060,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-25T19:17:00+00:00",
-    "age_hours": 10.7,
+    "age_hours": 12.2,
     "score": 6,
     "rank": 6
    },
@@ -1073,7 +1073,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-25T16:24:00+00:00",
-    "age_hours": 13.6,
+    "age_hours": 15.1,
     "score": 6,
     "rank": 6
    },
@@ -1086,7 +1086,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-25T13:57:29+00:00",
-    "age_hours": 16.1,
+    "age_hours": 17.5,
     "score": 7,
     "rank": 7
    },
@@ -1099,7 +1099,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-25T13:18:28+00:00",
-    "age_hours": 16.7,
+    "age_hours": 18.2,
     "score": 6,
     "rank": 6
    },
@@ -1112,48 +1112,22 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-25T12:52:25+00:00",
-    "age_hours": 17.2,
+    "age_hours": 18.6,
     "score": 7,
     "rank": 7
    },
    {
-    "title": "Trump tells troops that they are ‘loving every moment’ of Iran war deployment",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYkFmVGtHVzNQc2J3cTVWbDE3NXBvYnBQUEhYcEdVYVVoek9mRWxVOWNrdXNRMFBtbU9iNS10d1E5TEFmR2dKV0NOOUw0S1RRSEo0al9MRHFBNUNXR0docmw5R2hqY1RsYnlKRG43WmtROXp0dG5Pa1hxR1QyRGg3V3AwclRKa2ZKQXkxbnZaUkRaelBKdmladFFFMm5vLUxkNng0RG1MajlqQ3RxeGdKMGRR?oc=5",
+    "title": "Khartoum’s Christians look to church for hope after years of Sudan war",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUWxpTE9nZ1E1Mm1KeFQ1cU00dG1HZ2J5ZGc5WUxTdlU5R2x2QTRzcE1SRUU3c3B1TTdIWW45cmF3dS1fNlBEVlM5cldqbi0tbkVSdFBhS1ZlTlY5YXNybi1aVk9iSlFWX3dST1lzcHhWczRwV1cwWE5kdEd3VVlvazhWbERLd09uVHYtNTEwRHJXRnR6MDNBZUU2N3lyb2dubGtkSTltaUQ3RC02ZDd3StIBtgFBVV95cUxQeFF5bm5ZdGZrMnRWalJPbUtZRmZfVFZNTlFveGl1aVI0VTd3VXF4ZWtlY3g3aWJXZVhHVjkwQUlLMjBnOHNXRElhRnZUb3hFNEUtM3lqQlZZUExlQ240cVpQejdUTUtvR0JaUjBFNnJOMjBDdTJJNWtvWkxJV244a25sTnIyRndINXF4bkl3cHZHbnlwRTJQcVdleHc0Yjh2NFVWaHZJV0NxNWhOcVdzX2xrR3N5QQ?oc=5",
     "summary": "",
-    "source": "The Independent",
+    "source": "Al Jazeera",
     "section": "wars",
     "tier": "main",
     "image": "",
-    "published": "2026-12-25T12:18:00+00:00",
-    "age_hours": 17.7,
-    "score": 6,
-    "rank": 6
-   },
-   {
-    "title": "Donald Trump makes another threat to Iran during Christmas Q&A",
-    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAzbFNKdFdCdXpXLVo0SkdXUVA0VktVYk5mTkNRRGVPZHVxVVV6WmkzdDIxQmc1SExsQUNzeERKcV9jdWRVb242U2tXWVY0dVlrSGZNNDk4NlRlNUQ1SFFjQkhzNTR3QXZVazBvZVpuZHR3UV9i?oc=5",
-    "summary": "",
-    "source": "Indy100",
-    "section": "wars",
-    "tier": "main",
-    "image": "",
-    "published": "2026-12-25T10:07:32+00:00",
-    "age_hours": 19.9,
-    "score": 6,
-    "rank": 6
-   },
-   {
-    "title": "Trump praises ‘good guy’ John McEntee — but urges him to change Iran stance",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcWwtaDBlTHdBa25YVUU4WW1jT0lIV25CWVR1X2dWNGlqeVRyVHR2ekdqZEFpVzFETUwyZWQyRzBMTjMtdDlCNjgzc3c0bEcwSUU0eXBpU3AwZi0yOXc3dEJ4ZVJUaWl4NE9KSGE0NUc0RXFUYjdCeVBBYjJjZlAwa01PUGxKU1UzMlROYURFVEFtYlB5ckRZN0ZwbEVtRkFYV0hQeWF1NA?oc=5",
-    "summary": "",
-    "source": "The Independent",
-    "section": "wars",
-    "tier": "main",
-    "image": "",
-    "published": "2026-12-25T08:32:00+00:00",
-    "age_hours": 21.5,
-    "score": 6,
-    "rank": 6
+    "published": "2026-12-25T05:35:32+00:00",
+    "age_hours": 25.9,
+    "score": 7,
+    "rank": 7
    },
    {
     "title": "Trump's Christmas ceasefire faces 1st-day violations as Ukraine reports Russian attacks",
@@ -1164,7 +1138,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-24T13:59:03+00:00",
-    "age_hours": 40.0,
+    "age_hours": 41.5,
     "score": 7,
     "rank": 7
    },
@@ -1177,12 +1151,25 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-24T12:37:00+00:00",
-    "age_hours": 41.4,
+    "age_hours": 42.9,
     "score": 7,
     "rank": 7
    }
   ],
   "also": [
+   {
+    "title": "Al Jazeera network banned from operating in Pakistan",
+    "link": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
+    "summary": "The broadcaster says the move, made in part because of its coverage of a militant attack, undermines press freedom.",
+    "source": "BBC News",
+    "section": "world",
+    "tier": "facts",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6144/live/3b3918f0-00f2-11f2-90a9-3de1c2e05833.jpg",
+    "published": "2026-12-26T07:05:51+00:00",
+    "age_hours": 0.4,
+    "score": 0,
+    "rank": 3
+   },
    {
     "title": "At least 14 elderly killed in retirement home fire in southern Brazil",
     "link": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
@@ -1192,7 +1179,7 @@
     "tier": "facts",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e610/live/1228ab80-00e6-11f2-9620-f7e23a01e4fb.png",
     "published": "2026-12-26T05:23:39+00:00",
-    "age_hours": 0.6,
+    "age_hours": 2.1,
     "score": 0,
     "rank": 3
    },
@@ -1205,22 +1192,9 @@
     "tier": "facts",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a966/live/7ce3d540-00ea-11f2-9d8f-cb02ac490ddf.jpg",
     "published": "2026-12-26T05:10:00+00:00",
-    "age_hours": 0.9,
+    "age_hours": 2.3,
     "score": 0,
     "rank": 3
-   },
-   {
-    "title": "Russia strikes leave much of Kyiv without water after Christmas ceasefire ends, says city mayor",
-    "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-    "summary": "At least 11 people were reported injured, and water supply cut to the entire eastern part of Ukraine's capital.",
-    "source": "BBC News",
-    "section": "world",
-    "tier": "facts",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3dc4/live/f3b90420-00c6-11f2-a7c2-7d9db0231cd7.jpg",
-    "published": "2026-12-26T04:59:12+00:00",
-    "age_hours": 1.0,
-    "score": 1,
-    "rank": 4
    },
    {
     "title": "Ecuador landslides triggered by heavy rain leave 17 dead",
@@ -1231,7 +1205,7 @@
     "tier": "facts",
     "image": "https://e3.365dm.com/26/12/1920x1080/skynews-ecuador-landslides_7441463.jpg?20261226051912",
     "published": "2026-12-26T04:55:00+00:00",
-    "age_hours": 1.1,
+    "age_hours": 2.6,
     "score": 0,
     "rank": 3
    },
@@ -1244,9 +1218,9 @@
     "tier": "facts",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8f17/live/7fc05ec0-00de-11f2-857b-116d6e26972c.jpg",
     "published": "2026-12-26T03:50:18+00:00",
-    "age_hours": 2.2,
+    "age_hours": 3.6,
     "score": 0,
-    "rank": 3
+    "rank": 2
    },
    {
     "title": "Cockroaches, memes and cricket: What got India talking in 2026",
@@ -1257,7 +1231,7 @@
     "tier": "facts",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4238/live/54a85750-feaa-11f1-83aa-1be806eb3ef7.jpg",
     "published": "2026-12-26T02:46:24+00:00",
-    "age_hours": 3.3,
+    "age_hours": 4.7,
     "score": 0,
     "rank": 2
    },
@@ -1270,7 +1244,7 @@
     "tier": "facts",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png",
     "published": "2026-12-25T21:15:05+00:00",
-    "age_hours": 8.8,
+    "age_hours": 10.2,
     "score": 0,
     "rank": 1
    },
@@ -1283,7 +1257,7 @@
     "tier": "facts",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ca2c/live/a98329b0-0091-11f2-ab96-45b32b02d0a2.jpg",
     "published": "2026-12-25T19:26:38+00:00",
-    "age_hours": 10.6,
+    "age_hours": 12.0,
     "score": 0,
     "rank": 1
    }
@@ -1293,32 +1267,32 @@
   {
    "text": "New Yorkers cannot settle for a subway that’s dirty, unsafe and frightening — not to mention expensive: https:// nypost.com/2026/12/23/lifestyl e/new-yorkers-cannot-settle-for-a-subway-thats-dirty-unsafe-and-frightening-not-to-mention-expensive/",
    "link": "https://www.trumpstruth.org/statuses/44086",
-   "age_hours": 4.1
+   "age_hours": 5.6
   },
   {
    "text": "@ realDonaldTrump MERRY CHRISTMAS TO EVERYONE, except for those who rob, murder, and kill innocent people for no reason whatsoever other than, in a certain way, their brains are mixed up, confused, and sick. Our Country has the best Crime Stats in its…",
    "link": "https://www.trumpstruth.org/statuses/44083",
-   "age_hours": 11.5
+   "age_hours": 13.0
   },
   {
    "text": "@ realDonaldTrump MERRY CHRISTMAS TO ALL! Have a great day — It will be an incredible year for America! President DONALD J. TRUMP Reposted Donald J. Trump MERRY CHRISTMAS TO ALL! Have a great day — It will be an incredible year for America! President DONALD…",
    "link": "https://www.trumpstruth.org/statuses/44082",
-   "age_hours": 11.5
+   "age_hours": 13.0
   },
   {
    "text": "Fed’s Warsh may not be able to avoid the Cook case much longer: cnbc.com/2026/12/13/lisa-cook- white-house-hearing-kevin-warsh-fed.html",
    "link": "https://www.trumpstruth.org/statuses/44081",
-   "age_hours": 12.9
+   "age_hours": 14.3
   },
   {
    "text": "MERRY CHRISTMAS TO EVERYONE, except for those who rob, murder, and kill innocent people for no reason whatsoever other than, in a certain way, their brains are mixed up, confused, and sick. Our Country has the best Crime Stats in its History, especially with…",
    "link": "https://www.trumpstruth.org/statuses/44079",
-   "age_hours": 14.6
+   "age_hours": 16.0
   },
   {
    "text": "MERRY CHRISTMAS TO ALL! Have a great day — It will be an incredible year for America! President DONALD J. TRUMP",
    "link": "https://www.trumpstruth.org/statuses/44078",
-   "age_hours": 16.0
+   "age_hours": 17.5
   }
  ],
  "live": {
