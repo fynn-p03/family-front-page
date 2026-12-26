@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T03:30:07.412592+00:00",
+ "updated": "2026-12-26T04:16:12.670091+00:00",
  "sections": {
   "uk": [
    {
@@ -11,7 +11,7 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/69003896/origin.png",
     "published": "2026-12-25T06:00:04+00:00",
-    "age_hours": 21.5,
+    "age_hours": 22.3,
     "score": 10,
     "rank": 10
    },
@@ -24,22 +24,22 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/68996644/origin.jpg",
     "published": "2026-12-24T08:35:46+00:00",
-    "age_hours": 42.9,
+    "age_hours": 43.7,
     "score": 11,
     "rank": 9
    },
    {
-    "title": "NHS spending on private ADHD clinics more than doubles to over £50MILLION",
-    "link": "https://www.gbnews.com/health/nhs-spending-private-adhd-clinics-doubles",
-    "summary": "Taxpayer money flowing to the two largest private ADHD clinics has more than doubled in a year, climbing beyond £50million, according to newly obtained data. Payments to ADHD360 and Noodle Health have more than doubled, with health bosses warning that vital…",
+    "title": "Labour's 'dire' economic performance laid bare with Britons facing surging household costs and jobs bloodbath in 2027",
+    "link": "https://www.gbnews.com/politics/labour-sputtering-economic-performance",
+    "summary": "A damning new report has exposed weaknesses in Britain's economy under Labour, warning of a looming slump next year, soaring household bills, and widespread job losses. Analysis by the Centre for Economics and Business Research (CEBR) predicts that Gross…",
     "source": "GB News",
     "section": "uk",
     "tier": "main",
-    "image": "https://assets.rbl.ms/69014263/origin.jpg",
-    "published": "2026-12-26T01:00:07+00:00",
-    "age_hours": 2.5,
-    "score": 4,
-    "rank": 7
+    "image": "https://assets.rbl.ms/69014669/origin.jpg",
+    "published": "2026-12-26T03:33:57+00:00",
+    "age_hours": 0.7,
+    "score": 3,
+    "rank": 6
    },
    {
     "title": "Russia launches missile attack on Kyiv just moments after Christmas ceasefire expires",
@@ -50,8 +50,21 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/69014272/origin.jpg",
     "published": "2026-12-26T01:41:04+00:00",
-    "age_hours": 1.8,
+    "age_hours": 2.6,
     "score": 3,
+    "rank": 6
+   },
+   {
+    "title": "NHS spending on private ADHD clinics more than doubles to over £50MILLION",
+    "link": "https://www.gbnews.com/health/nhs-spending-private-adhd-clinics-doubles",
+    "summary": "Taxpayer money flowing to the two largest private ADHD clinics has more than doubled in a year, climbing beyond £50million, according to newly obtained data. Payments to ADHD360 and Noodle Health have more than doubled, with health bosses warning that vital…",
+    "source": "GB News",
+    "section": "uk",
+    "tier": "main",
+    "image": "https://assets.rbl.ms/69014263/origin.jpg",
+    "published": "2026-12-26T01:00:07+00:00",
+    "age_hours": 3.3,
+    "score": 4,
     "rank": 6
    },
    {
@@ -63,7 +76,7 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/69008024/origin.jpg",
     "published": "2026-12-25T07:28:02+00:00",
-    "age_hours": 20.0,
+    "age_hours": 20.8,
     "score": 6,
     "rank": 6
    },
@@ -76,21 +89,8 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/69014471/origin.png",
     "published": "2026-12-26T02:20:09+00:00",
-    "age_hours": 1.2,
+    "age_hours": 1.9,
     "score": 2,
-    "rank": 5
-   },
-   {
-    "title": "Vladimir Putin launches astonishing Christmas attack on Andy Burnham after being publicly challenged over Ukraine",
-    "link": "https://www.gbnews.com/news/world/vladimir-putin-christmas-attack-andy-burnham-ukraine",
-    "summary": "Vladimir Putin has launched an astonishing Christmas attack on Andy Burnham, after the Prime Minister publicly challenged the Russian despot over his war on Ukraine. At the G20 summit in Miami earlier this month, Mr Burnham told the Kremlin leader he must end…",
-    "source": "GB News",
-    "section": "uk",
-    "tier": "main",
-    "image": "https://assets.rbl.ms/69010735/origin.png",
-    "published": "2026-12-25T19:35:34+00:00",
-    "age_hours": 7.9,
-    "score": 3,
     "rank": 5
    },
    {
@@ -102,7 +102,7 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/69009457/origin.jpg",
     "published": "2026-12-25T12:53:13+00:00",
-    "age_hours": 14.6,
+    "age_hours": 15.4,
     "score": 4,
     "rank": 5
    },
@@ -115,7 +115,7 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/69009012/origin.webp",
     "published": "2026-12-25T11:26:20+00:00",
-    "age_hours": 16.1,
+    "age_hours": 16.8,
     "score": 5,
     "rank": 5
    },
@@ -128,7 +128,7 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/52083960/origin.png",
     "published": "2026-12-26T00:09:23+00:00",
-    "age_hours": 3.3,
+    "age_hours": 4.1,
     "score": 2,
     "rank": 4
    },
@@ -141,7 +141,7 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/69011214/origin.png",
     "published": "2026-12-26T00:01:03+00:00",
-    "age_hours": 3.5,
+    "age_hours": 4.3,
     "score": 2,
     "rank": 4
    },
@@ -154,7 +154,7 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/69013654/origin.jpg",
     "published": "2026-12-25T22:45:44+00:00",
-    "age_hours": 4.7,
+    "age_hours": 5.5,
     "score": 2,
     "rank": 4
    },
@@ -167,21 +167,21 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/69013513/origin.png",
     "published": "2026-12-25T22:26:09+00:00",
-    "age_hours": 5.1,
+    "age_hours": 5.8,
     "score": 2,
     "rank": 4
    },
    {
-    "title": "Donald Trump takes children's calls to Norad Father Christmas tracker",
-    "link": "https://www.gbnews.com/politics/us/donald-trump-children-calls-norad-father-christmas-tracker",
-    "summary": "Donald Trump , in an annual tradition, has taken calls from children asking where Father Christmas is. The President, joined by First Lady Melania Trump at Mar-a-Lago in Florida, told children ringing North American Aerospace Defence Command (Norad) that…",
+    "title": "Vladimir Putin launches astonishing Christmas attack on Andy Burnham after being publicly challenged over Ukraine",
+    "link": "https://www.gbnews.com/news/world/vladimir-putin-christmas-attack-andy-burnham-ukraine",
+    "summary": "Vladimir Putin has launched an astonishing Christmas attack on Andy Burnham, after the Prime Minister publicly challenged the Russian despot over his war on Ukraine. At the G20 summit in Miami earlier this month, Mr Burnham told the Kremlin leader he must end…",
     "source": "GB News",
     "section": "uk",
     "tier": "main",
-    "image": "https://assets.rbl.ms/69007172/origin.jpg",
-    "published": "2026-12-25T03:28:54+00:00",
-    "age_hours": 24.0,
-    "score": 6,
+    "image": "https://assets.rbl.ms/69010735/origin.png",
+    "published": "2026-12-25T19:35:34+00:00",
+    "age_hours": 8.7,
+    "score": 3,
     "rank": 4
    }
   ],
@@ -195,7 +195,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/musa-nigeria-1.jpg?ve=1&tl=1",
     "published": "2026-12-25T11:00:09-05:00",
-    "age_hours": 11.5,
+    "age_hours": 12.3,
     "score": 9,
     "rank": 10
    },
@@ -208,9 +208,9 @@
     "tier": "main",
     "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F153073065.jpg?quality%3D90%26strip%3Dall",
     "published": "2026-12-25T19:52:35-05:00",
-    "age_hours": 2.6,
+    "age_hours": 3.4,
     "score": 6,
-    "rank": 9
+    "rank": 8
    },
    {
     "title": "Automatic military draft registration for young men sparks fear and outrage as Trump threatens Iran",
@@ -221,7 +221,7 @@
     "tier": "main",
     "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F153057335.jpg?quality%3D90%26strip%3Dall",
     "published": "2026-12-25T14:11:11-05:00",
-    "age_hours": 8.3,
+    "age_hours": 9.1,
     "score": 6,
     "rank": 7
    },
@@ -234,7 +234,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/1200/675/trump-campaign-rally-midterms.png?ve=1&tl=1",
     "published": "2026-12-25T14:00:57-05:00",
-    "age_hours": 8.5,
+    "age_hours": 9.3,
     "score": 6,
     "rank": 7
    },
@@ -247,7 +247,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/donald-trump-norad-call.jpg?ve=1&tl=1",
     "published": "2026-12-25T11:48:28-05:00",
-    "age_hours": 10.7,
+    "age_hours": 11.5,
     "score": 6,
     "rank": 7
    },
@@ -260,7 +260,7 @@
     "tier": "main",
     "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Ftrump-christmas-comp.jpg?quality%3D90%26strip%3Dall",
     "published": "2026-12-25T11:16:28-05:00",
-    "age_hours": 11.2,
+    "age_hours": 12.0,
     "score": 6,
     "rank": 7
    },
@@ -273,7 +273,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/1200/675/robert-garcia_001.jpg?ve=1&tl=1",
     "published": "2026-12-25T21:42:18-05:00",
-    "age_hours": 0.8,
+    "age_hours": 1.6,
     "score": 3,
     "rank": 6
    },
@@ -286,20 +286,46 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/12/1200/675/donald-trump-marijuana-drug-executive-order-oval-office-white-house-dc-001.jpg?ve=1&tl=1",
     "published": "2026-12-25T06:00:16-05:00",
-    "age_hours": 16.5,
+    "age_hours": 17.3,
     "score": 6,
     "rank": 6
    },
    {
-    "title": "Trump tells troops he prefers ‘Home Alone 2’ to Melania’s pick ‘because I’m in it’",
-    "link": "https://nypost.com/2026/12/25/us-news/trump-tells-troops-he-prefers-home-alone-2-to-melanias-pick-because-im-in-it/",
-    "summary": "\"That's right,\" Melania said, laughing. \"There are two of them.\"",
-    "source": "NY Post",
+    "title": "The year Trump took AI slopaganda to new levels",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONVlvMk5WS204RVBFcWt3cTJNdGVMeUJyVHhCVFRGQzVHTGhNWkh3eFZoM0VPQzlrR2U1eDREMlcydkRPYmJKemdrb2hRamRUMHRVU2R3NkFXZ2NZczhvN0NKcVNtbWZKWURtWGZKb3JERVZTS3FtVjNfOU9zYk11TU1XdjJNdHpaZHNaRFhzZHFUdm5IV0tuYjNydVIwUmEy?oc=5",
+    "summary": "",
+    "source": "The Telegraph",
     "section": "us",
     "tier": "main",
-    "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fus-president-donald-trump-speaks-153038367.jpg?quality%3D90%26strip%3Dall",
-    "published": "2026-12-25T00:09:16-05:00",
-    "age_hours": 22.3,
+    "image": "",
+    "published": "2026-12-25T10:30:00+00:00",
+    "age_hours": 17.8,
+    "score": 6,
+    "rank": 6
+   },
+   {
+    "title": "Trump: We have total control of Greenland",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZ2J6eFFSU2IwbXdSYUlVT2lFOW0yY1Q4a3RaRk8wX05DdGljX3pjUGZCUFlaWTZ3Mi1DeDY4ZmphVDZFYUlVQVNqc0NuNGN6YmR0RzhKSklJWndBcGhJemo2N3F4VjZGVzA0a2pqcVFuMWNTNHRUck1tSUtDbFMwSzVqS2JxT0JPSC1xX1ZtQzJscXE2bkE?oc=5",
+    "summary": "",
+    "source": "The Telegraph",
+    "section": "us",
+    "tier": "main",
+    "image": "",
+    "published": "2026-12-25T10:17:00+00:00",
+    "age_hours": 18.0,
+    "score": 6,
+    "rank": 6
+   },
+   {
+    "title": "How Trump could topple Cuban regime",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxON01DSDh2WmZqU3hYNHFCbWY4VkdQdXRQLVM5T0NrNmwyeVBJWHNrT0c1M1NXR2ZLX0FjUHNHZl80S2hWcHZKZ3o1djdmajJHYmVldmZzMWRHRXVKakhyekRaNXFNWlRWSFV5M0NzSGdFcXlycE84SUlXd2Z2ajhScW53MlI1UU5ORlk1V2Y5TQ?oc=5",
+    "summary": "",
+    "source": "The Telegraph",
+    "section": "us",
+    "tier": "main",
+    "image": "",
+    "published": "2026-12-25T09:45:00+00:00",
+    "age_hours": 18.5,
     "score": 6,
     "rank": 6
    },
@@ -312,34 +338,8 @@
     "tier": "main",
     "image": "https://dw-wp-production.imgix.net/2026/12/Gemini_Generated_Image_aabb7443d58febff-1-scaled.jpeg",
     "published": "2026-12-25T05:00:48+00:00",
-    "age_hours": 22.5,
+    "age_hours": 23.3,
     "score": 6,
-    "rank": 6
-   },
-   {
-    "title": "Trump praises potential 2028 GOP candidate John McEntee — but urges him to ‘change’ Iran stance",
-    "link": "https://nypost.com/2026/12/24/us-news/trump-praises-potential-2028-gop-candidate-john-mcentee/",
-    "summary": "President Donald Trump praised potential 2028 GOP contender John McEntee but warned his former aide to change his stance on Iran policy.",
-    "source": "NY Post",
-    "section": "us",
-    "tier": "main",
-    "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Ftrump-says-likes-john-mcentee-153038556.jpg?quality%3D90%26strip%3Dall",
-    "published": "2026-12-24T22:50:44-05:00",
-    "age_hours": 23.7,
-    "score": 6,
-    "rank": 6
-   },
-   {
-    "title": "GRINCH’D: Trump official blocked by judge from sending Christmas wishes to federal workers",
-    "link": "https://www.foxnews.com/politics/grinchd-trump-official-blocked-judge-sending-christmas-wishes-federal-workers",
-    "summary": "An appellate judge said a lower court \"stole the true meaning of Christmas\" as the 9th Circuit blocked Brooke Rollins' Merry Christmas message to staff.",
-    "source": "Fox News",
-    "section": "us",
-    "tier": "main",
-    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/05/1200/675/Brooke-Rollins-podium.png?ve=1&tl=1",
-    "published": "2026-12-24T12:11:07-05:00",
-    "age_hours": 34.3,
-    "score": 8,
     "rank": 6
    },
    {
@@ -351,7 +351,7 @@
     "tier": "main",
     "image": "https://dw-wp-production.imgix.net/2026/12/GettyImages-2302750302.jpg",
     "published": "2026-12-25T07:56:06+00:00",
-    "age_hours": 19.6,
+    "age_hours": 20.3,
     "score": 5,
     "rank": 5
    },
@@ -364,7 +364,7 @@
     "tier": "main",
     "image": "https://dw-wp-production.imgix.net/2026/12/GettyImages-883256548.jpg",
     "published": "2026-12-24T12:15:15+00:00",
-    "age_hours": 39.2,
+    "age_hours": 40.0,
     "score": 7,
     "rank": 5
    }
@@ -379,7 +379,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/scotland-christmas-carols-school-assemblies.jpg?ve=1&tl=1",
     "published": "2026-12-25T20:43:40-05:00",
-    "age_hours": 1.8,
+    "age_hours": 2.5,
     "score": 9,
     "rank": 12
    },
@@ -392,9 +392,9 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/09/931/523/cuba-power.png?ve=1&tl=1",
     "published": "2026-12-25T20:09:36-05:00",
-    "age_hours": 2.3,
+    "age_hours": 3.1,
     "score": 6,
-    "rank": 9
+    "rank": 8
    },
    {
     "title": "Trump weighs in on Iran, Cuba during Christmas Eve remarks after NORAD calls, warns Tehran 'better behave'",
@@ -405,7 +405,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/trump-melania-NORAD-calls-reporters.jpg?ve=1&tl=1",
     "published": "2026-12-24T18:59:05-05:00",
-    "age_hours": 27.5,
+    "age_hours": 28.3,
     "score": 10,
     "rank": 8
    },
@@ -418,7 +418,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/12/1200/675/vladimir-putin-valery-gerasimov.jpg?ve=1&tl=1",
     "published": "2026-12-25T18:22:46-05:00",
-    "age_hours": 4.1,
+    "age_hours": 4.9,
     "score": 3,
     "rank": 5
    },
@@ -431,7 +431,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/liverpool-christmas-market-st-george-plateau.jpg?ve=1&tl=1",
     "published": "2026-12-24T14:10:39-05:00",
-    "age_hours": 32.3,
+    "age_hours": 33.1,
     "score": 7,
     "rank": 5
    },
@@ -444,7 +444,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/sants-jerusalem.jpg?ve=1&tl=1",
     "published": "2026-12-24T09:53:36-05:00",
-    "age_hours": 36.6,
+    "age_hours": 37.4,
     "score": 7,
     "rank": 5
    },
@@ -457,7 +457,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/zelensky-macron-ballistic-missile-defence-coalition.jpg?ve=1&tl=1",
     "published": "2026-12-24T09:12:42-05:00",
-    "age_hours": 37.3,
+    "age_hours": 38.1,
     "score": 7,
     "rank": 5
    },
@@ -470,7 +470,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/04/931/523/TRINIDAD-TOBAGO-TRAVEL-ADVISORY-CRIME-TERRORISM-WHAT-TO-KNOW-4.jpeg?ve=1&tl=1",
     "published": "2026-12-25T18:15:50-05:00",
-    "age_hours": 4.2,
+    "age_hours": 5.0,
     "score": 2,
     "rank": 4
    },
@@ -483,7 +483,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/russian-tanks-kyiv.jpg?ve=1&tl=1",
     "published": "2026-12-25T10:27:46-05:00",
-    "age_hours": 12.0,
+    "age_hours": 12.8,
     "score": 3,
     "rank": 4
    },
@@ -496,7 +496,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/04/931/523/donald-trump-wh-april-2026.jpg?ve=1&tl=1",
     "published": "2026-12-24T22:10:26-05:00",
-    "age_hours": 24.3,
+    "age_hours": 25.1,
     "score": 6,
     "rank": 4
    },
@@ -509,7 +509,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/Hossein-Mohebbi.jpg?ve=1&tl=1",
     "published": "2026-12-25T14:15:48-05:00",
-    "age_hours": 8.2,
+    "age_hours": 9.0,
     "score": 2,
     "rank": 3
    },
@@ -522,7 +522,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/beruit-christmas-tree-repair.jpg?ve=1&tl=1",
     "published": "2026-12-24T17:04:48-05:00",
-    "age_hours": 29.4,
+    "age_hours": 30.2,
     "score": 2,
     "rank": 0
    },
@@ -535,7 +535,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/halal-food-advertisement.jpg?ve=1&tl=1",
     "published": "2026-12-24T13:28:26-05:00",
-    "age_hours": 33.0,
+    "age_hours": 33.8,
     "score": 2,
     "rank": 0
    }
@@ -550,7 +550,7 @@
     "tier": "main",
     "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273252_w_550_363_528_265.jpg?v=20261225172208",
     "published": "2026-12-25T16:56:59-05:00",
-    "age_hours": 5.6,
+    "age_hours": 6.3,
     "score": 7,
     "rank": 9
    },
@@ -563,7 +563,7 @@
     "tier": "main",
     "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/31/273123_w_550_367_635_292.jpg?v=20261225165608",
     "published": "2026-12-25T12:01:24-05:00",
-    "age_hours": 10.5,
+    "age_hours": 11.2,
     "score": 7,
     "rank": 8
    },
@@ -576,7 +576,7 @@
     "tier": "main",
     "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273211_w_550_366_475_299.jpg?v=20261225114000",
     "published": "2026-12-25T08:18:34-05:00",
-    "age_hours": 14.2,
+    "age_hours": 15.0,
     "score": 4,
     "rank": 5
    },
@@ -589,7 +589,7 @@
     "tier": "main",
     "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273238_w_550_413_588_437.jpg?v=20261225112335",
     "published": "2026-12-25T00:52:09-05:00",
-    "age_hours": 21.6,
+    "age_hours": 22.4,
     "score": 5,
     "rank": 5
    },
@@ -602,20 +602,7 @@
     "tier": "main",
     "image": "https://i.swncdn.com/media/950w/via/images/2023/11/29/33780/33780-unsplashjessica-fadal_source_file.jpg",
     "published": "2026-12-25T00:06:00-05:00",
-    "age_hours": 22.4,
-    "score": 5,
-    "rank": 5
-   },
-   {
-    "title": "Whose son is Jesus? The Bible gives 5 answers",
-    "link": "https://www.christianpost.com/voices/whose-son-is-jesus-the-bible-gives-5-answers.html",
-    "summary": "Many of us will hear Isaiah's promise this Christmas that \"to us a son is given.\" But whose Son is He? The Bible's five answers show why Christ is all we need Him to be.",
-    "source": "Christian Post",
-    "section": "faith",
-    "tier": "main",
-    "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273232_w_550_309_547_177.jpg?v=20261225002839",
-    "published": "2026-12-25T00:07:01-05:00",
-    "age_hours": 22.4,
+    "age_hours": 23.2,
     "score": 5,
     "rank": 5
    },
@@ -628,7 +615,20 @@
     "tier": "main",
     "image": "https://i.swncdn.com/media/950w/via/images/2022/12/19/28816/28816-istockgetty-images-plusmanaemedia-1_source_file.jpg",
     "published": "2026-12-25T00:03:00-05:00",
-    "age_hours": 22.5,
+    "age_hours": 23.2,
+    "score": 5,
+    "rank": 5
+   },
+   {
+    "title": "Whose son is Jesus? The Bible gives 5 answers",
+    "link": "https://www.christianpost.com/voices/whose-son-is-jesus-the-bible-gives-5-answers.html",
+    "summary": "Many of us will hear Isaiah's promise this Christmas that \"to us a son is given.\" But whose Son is He? The Bible's five answers show why Christ is all we need Him to be.",
+    "source": "Christian Post",
+    "section": "faith",
+    "tier": "main",
+    "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273232_w_550_309_547_177.jpg?v=20261225002839",
+    "published": "2026-12-25T00:07:01-05:00",
+    "age_hours": 23.2,
     "score": 5,
     "rank": 5
    },
@@ -641,7 +641,7 @@
     "tier": "main",
     "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273247_w_550_388_653_335.jpg?v=20261225000823",
     "published": "2026-12-24T23:21:53-05:00",
-    "age_hours": 23.1,
+    "age_hours": 23.9,
     "score": 5,
     "rank": 5
    },
@@ -654,7 +654,7 @@
     "tier": "main",
     "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/31/273156_w_550_367_293_88.jpg?v=20261224110629",
     "published": "2026-12-24T11:03:03-05:00",
-    "age_hours": 35.5,
+    "age_hours": 36.2,
     "score": 7,
     "rank": 5
    },
@@ -691,7 +691,7 @@
     "tier": "main",
     "image": "https://media.swncdn.com/via/images/2023/11/14/33583/33583-istockgetty-images-plusolga-yefimova_source_file.jpg",
     "published": "2026-12-25T01:05:00-05:00",
-    "age_hours": 21.4,
+    "age_hours": 22.2,
     "score": 4,
     "rank": 4
    },
@@ -704,7 +704,7 @@
     "tier": "main",
     "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273231_w_550_367_629_329.jpg?v=20261224104421",
     "published": "2026-12-24T08:59:30-05:00",
-    "age_hours": 37.5,
+    "age_hours": 38.3,
     "score": 6,
     "rank": 4
    },
@@ -721,63 +721,402 @@
     "rank": 4
    }
   ],
-  "video": [
+  "video": [],
+  "tommy": [
    {
-    "title": "President Trump and the First Lady Participate in Calls to Service Members",
-    "link": "https://www.youtube.com/watch?v=GlD2m7b3IU0",
-    "summary": "Palm Beach, FL",
-    "source": "The White House",
-    "section": "video",
+    "title": "Europe’s far right says it is saving Christmas; but from whom?",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQX1YyeDNvZi0zTkFRTDFKRllmb1d2OURManUxU3RhRUZRd0FDa1d0bl9VSHNYeDhNMXZWSndlRkJHRzZIQXlRTWN1OVotX2dnc2Ztdkg2RE5Ha3lwWHlpeTdFUV9PQTJKa0VQNzd6NGFhR2ZnNklUX1dJMVlWaXhUdi1EWWNWbXZ1X3dDVjR3a3dvNHJHQTlyYzRWVE9mUmFMYUhhQjB0NmpOUWJfWEsw0gG0AUFVX3lxTFA3N3R4cjl2UkpmMzE0dkd4LUpKek1nNk41emNySkp2OWZIcEFDeVppTFBsTmhqSG0tN3lFZjdWZ2FfLURpM3VMdExXSDVjYjh2N0g5amgxeVFSZDVKNVVOTHJJME5DQmpfSjU2SG9vVUVZUnduRzU2T0JuRFFZQk9EWUJqRUJfRzN4cS1MMk8tcG45UFJOa2FKMWd1UGJZWEdlcVJNdEZ3ZFlqYmVZWUp5UE5WWg?oc=5",
+    "summary": "",
+    "source": "Al Jazeera",
+    "section": "tommy",
     "tier": "main",
-    "image": "https://i4.ytimg.com/vi/GlD2m7b3IU0/hqdefault.jpg",
-    "published": "2026-12-25T01:22:49+00:00",
-    "age_hours": 26.1,
+    "image": "",
+    "published": "2026-12-25T15:12:21+00:00",
+    "age_hours": 13.1,
+    "score": 2,
+    "rank": 2
+   },
+   {
+    "title": "Full Christmas day menu for prisoners and what they eat behind bars",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOV0VWYWp3TDhpUndNMS1Tc1JrVmlBWGVmOFFHQ1JSb0hENTNNX29QQ21WcXVRVVd1NEw0TjYyRXFndjF4U1hyR0FIazRWZV9MRnpSekFJaVV2a3FFUjJWd0lBTzhBMWZGelNubHg0TFJtSlpha0drZkJGRllCOThaVVdreDVHeTVGWllF?oc=5",
+    "summary": "",
+    "source": "Daily Star",
+    "section": "tommy",
+    "tier": "main",
+    "image": "",
+    "published": "2026-12-25T13:07:00+00:00",
+    "age_hours": 15.2,
+    "score": 2,
+    "rank": 2
+   },
+   {
+    "title": "On Christmas Day, spare a moment to think of Danny Tommo",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNd0xleHIxTkZYQ0lLRVloRzFfRjhOZkRheFJ3M29qQmtEX29zTVZXeXNhS2dPT2thVzZCd251WFBwTGNrWndaUU04UzdVcUhZUTl5QUxyTGdlMDZnNFRMZDRsekkwZl8yQ2NQYnNPX1Q3eFEwX2loYWtxVDlCMlJCT01rZkRwbDF2?oc=5",
+    "summary": "",
+    "source": "Rebel News",
+    "section": "tommy",
+    "tier": "main",
+    "image": "",
+    "published": "2026-12-25T10:03:26+00:00",
+    "age_hours": 18.2,
+    "score": 2,
+    "rank": 2
+   },
+   {
+    "title": "Rowan Williams’ Christmas reminder is unfortunate timing for Harry Potter | The Independent - newspaper",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNVTJTbFRfM1lrUXpidzN0Tzg5LVRkRFJaeGV2eE5ScUZVQzNQMkxES1RMRUxGT2Z4QmkyOHFLSXNSdzhyd3BoYWxsRmp6N29kYVNlTTI0SGJRaWRFZU1PNUtjbGU1R3JYM2RKdHpjM1ZjcERmc2xmUVBNNEdQOHc3bmJXSVpuVFZqU3J6RFFjQnVQSzBMRmZhUF9YbEkxT2t1NGg0WGZDV285dWRheDc0eEdHNDl0VENBU1VUbWF6bzVuTm9PUXN3cERn?oc=5",
+    "summary": "",
+    "source": "Magzter",
+    "section": "tommy",
+    "tier": "main",
+    "image": "",
+    "published": "2026-12-25T06:24:34+00:00",
+    "age_hours": 21.9,
+    "score": 2,
+    "rank": 2
+   },
+   {
+    "title": "UK Home Office shortlisted as ‘Tyrant of the Year’ by free speech watchdog",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE91YzNHckpFMFBSX0JMek13dnY4WVI4SDRlb2FWemstbkJqU0p6MTJxREVsSWVCcFI3ZWhnWmhaaUt4Q2FDMlVIOWQwRTBHMFJPVTFXUGoyaVdSc19TQlBuUERUUFY5ejF5YmVKNFREZmpkbE1kR0gwQ01R?oc=5",
+    "summary": "",
+    "source": "Kursiv Media Узбекистан",
+    "section": "tommy",
+    "tier": "main",
+    "image": "",
+    "published": "2026-12-25T05:06:54+00:00",
+    "age_hours": 23.2,
+    "score": 5,
+    "rank": 5
+   },
+   {
+    "title": "Archbishop to warn world ‘teeters precariously on brink of disaster’ in Christmas message",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOLTBIb1NYbmNheFVFSU5Fd1F5MS1iVnFIYXo4RU11X1B2WElGT3p4aUtXUHFnVm93WmVsT2c2Z19RSF81Wmd1c2c4cEM0RGtGMXV3b2NzdWtjTUJNV21URzBJdXhDbnVveUVrRDk5THc4TFE4M0ViVnVwU1YwSlgxQW5kTVZxcUJ2c21ZVnY5eFk4NEFBMjJaQVF4cTJSZk1DUHNMTUl1aTF0bUF4OER6YlZoSEdXM3M?oc=5",
+    "summary": "",
+    "source": "Newswav",
+    "section": "tommy",
+    "tier": "main",
+    "image": "",
+    "published": "2026-12-25T00:01:30+00:00",
+    "age_hours": 28.2,
+    "score": 2,
+    "rank": 2
+   },
+   {
+    "title": "Reform UK Christmas Advert Promotes Christian Imagery and Traditional Values",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPcDB2Qk94S2tPMThuakpINzB2Rld0RUJ3LXM0N1N0azJfVkU0bVgzaWluZWJOZVFNeFJBYnRzY0Y1V0sxd0s2QzlQeHh0ODFMTFpwMk1tbTRzajBFeU9LaTBIUTJhNFl2VjIwS2Y2U25fUHhmSVFuSE9tXzZhcGFuUGE0MzA1QQ?oc=5",
+    "summary": "",
+    "source": "gadget.qoo10.co.id",
+    "section": "tommy",
+    "tier": "main",
+    "image": "",
+    "published": "2026-12-23T08:51:39+00:00",
+    "age_hours": 67.4,
+    "score": 9,
+    "rank": 9
+   },
+   {
+    "title": "UK far-right figure begs Trump for asylum",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNT2R0V2pBMjlkMnlTTkdEYnIzaHJSejQzLXFHek1SVEZ5RXo2WUdYZFhmMXhwZHlRZ2dkaDcxakpBVmJFVGJ6SkdjUy1Fc1gzemEtYlE4NTJSaEpsc08xTEtGRHhwSEUtRmVrQUEwLXFoM2tvYVFKUkp1OW54RF8xcUFhelA4VGM?oc=5",
+    "summary": "",
+    "source": "Yeni Safak English",
+    "section": "tommy",
+    "tier": "main",
+    "image": "",
+    "published": "2026-12-23T05:15:42+00:00",
+    "age_hours": 71.0,
     "score": 6,
     "rank": 6
    },
    {
-    "title": "President Trump and the First Lady Participate in NORAD Santa Calls",
-    "link": "https://www.youtube.com/watch?v=VIfOEl5xCKo",
-    "summary": "Palm Beach, FL",
-    "source": "The White House",
-    "section": "video",
+    "title": "The hard right want to hijack Christmas – and Christianity. The Church of England should tell them where to go",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcU1MdTZaaXAyYkR2NXZmUWgzdVZ5eXZ3VEpVVGlJZlcyTDRFRTNOOUw0ZjdKZW1neF9TRXVrOGlpLTlRRm1MQ2dWelVLM3o3b0xnbHNJVmg5eWhlb2djZ2Z3YmtxcHRYakVjWXN6UUdJTGc4clMtOF8xVlBIOGhNaThMYl9CaWVSSER5ZU9ZTGx4RVJ1MHN6RktWVThqd0NWRXRWZThiQlBoVkdtclE2dG5hTVk?oc=5",
+    "summary": "",
+    "source": "The Guardian",
+    "section": "tommy",
     "tier": "main",
-    "image": "https://i3.ytimg.com/vi/VIfOEl5xCKo/hqdefault.jpg",
-    "published": "2026-12-24T22:27:20+00:00",
-    "age_hours": 29.0,
-    "score": 6,
-    "rank": 6
-   },
-   {
-    "title": "President Trump Greets the Prime Minister of the State of Israel",
-    "link": "https://www.youtube.com/watch?v=2kWoiE3_qZs",
-    "summary": "Palm Beach, FL",
-    "source": "The White House",
-    "section": "video",
-    "tier": "main",
-    "image": "https://i3.ytimg.com/vi/2kWoiE3_qZs/hqdefault.jpg",
-    "published": "2026-12-23T11:40:23+00:00",
-    "age_hours": 63.8,
+    "image": "",
+    "published": "2026-12-22T12:06:00+00:00",
+    "age_hours": 88.2,
     "score": 7,
     "rank": 7
    },
    {
-    "title": "President Trump Participates in a Working Visit with the Prime Minister of the State of Israel",
-    "link": "https://www.youtube.com/watch?v=9YoC172HTyA",
-    "summary": "Palm Beach, FL",
-    "source": "The White House",
-    "section": "video",
+    "title": "Why The Far-Right Weaponises Christianity｜The Rest Is Politics: Leading",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOT1FqWkkwVW5pdDRtc210S0RTN2xNeEY1VERLOG96VzYxVFlFNlF3b2lzRWJnR0tlR0ZkamlFX2hUd3k2dzE1dGlJbVpQdmdqcFp6Sy1qSWhOSzgwSTBr?oc=5",
+    "summary": "",
+    "source": "finance.biggo.com",
+    "section": "tommy",
     "tier": "main",
-    "image": "https://i2.ytimg.com/vi/9YoC172HTyA/hqdefault.jpg",
-    "published": "2026-12-22T23:48:31+00:00",
-    "age_hours": 75.7,
+    "image": "",
+    "published": "2026-12-21T18:00:07+00:00",
+    "age_hours": 106.3,
+    "score": 5,
+    "rank": 5
+   },
+   {
+    "title": "UK far right embraces Christianity, unsettling Church",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB0QVI1TzhUREUtLTI4b01TNk5pMUx4ZG5DOFQ1OVhSSENTYUZqZHR1NTVwT09LanhJOVRHTXlsd2JyV2tjbTRjSld0WQ?oc=5",
+    "summary": "",
+    "source": "AFP.com",
+    "section": "tommy",
+    "tier": "main",
+    "image": "",
+    "published": "2026-12-20T00:14:55+00:00",
+    "age_hours": 148.0,
+    "score": 7,
+    "rank": 7
+   },
+   {
+    "title": "Christians stand with all, even Tommy Robinson",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQLVRrQnhJQnRZRm12WkdJM3g3UjRGb3VWT1E5X3pNeGotY0V0UHBCOE44dW1sMWJ3UEVOMWlTV3VLTGJjVlFLX2JtcEMtS0h5MzhUTHlSdjlScERXel80VElWc3pjQnBIWW8wNkFLT2xEUDhUSWZ3R0pHdjRKNGIzQURVVnRmZkZvUnc3TUozSlE3LVVfWlBYallBMjc4MzlXOGo4?oc=5",
+    "summary": "",
+    "source": "The Times",
+    "section": "tommy",
+    "tier": "main",
+    "image": "",
+    "published": "2026-12-19T22:00:00+00:00",
+    "age_hours": 150.3,
+    "score": 5,
+    "rank": 5
+   },
+   {
+    "title": "Donald Trump - Latest news, photos and analysis of the former US President - The Mirror - Page 156",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE81el91Rmx6Tl9tRjJaQjhYSVhpekVUTjZpZVJyZld4czFwQy02cGtIbC04T2FSTjhjNnpNSHdMMzJMTHhKLVQxbXAwc2hXbDZ4VlQ0M3NyNHBqZDVETHhicFNfa1Z5QUN0SWVZSld4dlA?oc=5",
+    "summary": "",
+    "source": "The Mirror",
+    "section": "tommy",
+    "tier": "main",
+    "image": "",
+    "published": "2026-12-19T19:29:57+00:00",
+    "age_hours": 152.8,
+    "score": 6,
+    "rank": 6
+   },
+   {
+    "title": "HMRC inheritance tax rule lets 1,740 households pass down money tax-free",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOU3NPTS1ub0JGbXBDMkItNEVNMWVnVjVQU3lVZDFKLTlnaThfbEpBdXQ5Q0xLYXZsMF81MGNoY19yN1J2ckhpbVZ6SFpkWnFDME95NzczTUlYMUE5TDVBZjFGTVZ0MFRiTjZrY0gyZmlpRk9kX2E3MHkyWE02dkllWE9tUlB5UEVhYnpOVEtHYUI0Z2ZNalBV0gGcAUFVX3lxTE5sOVRyT3hPMDZTSVRVV0FNbnBzVHdUbWxDRXdjaXFxNl8tZVNrOGoxbHF0NWJjOWpMekR2c0FZa01MYi1Seks4ZGRzU2RwSTN6ZDhGUnRtbUZhdWM1bk9pZ3ZKSGJzU0lsemVmam10WF9wSG45TE1MQTNEVW0wSFl1LVkxZ2k2Z21jN2QtWEU0WkthUXRYU1RVd0hJbQ?oc=5",
+    "summary": "",
+    "source": "Birmingham Live",
+    "section": "tommy",
+    "tier": "main",
+    "image": "",
+    "published": "2026-12-19T09:38:00+00:00",
+    "age_hours": 162.6,
+    "score": 3,
+    "rank": 3
+   }
+  ],
+  "wars": [
+   {
+    "title": "Trump REBUKES Longtime Ally Johnny McEntee For Breaking Ranks On Iran War",
+    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQR2xuajhuLWt3VmRUdHZNVGdTdDNwUFUzR0wtTFgyRE5aSXBDcGxSS21naHR2MHJZbmZvM0VIZEI4a0FsZUhpNVNMSGdkaWI5UThIUXFFQm9RWnpjbjBCTEtQX284cEZ4X2J1RF9hZnQ5UUs1Uzc2Q3JQd0o4NldSZjFwYVpsUUw1azVyLWVEYjlDWDk1ZXU5WGt5MldJVklkbzhzTjZCbVpQaV9Gc1ppLUFlZDRmaHBIdnk4QzBrcDdXZUFRMXVGdk9kcXF6czZ0T2lqOUxaYmhLQ2o0TGEwNTdIdUFwakFfcUHSAe8BQVVfeXFMUC1rYy1pYnBiT3FDOUlGTlhCX05PQUdtUjBSbGRvLU5udUJyYkFHR3dBMi1pZm1rSm5ZdVpCV2ZLQ1ZYY0xqNU1JU2JLQzZ3YnVVZS0tOWxjQnNhcnNTTVFIN0hhcnNXQndycE1UM1dNa0VVXzNSclkzLVpSVUlia09IZHJtOHEzcm5ZVzRvU25MOEg3Nkc2LW1ER0tLWmNuWTREdUc0ZEktakFBWURxTmpvNkltWE10dVltZHdtMkRGanJuYzdaTEVWTEw4a09KdjN5aUpPNndFdFoyUEI4NlJlZWxEMDZOUGNOYW9jeEU?oc=5",
+    "summary": "",
+    "source": "The Times of India",
+    "section": "wars",
+    "tier": "main",
+    "image": "",
+    "published": "2026-12-25T20:51:01+00:00",
+    "age_hours": 7.4,
+    "score": 6,
+    "rank": 6
+   },
+   {
+    "title": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQR19MSzBPNHoxQ3ROZ0NuWUdyQ0h5RVF3dlY2d3lna2xITGFuU1A0WlFZSVlrdDUzdHFhSTlzYUs4VlRZUVY0eDVkTW9HT0JmcUd5YkJlMmMyMVFWRmU2bjFYd25yb04wSUQyV1FhVUVjQ0M5SDhpeWVBOFFLZWNfYkRNWXgySi1iQmpLaHhGX2tQczdpUmQ1SE4wdVJlTVNKWktFOGZqR2pxeGvSAbABQVVfeXFMT2d4QXhHY1NQRl8zMWZYUjQ3MGZndkNzTVFVYTVvMkt6MHhjd2l4R1lTX0RYMHVoNjBERkd3Zm51MXlsd2V2bGFJUmtRYktFNDVHM2hlaFR5QWRQMTR3Z3hqNnlJcE4xblRHeHlNN3FsOHJvYkQyRGFWdEFWdnZodmkwc3UwOEpacERuV19SckpaWGtjMWRrWEViNmdpelBiUWV2UExhWVZLcExtNEVkWmU?oc=5",
+    "summary": "",
+    "source": "Al Jazeera",
+    "section": "wars",
+    "tier": "main",
+    "image": "",
+    "published": "2026-12-25T20:37:07+00:00",
+    "age_hours": 7.7,
+    "score": 6,
+    "rank": 6
+   },
+   {
+    "title": "Trump vows 'no truce until victory' over Iran & holds crunch talks in 'war room'",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPM1d2eUJJMHRxX1dnWnZWU0h0dEIwb3loTGxvS0ZIY1Y3aEt3RU05VTlUMDkwU3gzTHR3dVlodFo4a3daczFNd1Y1dU5pcmZDcEZya1VKa0VTUUpjbVk2ZkllSTlOS2RBVVNmcEZhWnBTOFpVVjZFTmltRGttb2tVMkEyZmx1Zw?oc=5",
+    "summary": "",
+    "source": "The Sun",
+    "section": "wars",
+    "tier": "main",
+    "image": "",
+    "published": "2026-12-25T19:17:00+00:00",
+    "age_hours": 9.0,
+    "score": 6,
+    "rank": 6
+   },
+   {
+    "title": "Netanyahu Says He Would Have Attacked Iran Alone, Disputing Trump",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPX3lfdHBSVjFSTVo4ZEVWOEM0dVhnejhxUURBcC1ETW9CckRVMzFhX3cxVkdGTm5FZDBPMkpBdl9iemRyRmRxOFRiMFg3M0NuTG5TYWI3TDVwejVJcE42cWlUU0xwMlppckJ0LUduNjVPRUhsU3daMGlubkV1MUVON1VHWW5GN2EwYjRCZkQzVDZnaVI5QkxNUmoyQ1pnVWpuRF9jR0pEeDFETzJSaGNfMk9FRkdMZlhk?oc=5",
+    "summary": "",
+    "source": "ClashReport",
+    "section": "wars",
+    "tier": "main",
+    "image": "",
+    "published": "2026-12-25T16:24:00+00:00",
+    "age_hours": 11.9,
+    "score": 6,
+    "rank": 6
+   },
+   {
+    "title": "Trump says he likes John McEntee but questions the potential 2028 GOP hopeful's position on Iran",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVmNvd1h0dWNSd0t5WEc3UXR2MHRBTF9VNDR3UTZlWlFTNjNqRVNCVkY3WGdCNnlmSzJBdWJla3Q2SWc3LWs0SDVpT1VZQUU1dVRvQ3dkb2pyNjJlekJnVjJPMTZhd3FMNWZMS0JIMlp1U3dsYXRQYW5UMWFkd3NTZ1VhTlRRNVBNeDJlTEJqMW9PX0o1anBrUDBpd0V4czRja2Q3cDdMbHBaTE9Oa1F4R3NhYnZVckZkRG1IOHhYOUVXUTNRYzBVemdSZVVsQQ?oc=5",
+    "summary": "",
+    "source": "PBS",
+    "section": "wars",
+    "tier": "main",
+    "image": "",
+    "published": "2026-12-25T14:57:39+00:00",
+    "age_hours": 13.3,
+    "score": 6,
+    "rank": 6
+   },
+   {
+    "title": "Trump dismisses prospect of replacing Hegseth amid Iran war fallout, looming Democratic investigations",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeC1Ed0o3YWVobm5mOURJNTkxSTF5S0N5SmFCdHJOTVM0TndfRHk2QUk0dFNvMHgxRzRpUlM2Qnh1a0FQbVBlTmZuMzFoeGQxOFhac1FhRkZPVTYtOFNLSEZrVE9qeHBPMEtCallIOEFmNjlMVmN2dnloMy0yT0J0STNDb3VhcnZJdU44VTYxOHFPS0RPSzR3WS12RDF1M25kbF9uQUo1NNIBrAFBVV95cUxObmthZVoyUHozSDJPeXd0RzFWMENBRTg5N18yNU9zRWtXVFVWTUEtUUZ6bEo2Uk90LWJ2OHVaWTJnbHZxcGtPZW9XQ2JfQjNKZGhjVUxFRGhKRkMtTGhub1J2RHUwX0dPSU51WEp4RC12QTFNeC0yZy1WbVR0S3puQ0FYNFJaa1g3SU9TeHpfY0ctODZhY1p6V0plOUtqYnQ5MGpCalpWVjFhQU1Y?oc=5",
+    "summary": "",
+    "source": "ABC News",
+    "section": "wars",
+    "tier": "main",
+    "image": "",
+    "published": "2026-12-25T13:18:28+00:00",
+    "age_hours": 15.0,
+    "score": 6,
+    "rank": 6
+   },
+   {
+    "title": "Trump tells troops that they are ‘loving every moment’ of Iran war deployment",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYkFmVGtHVzNQc2J3cTVWbDE3NXBvYnBQUEhYcEdVYVVoek9mRWxVOWNrdXNRMFBtbU9iNS10d1E5TEFmR2dKV0NOOUw0S1RRSEo0al9MRHFBNUNXR0docmw5R2hqY1RsYnlKRG43WmtROXp0dG5Pa1hxR1QyRGg3V3AwclRKa2ZKQXkxbnZaUkRaelBKdmladFFFMm5vLUxkNng0RG1MajlqQ3RxeGdKMGRR?oc=5",
+    "summary": "",
+    "source": "The Independent",
+    "section": "wars",
+    "tier": "main",
+    "image": "",
+    "published": "2026-12-25T12:18:00+00:00",
+    "age_hours": 16.0,
+    "score": 6,
+    "rank": 6
+   },
+   {
+    "title": "‘We pray to stop war’: Gaza’s Christians mark Christmas amid uncertainty",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaWZPM3l6SFhFZGJFc0FoRVFjUDM4c0hvMklxa2RReVRZbUNYU3lRS0F1VVNJVUlPNWh1aVNsLUhGQVc3MEYwYmpTTzBKWFJCc2lUZGd6Y212RlF0bi05aS1YZDU1S2N5Nml1ZUJSbGhqNVJrTWVKMHdtYW5uVnNyTU5JeXF6dXVIZllHbF9Vak5NYm5RSHM1VXV6MGtDU1hMN1VYMXctS2VXdmROTWRj0gG0AUFVX3lxTE1JZnBLWmxHc3dYZTd5LUtiOFVzZk9HU3FoVTJfM2pZZmlTdzNmd0k0M2VxMTl1Z0tTQlQ5T0pUUmdJWG5BTFVDRFBPSlJyODc0cFlqSG1CXzlKZ0pSOGRDOVcxSUw4MFZ3cndFSFpyR1NQMXdjT21VNjhUa2FvazNSQzNVR0h3b0IwUmVkdVNsZnpYZDRhUzEtSmo1c2J5c2FJaUotX3ltWGpRQXRWc3JIZjUyZg?oc=5",
+    "summary": "",
+    "source": "Al Jazeera",
+    "section": "wars",
+    "tier": "main",
+    "image": "",
+    "published": "2026-12-25T11:34:52+00:00",
+    "age_hours": 16.7,
+    "score": 5,
+    "rank": 5
+   },
+   {
+    "title": "Donald Trump makes another threat to Iran during Christmas Q&A",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAzbFNKdFdCdXpXLVo0SkdXUVA0VktVYk5mTkNRRGVPZHVxVVV6WmkzdDIxQmc1SExsQUNzeERKcV9jdWRVb242U2tXWVY0dVlrSGZNNDk4NlRlNUQ1SFFjQkhzNTR3QXZVazBvZVpuZHR3UV9i?oc=5",
+    "summary": "",
+    "source": "Indy100",
+    "section": "wars",
+    "tier": "main",
+    "image": "",
+    "published": "2026-12-25T10:07:32+00:00",
+    "age_hours": 18.1,
+    "score": 6,
+    "rank": 6
+   },
+   {
+    "title": "Trump praises ‘good guy’ John McEntee — but urges him to change Iran stance",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcWwtaDBlTHdBa25YVUU4WW1jT0lIV25CWVR1X2dWNGlqeVRyVHR2ekdqZEFpVzFETUwyZWQyRzBMTjMtdDlCNjgzc3c0bEcwSUU0eXBpU3AwZi0yOXc3dEJ4ZVJUaWl4NE9KSGE0NUc0RXFUYjdCeVBBYjJjZlAwa01PUGxKU1UzMlROYURFVEFtYlB5ckRZN0ZwbEVtRkFYV0hQeWF1NA?oc=5",
+    "summary": "",
+    "source": "The Independent",
+    "section": "wars",
+    "tier": "main",
+    "image": "",
+    "published": "2026-12-25T08:32:00+00:00",
+    "age_hours": 19.7,
+    "score": 6,
+    "rank": 6
+   },
+   {
+    "title": "Trump warns Iran ‘won’t be around very long’ if it does not ‘behave’",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9EMVd0MVc5Rl9HT2o5Q0Q3Sm1fUkJBVnlZcG8tVThDWXFHWTIyVmlIR25YN1R3QUdNd3oxNk9KVVlWSE9Id0dTSjRhcw?oc=5",
+    "summary": "",
+    "source": "The New Region",
+    "section": "wars",
+    "tier": "main",
+    "image": "",
+    "published": "2026-12-25T07:43:53+00:00",
+    "age_hours": 20.5,
+    "score": 6,
+    "rank": 6
+   },
+   {
+    "title": "Trump Claims War with Iran Has Cost the US “Nothing”",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA5c002c2dad1Y0V2NzWUZmMGZ5Y2xzVkNVb2Y4SXIyNlpKbkJqWFBmemIyYmtfR2ZNZy1SVmpzMFNPSTRicjJCalRQam91b0ZrTWZndE9jODN6a1pqUHBLME0xTUNqRkFPSVlGSVVrQU5oRDlCS3lSMk13?oc=5",
+    "summary": "",
+    "source": "WANA News Agency",
+    "section": "wars",
+    "tier": "main",
+    "image": "",
+    "published": "2026-12-25T07:30:32+00:00",
+    "age_hours": 20.8,
+    "score": 6,
+    "rank": 6
+   },
+   {
+    "title": "Khartoum’s Christians look to church for hope after years of Sudan war",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUWxpTE9nZ1E1Mm1KeFQ1cU00dG1HZ2J5ZGc5WUxTdlU5R2x2QTRzcE1SRUU3c3B1TTdIWW45cmF3dS1fNlBEVlM5cldqbi0tbkVSdFBhS1ZlTlY5YXNybi1aVk9iSlFWX3dST1lzcHhWczRwV1cwWE5kdEd3VVlvazhWbERLd09uVHYtNTEwRHJXRnR6MDNBZUU2N3lyb2dubGtkSTltaUQ3RC02ZDd3StIBtgFBVV95cUxQeFF5bm5ZdGZrMnRWalJPbUtZRmZfVFZNTlFveGl1aVI0VTd3VXF4ZWtlY3g3aWJXZVhHVjkwQUlLMjBnOHNXRElhRnZUb3hFNEUtM3lqQlZZUExlQ240cVpQejdUTUtvR0JaUjBFNnJOMjBDdTJJNWtvWkxJV244a25sTnIyRndINXF4bkl3cHZHbnlwRTJQcVdleHc0Yjh2NFVWaHZJV0NxNWhOcVdzX2xrR3N5QQ?oc=5",
+    "summary": "",
+    "source": "Al Jazeera",
+    "section": "wars",
+    "tier": "main",
+    "image": "",
+    "published": "2026-12-25T05:35:32+00:00",
+    "age_hours": 22.7,
+    "score": 7,
+    "rank": 7
+   },
+   {
+    "title": "Israeli military data shows it has held back vital aid to Gaza in breach of Trump plan",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZDdpUUVDNnh1VnB1cjFxS2s1ZGtCWVZnV1l5ZGVzWkZUTlhuRUJYNU90TVAycFlHQm12S0w0Ym55ZWozV2cyTHk4U2JaYzZqZ0tSSWw4cXdZeWdqTEVGenp1SHRlR0toRkJncXhRYjR4VnNjTUh0U3ZXVm84UTN0RXc5aU9WbUhTblNvM09HZHE0OV9KVTBrVXZueGRXWTNlVkZ5eXQwakt5YlhlSGlKLUttLUI0LUk2RjI2Z05McnFkUTg?oc=5",
+    "summary": "",
+    "source": "The Guardian",
+    "section": "wars",
+    "tier": "main",
+    "image": "",
+    "published": "2026-12-24T12:37:00+00:00",
+    "age_hours": 39.7,
     "score": 7,
     "rank": 7
    }
   ],
-  "tommy": [],
-  "wars": [],
   "also": [
+   {
+    "title": "Russia strikes leave much of Kyiv without water after Christmas ceasefire ends, says city mayor",
+    "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+    "summary": "At least 11 people were reported injured, and water supply cut to the entire eastern part of Ukraine's capital.",
+    "source": "BBC News",
+    "section": "world",
+    "tier": "facts",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3dc4/live/f3b90420-00c6-11f2-a7c2-7d9db0231cd7.jpg",
+    "published": "2026-12-26T04:14:53+00:00",
+    "age_hours": 0.0,
+    "score": 1,
+    "rank": 4
+   },
+   {
+    "title": "Rescuers search for survivors after deadly Ecuador landslides",
+    "link": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss",
+    "summary": "At least 17 people have been killed in Esmeraldas province following landslides caused by torrential rain, the country's government says.",
+    "source": "BBC News",
+    "section": "world",
+    "tier": "facts",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8f17/live/7fc05ec0-00de-11f2-857b-116d6e26972c.jpg",
+    "published": "2026-12-26T03:50:18+00:00",
+    "age_hours": 0.4,
+    "score": 0,
+    "rank": 3
+   },
    {
     "title": "Cockroaches, memes and cricket: What got India talking in 2026",
     "link": "https://www.bbc.co.uk/news/articles/c6x22n1gle1do?at_medium=RSS&at_campaign=rss",
@@ -787,20 +1126,7 @@
     "tier": "facts",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4238/live/54a85750-feaa-11f1-83aa-1be806eb3ef7.jpg",
     "published": "2026-12-26T02:46:24+00:00",
-    "age_hours": 0.7,
-    "score": 0,
-    "rank": 3
-   },
-   {
-    "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
-    "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-    "summary": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
-    "source": "BBC News",
-    "section": "world",
-    "tier": "facts",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3dc4/live/f3b90420-00c6-11f2-a7c2-7d9db0231cd7.jpg",
-    "published": "2026-12-26T02:03:46+00:00",
-    "age_hours": 1.4,
+    "age_hours": 1.5,
     "score": 0,
     "rank": 3
    },
@@ -813,7 +1139,7 @@
     "tier": "facts",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png",
     "published": "2026-12-25T21:15:05+00:00",
-    "age_hours": 6.3,
+    "age_hours": 7.0,
     "score": 0,
     "rank": 2
    },
@@ -826,22 +1152,9 @@
     "tier": "facts",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ca2c/live/a98329b0-0091-11f2-ab96-45b32b02d0a2.jpg",
     "published": "2026-12-25T19:26:38+00:00",
-    "age_hours": 8.1,
+    "age_hours": 8.8,
     "score": 0,
     "rank": 1
-   },
-   {
-    "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
-    "link": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
-    "summary": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.",
-    "source": "BBC News",
-    "section": "world",
-    "tier": "facts",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d563/live/787cf3c0-005d-11f2-b462-6bbda1ac84cb.jpg",
-    "published": "2026-12-25T16:09:00+00:00",
-    "age_hours": 11.4,
-    "score": 1,
-    "rank": 2
    },
    {
     "title": "Why are tensions high between the US and Cuba right now?",
@@ -852,7 +1165,7 @@
     "tier": "facts",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/01fa/live/5b35a180-fe56-11f1-a925-bf6d27287e0d.jpg",
     "published": "2026-12-25T14:55:53+00:00",
-    "age_hours": 12.6,
+    "age_hours": 13.3,
     "score": 4,
     "rank": 5
    },
@@ -865,7 +1178,7 @@
     "tier": "facts",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg",
     "published": "2026-12-25T14:01:20+00:00",
-    "age_hours": 13.5,
+    "age_hours": 14.2,
     "score": 5,
     "rank": 6
    },
@@ -878,7 +1191,7 @@
     "tier": "facts",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4f34/live/43824a60-ffe2-11f1-857b-116d6e26972c.png",
     "published": "2026-12-25T00:22:28+00:00",
-    "age_hours": 27.1,
+    "age_hours": 27.9,
     "score": 0,
     "rank": -2
    }
@@ -888,32 +1201,32 @@
   {
    "text": "New Yorkers cannot settle for a subway that’s dirty, unsafe and frightening — not to mention expensive: https:// nypost.com/2026/12/23/lifestyl e/new-yorkers-cannot-settle-for-a-subway-thats-dirty-unsafe-and-frightening-not-to-mention-expensive/",
    "link": "https://www.trumpstruth.org/statuses/44086",
-   "age_hours": 1.6
+   "age_hours": 2.4
   },
   {
    "text": "@ realDonaldTrump MERRY CHRISTMAS TO EVERYONE, except for those who rob, murder, and kill innocent people for no reason whatsoever other than, in a certain way, their brains are mixed up, confused, and sick. Our Country has the best Crime Stats in its…",
    "link": "https://www.trumpstruth.org/statuses/44083",
-   "age_hours": 9.0
+   "age_hours": 9.8
   },
   {
    "text": "@ realDonaldTrump MERRY CHRISTMAS TO ALL! Have a great day — It will be an incredible year for America! President DONALD J. TRUMP Reposted Donald J. Trump MERRY CHRISTMAS TO ALL! Have a great day — It will be an incredible year for America! President DONALD…",
    "link": "https://www.trumpstruth.org/statuses/44082",
-   "age_hours": 9.0
+   "age_hours": 9.8
   },
   {
    "text": "Fed’s Warsh may not be able to avoid the Cook case much longer: cnbc.com/2026/12/13/lisa-cook- white-house-hearing-kevin-warsh-fed.html",
    "link": "https://www.trumpstruth.org/statuses/44081",
-   "age_hours": 10.4
+   "age_hours": 11.1
   },
   {
    "text": "MERRY CHRISTMAS TO EVERYONE, except for those who rob, murder, and kill innocent people for no reason whatsoever other than, in a certain way, their brains are mixed up, confused, and sick. Our Country has the best Crime Stats in its History, especially with…",
    "link": "https://www.trumpstruth.org/statuses/44079",
-   "age_hours": 12.1
+   "age_hours": 12.8
   },
   {
    "text": "MERRY CHRISTMAS TO ALL! Have a great day — It will be an incredible year for America! President DONALD J. TRUMP",
    "link": "https://www.trumpstruth.org/statuses/44078",
-   "age_hours": 13.5
+   "age_hours": 14.2
   }
  ],
  "live": {
