@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T04:37:23.225007+00:00",
+ "updated": "2026-12-27T05:30:30.247269+00:00",
  "sections": {
   "uk": [
    {
@@ -11,7 +11,7 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/69017566/origin.jpg",
     "published": "2026-12-26T16:32:03+00:00",
-    "age_hours": 12.1,
+    "age_hours": 13.0,
     "score": 10,
     "rank": 11
    },
@@ -24,7 +24,7 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/69018301/origin.png",
     "published": "2026-12-26T19:21:15+00:00",
-    "age_hours": 9.3,
+    "age_hours": 10.2,
     "score": 7,
     "rank": 8
    },
@@ -37,7 +37,7 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/69003896/origin.png",
     "published": "2026-12-25T06:00:04+00:00",
-    "age_hours": 46.6,
+    "age_hours": 47.5,
     "score": 10,
     "rank": 8
    },
@@ -50,7 +50,7 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/69018833/origin.jpg",
     "published": "2026-12-26T21:54:19+00:00",
-    "age_hours": 6.7,
+    "age_hours": 7.6,
     "score": 4,
     "rank": 6
    },
@@ -63,9 +63,35 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/69016381/origin.jpg",
     "published": "2026-12-26T11:19:54+00:00",
-    "age_hours": 17.3,
+    "age_hours": 18.2,
     "score": 6,
     "rank": 6
+   },
+   {
+    "title": "Vladimir Putin wouldn't need to invade Britain to starve us. Labour is doing the job",
+    "link": "https://www.gbnews.com/opinion/vladimir-putin-britain-starve-labour-farming-food-countryside-james-wright",
+    "summary": "If Vladimir Putin wanted to starve Britain, he would not need a single submarine. He would just leave Andy Burnham in charge of farming. The Government's approach to food, farming and the countryside is a total mess; it would be funny if it was not so…",
+    "source": "GB News",
+    "section": "uk",
+    "tier": "main",
+    "image": "https://assets.rbl.ms/67818396/origin.jpg",
+    "published": "2026-12-27T05:01:02+00:00",
+    "age_hours": 0.5,
+    "score": 2,
+    "rank": 5
+   },
+   {
+    "title": "Family 'devastated' after promising pupil killed by police car just days before Christmas",
+    "link": "https://www.gbnews.com/news/london-news-family-devastated-pupil-killed-police-car-christmas",
+    "summary": "The father of a teenager who died after being hit by a police car just hours before Christmas Eve has said their family is \"devastated\". Luka Patel, 18, was walking home after meeting friends when he was hit by the marked police car in south-east London just…",
+    "source": "GB News",
+    "section": "uk",
+    "tier": "main",
+    "image": "https://assets.rbl.ms/69020584/origin.jpg",
+    "published": "2026-12-27T04:56:53+00:00",
+    "age_hours": 0.6,
+    "score": 2,
+    "rank": 5
    },
    {
     "title": "Kemi Badenoch accuses Andy Burnham of failing to protect Britain in scathing attack",
@@ -76,20 +102,7 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/69020180/origin.jpg",
     "published": "2026-12-27T03:58:32+00:00",
-    "age_hours": 0.6,
-    "score": 2,
-    "rank": 5
-   },
-   {
-    "title": "Labour looks to US Democrats as 'clear blueprint' for 2027 local elections",
-    "link": "https://www.gbnews.com/politics/labour-us-democrats-blueprint-2027-local-elections",
-    "summary": "Labour will look to the Democratic Party in the US as a \"clear blueprint\" for the 2027 local elections. The Democrats' historic win in this year's US midterm election will inspire the ruling party as it faces a round of challenging local polls, Labour…",
-    "source": "GB News",
-    "section": "uk",
-    "tier": "main",
-    "image": "https://assets.rbl.ms/69019974/origin.jpg",
-    "published": "2026-12-27T02:31:42+00:00",
-    "age_hours": 2.1,
+    "age_hours": 1.5,
     "score": 2,
     "rank": 5
    },
@@ -102,7 +115,7 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/69018824/origin.jpg",
     "published": "2026-12-26T22:16:24+00:00",
-    "age_hours": 6.3,
+    "age_hours": 7.2,
     "score": 3,
     "rank": 5
    },
@@ -115,33 +128,20 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/69018319/origin.webp",
     "published": "2026-12-26T20:22:40+00:00",
-    "age_hours": 8.2,
+    "age_hours": 9.1,
     "score": 4,
     "rank": 5
    },
    {
-    "title": "Thousands of British flights believed to be hacked by Russia",
-    "link": "https://www.gbnews.com/news/british-flights-believed-hacked-russia-spoofing-attack",
-    "summary": "Thousands of British flights have been sent false GPS positions in what are suspected Russian hacking incidents. British Airways (BA), easyJet, Jet2, Virgin Atlantic, Wizz Air and Ryanair UK, the six largest British airlines, have recorded 2,355 \"spoofing\"…",
+    "title": "Labour looks to US Democrats as 'clear blueprint' for 2027 local elections",
+    "link": "https://www.gbnews.com/politics/labour-us-democrats-blueprint-2027-local-elections",
+    "summary": "Labour will look to the Democratic Party in the US as a \"clear blueprint\" for the 2027 local elections. The Democrats' historic win in this year's US midterm election will inspire the ruling party as it faces a round of challenging local polls, Labour…",
     "source": "GB News",
     "section": "uk",
     "tier": "main",
-    "image": "https://assets.rbl.ms/69019768/origin.png",
-    "published": "2026-12-27T01:06:55+00:00",
-    "age_hours": 3.5,
-    "score": 2,
-    "rank": 4
-   },
-   {
-    "title": "Afghan migrant gangs 'take control' of Britain's historic antique market: 'Soul-destroying!'",
-    "link": "https://www.gbnews.com/news/migrant-crisis-afghan-gangs-control-britain-historic-antique-market-portobello-market-notting-hill",
-    "summary": "Stallholders at one of Britain's most historic markets have claimed it has been \"taken over\" by Afghan migrants. Traders on Portobello Road in Notting Hill, west London allege gangsters selling \"cheap tat\" and openly handling drugs, cash and weapons are…",
-    "source": "GB News",
-    "section": "uk",
-    "tier": "main",
-    "image": "https://assets.rbl.ms/69019158/origin.jpg",
-    "published": "2026-12-26T22:55:44+00:00",
-    "age_hours": 5.7,
+    "image": "https://assets.rbl.ms/69019974/origin.jpg",
+    "published": "2026-12-27T02:31:42+00:00",
+    "age_hours": 3.0,
     "score": 2,
     "rank": 4
    },
@@ -154,7 +154,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-25T10:30:00+00:00",
-    "age_hours": 42.1,
+    "age_hours": 43.0,
     "score": 6,
     "rank": 4
    },
@@ -167,7 +167,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-25T10:17:00+00:00",
-    "age_hours": 42.3,
+    "age_hours": 43.2,
     "score": 6,
     "rank": 4
    },
@@ -180,7 +180,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-25T09:45:00+00:00",
-    "age_hours": 42.9,
+    "age_hours": 43.8,
     "score": 6,
     "rank": 4
    }
@@ -195,7 +195,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/05/1200/675/president-trump-teaching-students-dance-move.jpg?ve=1&tl=1",
     "published": "2026-12-26T06:00:07-05:00",
-    "age_hours": 17.6,
+    "age_hours": 18.5,
     "score": 10,
     "rank": 10
    },
@@ -208,7 +208,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/jay-clayton-dni.jpg?ve=1&tl=1",
     "published": "2026-12-26T12:44:10-05:00",
-    "age_hours": 10.9,
+    "age_hours": 11.8,
     "score": 6,
     "rank": 7
    },
@@ -221,7 +221,7 @@
     "tier": "main",
     "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Ftrump-comp_8c3e6b.jpg?quality%3D90%26strip%3Dall",
     "published": "2026-12-26T10:41:07-05:00",
-    "age_hours": 12.9,
+    "age_hours": 13.8,
     "score": 6,
     "rank": 7
    },
@@ -234,7 +234,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/musa-nigeria-1.jpg?ve=1&tl=1",
     "published": "2026-12-25T11:00:09-05:00",
-    "age_hours": 36.6,
+    "age_hours": 37.5,
     "score": 9,
     "rank": 7
    },
@@ -247,20 +247,7 @@
     "tier": "main",
     "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F153082809.jpg?quality%3D90%26strip%3Dall",
     "published": "2026-12-26T04:52:09-05:00",
-    "age_hours": 18.8,
-    "score": 6,
-    "rank": 6
-   },
-   {
-    "title": "Best Of 2026: EXCLUSIVE — Talarico’s Pastor Says Jesus Didn’t Die For Sins, Slanders Virgin Mary",
-    "link": "https://www.dailywire.com/news/best-of-2026-exclusive-talaricos-pastor-says-jesus-didnt-die-for-sins-slanders-virgin-mary",
-    "summary": "A lesbian minister at James Talarico’s longtime church doubts Jesus ever existed, rejects the virgin birth, and believes Christ “didn’t die to save our sins,” according to undercover footage obtained by The Daily Wire. Rev. Babs Miller, minister to the parish…",
-    "source": "Daily Wire",
-    "section": "us",
-    "tier": "main",
-    "image": "https://dw-wp-production.imgix.net/2026/12/babs-2026-.jpg",
-    "published": "2026-12-26T05:00:34+00:00",
-    "age_hours": 23.6,
+    "age_hours": 19.6,
     "score": 6,
     "rank": 6
    },
@@ -273,7 +260,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/1200/675/ilahn-omar-back-on-hill.jpg?ve=1&tl=1",
     "published": "2026-12-26T20:04:09-05:00",
-    "age_hours": 3.6,
+    "age_hours": 4.4,
     "score": 2,
     "rank": 4
    },
@@ -286,7 +273,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/cordell-cleare-1851-seventh-ave-harlem-apartment.jpg?ve=1&tl=1",
     "published": "2026-12-26T19:30:55-05:00",
-    "age_hours": 4.1,
+    "age_hours": 5.0,
     "score": 2,
     "rank": 4
    },
@@ -299,7 +286,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/split-of-robert-garcia-and-a-cuban-flag.jpg?ve=1&tl=1",
     "published": "2026-12-26T18:27:44-05:00",
-    "age_hours": 5.2,
+    "age_hours": 6.0,
     "score": 2,
     "rank": 4
    },
@@ -312,20 +299,7 @@
     "tier": "main",
     "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F153109106.jpg?quality%3D90%26strip%3Dall",
     "published": "2026-12-26T17:28:27-05:00",
-    "age_hours": 6.1,
-    "score": 2,
-    "rank": 4
-   },
-   {
-    "title": "Ilhan Omar goes quiet as feds close in on her family’s finances and immigration history",
-    "link": "https://nypost.com/2026/12/26/us-news/ilhan-omar-scales-back-public-appearances-amid-federal-immigration-financial-investigations/",
-    "summary": "The once publicity-hungry politician has not conducted any town halls on since August, an analysis conducted by the Minnesota Star Tribune showed.",
-    "source": "NY Post",
-    "section": "us",
-    "tier": "main",
-    "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F153101270.jpg?quality%3D90%26strip%3Dall",
-    "published": "2026-12-26T16:32:46-05:00",
-    "age_hours": 7.1,
+    "age_hours": 7.0,
     "score": 2,
     "rank": 4
    },
@@ -338,7 +312,20 @@
     "tier": "main",
     "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fcrop-42845381.jpg?quality%3D90%26strip%3Dall",
     "published": "2026-12-26T13:50:51-05:00",
-    "age_hours": 9.8,
+    "age_hours": 10.7,
+    "score": 3,
+    "rank": 4
+   },
+   {
+    "title": "Eagles frontman Don Henley went past legal limit with $43K donation to anti-Israel PAC: fed",
+    "link": "https://nypost.com/2026/12/26/us-news/eagles-frontman-don-henley-went-past-legal-limit-with-43k-donation-to-anti-israel-pac-fed/",
+    "summary": "Eagles frontman Don Henley gave 43 donations to Citizens Against AIPAC Corruption, a group dedicated to countering the pro-Israel PAC during the midterms, campaign finance reports reveal.",
+    "source": "NY Post",
+    "section": "us",
+    "tier": "main",
+    "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F153027825-1.jpg?quality%3D90%26strip%3Dall",
+    "published": "2026-12-26T12:47:43-05:00",
+    "age_hours": 11.7,
     "score": 3,
     "rank": 4
    },
@@ -351,22 +338,35 @@
     "tier": "main",
     "image": "https://dw-wp-production.imgix.net/2026/12/Untitled-Design-42.jpg",
     "published": "2026-12-26T12:03:30+00:00",
-    "age_hours": 16.6,
+    "age_hours": 17.5,
     "score": 4,
     "rank": 4
    },
    {
-    "title": "Here’s What’s On The Democrats’ Christmas Wish List For 2027",
-    "link": "https://www.dailywire.com/news/whats-on-the-incoming-congresss-democratic-christmas-wish-list",
-    "summary": "The incoming Democratic Congress has a Christmas list a mile long, which has Republicans hoping Santa Trump will deliver a stocking full of vetoes. Incoming Senate Majority Leader Chuck Schumer (D-NY) this month unveiled Democrats’ sweeping agenda, which…",
+    "title": "Best Of 2026: EXCLUSIVE — Talarico’s Pastor Says Jesus Didn’t Die For Sins, Slanders Virgin Mary",
+    "link": "https://www.dailywire.com/news/best-of-2026-exclusive-talaricos-pastor-says-jesus-didnt-die-for-sins-slanders-virgin-mary",
+    "summary": "A lesbian minister at James Talarico’s longtime church doubts Jesus ever existed, rejects the virgin birth, and believes Christ “didn’t die to save our sins,” according to undercover footage obtained by The Daily Wire. Rev. Babs Miller, minister to the parish…",
     "source": "Daily Wire",
     "section": "us",
     "tier": "main",
-    "image": "https://dw-wp-production.imgix.net/2026/12/Gemini_Generated_Image_aabb7443d58febff-1-scaled.jpeg",
-    "published": "2026-12-25T05:00:48+00:00",
-    "age_hours": 47.6,
+    "image": "https://dw-wp-production.imgix.net/2026/12/babs-2026-.jpg",
+    "published": "2026-12-26T05:00:34+00:00",
+    "age_hours": 24.5,
     "score": 6,
     "rank": 4
+   },
+   {
+    "title": "Russia Renews Strikes On Kyiv Immediately After Christmas Truce Ends",
+    "link": "https://www.dailywire.com/news/russia-renews-strikes-on-kyiv-immediately-after-christmas-truce-ends",
+    "summary": "Russia launched a fresh barrage of missiles and drones against Ukraine shortly after a 48-hour Christmas ceasefire expired Friday night, killing at least one person in Kyiv, injuring more than a dozen others and knocking out water and electricity across parts…",
+    "source": "Daily Wire",
+    "section": "us",
+    "tier": "main",
+    "image": "https://dw-wp-production.imgix.net/2026/12/GettyImages-2310770153.jpg",
+    "published": "2026-12-26T09:44:43+00:00",
+    "age_hours": 19.8,
+    "score": 3,
+    "rank": 3
    }
   ],
   "world": [
@@ -379,9 +379,9 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/Ukraine-attack-Vladimir-Putin.jpg?ve=1&tl=1",
     "published": "2026-12-26T08:06:43-05:00",
-    "age_hours": 15.5,
+    "age_hours": 16.4,
     "score": 7,
-    "rank": 8
+    "rank": 7
    },
    {
     "title": "Scotland's proposed school guidance could push Christmas carols out of assemblies, Christian group warns",
@@ -392,7 +392,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/scotland-christmas-carols-school-assemblies.jpg?ve=1&tl=1",
     "published": "2026-12-25T20:43:40-05:00",
-    "age_hours": 26.9,
+    "age_hours": 27.8,
     "score": 9,
     "rank": 7
    },
@@ -405,22 +405,9 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/idf-beirut-strike-aftermath.jpg?ve=1&tl=1",
     "published": "2026-12-26T21:42:33-05:00",
-    "age_hours": 1.9,
+    "age_hours": 2.8,
     "score": 3,
     "rank": 6
-   },
-   {
-    "title": "Fire rips through retirement home, killing 14 on Christmas Day: report",
-    "link": "https://www.foxnews.com/world/fire-rips-through-retirement-home-killing-14-christmas-day",
-    "summary": "A Christmas Day fire tore through a Porto Belo retirement home in southern Brazil, killing 14 people after oxygen cylinders for oxygen therapy fueled the spread.",
-    "source": "Fox News",
-    "section": "world",
-    "tier": "main",
-    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/brazil-retirement-.png?ve=1&tl=1",
-    "published": "2026-12-26T16:17:32-05:00",
-    "age_hours": 7.3,
-    "score": 2,
-    "rank": 4
    },
    {
     "title": "Ukraine's Zelenskyy warns Russia could launch 'massive attack a few days before New Year’s'",
@@ -431,7 +418,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/zelenskiy-ukraine-interview-kyiv.jpg?ve=1&tl=1",
     "published": "2026-12-26T13:57:04-05:00",
-    "age_hours": 9.7,
+    "age_hours": 10.6,
     "score": 3,
     "rank": 4
    },
@@ -444,9 +431,22 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/09/931/523/cuba-power.png?ve=1&tl=1",
     "published": "2026-12-25T20:09:36-05:00",
-    "age_hours": 27.5,
+    "age_hours": 28.3,
     "score": 6,
     "rank": 4
+   },
+   {
+    "title": "Fire rips through retirement home, killing 14 on Christmas Day: report",
+    "link": "https://www.foxnews.com/world/fire-rips-through-retirement-home-killing-14-christmas-day",
+    "summary": "A Christmas Day fire tore through a Porto Belo retirement home in southern Brazil, killing 14 people after oxygen cylinders for oxygen therapy fueled the spread.",
+    "source": "Fox News",
+    "section": "world",
+    "tier": "main",
+    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/brazil-retirement-.png?ve=1&tl=1",
+    "published": "2026-12-26T16:17:32-05:00",
+    "age_hours": 8.2,
+    "score": 2,
+    "rank": 3
    },
    {
     "title": "US Navy warship spotted off Cuba on Christmas Eve as invasion fears mount",
@@ -457,9 +457,9 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/us-warship-cuba.jpg?ve=1&tl=1",
     "published": "2026-12-26T08:32:25-05:00",
-    "age_hours": 15.1,
+    "age_hours": 16.0,
     "score": 2,
-    "rank": 3
+    "rank": 2
    },
    {
     "title": "Kim Jong Un touts 'civilized life' at new ski resort opening near Chinese border",
@@ -470,7 +470,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/kim-jong-un-samjiyon-ski-resort-opening.jpg?ve=1&tl=1",
     "published": "2026-12-25T23:11:58-05:00",
-    "age_hours": 24.4,
+    "age_hours": 25.3,
     "score": 4,
     "rank": 2
    },
@@ -483,7 +483,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/12/1200/675/vladimir-putin-valery-gerasimov.jpg?ve=1&tl=1",
     "published": "2026-12-25T18:22:46-05:00",
-    "age_hours": 29.2,
+    "age_hours": 30.1,
     "score": 3,
     "rank": 1
    },
@@ -496,7 +496,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/russian-tanks-kyiv.jpg?ve=1&tl=1",
     "published": "2026-12-25T10:27:46-05:00",
-    "age_hours": 37.2,
+    "age_hours": 38.0,
     "score": 3,
     "rank": 1
    },
@@ -509,7 +509,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/04/931/523/TRINIDAD-TOBAGO-TRAVEL-ADVISORY-CRIME-TERRORISM-WHAT-TO-KNOW-4.jpeg?ve=1&tl=1",
     "published": "2026-12-25T18:15:50-05:00",
-    "age_hours": 29.4,
+    "age_hours": 30.2,
     "score": 2,
     "rank": 0
    },
@@ -522,7 +522,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/Hossein-Mohebbi.jpg?ve=1&tl=1",
     "published": "2026-12-25T14:15:48-05:00",
-    "age_hours": 33.4,
+    "age_hours": 34.2,
     "score": 2,
     "rank": 0
    }
@@ -537,9 +537,61 @@
     "tier": "main",
     "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273256_w_550_367.jpg?v=20261226122846",
     "published": "2026-12-26T12:25:07-05:00",
-    "age_hours": 11.2,
+    "age_hours": 12.1,
     "score": 9,
     "rank": 10
+   },
+   {
+    "title": "Rome, the 'Eternal City,' fell in 410. What this teaches us about God's Kingdom",
+    "link": "https://www.christianpost.com/voices/rome-the-eternal-city-fell-lessons-on-gods-kingdom.html",
+    "summary": "When the Visigoths plundered Rome in 410, Jerome wept and refugees asked whether Christianity was to blame. Augustine's answer still speaks to anyone whose world is shaking.",
+    "source": "Christian Post",
+    "section": "faith",
+    "tier": "main",
+    "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273246_w_550_367_507_273.jpg?v=20261226234321",
+    "published": "2026-12-27T00:05:14-05:00",
+    "age_hours": 0.4,
+    "score": 5,
+    "rank": 8
+   },
+   {
+    "title": "How AI surveillance could quietly erode Christian witness",
+    "link": "https://www.christianpost.com/voices/how-ai-surveillance-could-quietly-erode-christian-witness.html",
+    "summary": "Surveillance can shape how people act, but it can't produce holiness. As digital technology watches us more closely, Christians face a quiet temptation to settle for what the world finds agreeable.",
+    "source": "Christian Post",
+    "section": "faith",
+    "tier": "main",
+    "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273248_w_550_367_559_324.jpg?v=20261226234249",
+    "published": "2026-12-27T00:03:21-05:00",
+    "age_hours": 0.5,
+    "score": 5,
+    "rank": 8
+   },
+   {
+    "title": "5 Easy Ways to Get Back in the Bible This Holiday Season",
+    "link": "https://www.christianity.com/wiki/holidays/5-easy-ways-to-get-back-in-the-bible-this-holiday-season.html",
+    "summary": "",
+    "source": "Christianity.com",
+    "section": "faith",
+    "tier": "main",
+    "image": "https://i.swncdn.com/media/950w/via/images/2023/12/08/33880/33880-pexels-denis-gvozdov_source_file.jpg",
+    "published": "2026-12-27T00:00:00-05:00",
+    "age_hours": 0.5,
+    "score": 5,
+    "rank": 8
+   },
+   {
+    "title": "10 notable Christian leaders, influencers who died in 2026",
+    "link": "https://www.christianpost.com/news/10-notable-christian-church-leaders-influencers-who-died-in-2026.html",
+    "summary": "Here are 10 notable Christian leaders and influencers who died in 2026. They preached to crowds, led worship, built television networks and carried the Gospel to children around the world. Some also drew intense scrutiny.",
+    "source": "Christian Post",
+    "section": "faith",
+    "tier": "main",
+    "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273224_w_550_367_579_355.jpg?v=20261227001711",
+    "published": "2026-12-27T00:00:10-05:00",
+    "age_hours": 0.5,
+    "score": 5,
+    "rank": 8
    },
    {
     "title": "Have some Christmas courage, like China's Christians",
@@ -550,9 +602,61 @@
     "tier": "main",
     "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273245_w_550_308_680_330.jpg?v=20261226001552",
     "published": "2026-12-26T00:07:09-05:00",
-    "age_hours": 23.5,
+    "age_hours": 24.4,
     "score": 8,
-    "rank": 8
+    "rank": 6
+   },
+   {
+    "title": "7 New Year's Resolutions That Are Outside the Box",
+    "link": "https://www.christianity.com/wiki/holidays/7-new-years-resolutions-that-are-outside-the-box.html",
+    "summary": "",
+    "source": "Christianity.com",
+    "section": "faith",
+    "tier": "main",
+    "image": "https://i.swncdn.com/media/950w/via/images/2022/12/08/28688/28688-istockgetty-images-plusalvaro-moreno-perez_source_file.jpg",
+    "published": "2026-12-27T00:05:00-05:00",
+    "age_hours": 0.4,
+    "score": 2,
+    "rank": 5
+   },
+   {
+    "title": "The Simple Secret to a Great New Year - New Year Devotional - December 27",
+    "link": "https://www.christianity.com/devotionals/todays-devotionals/new-year-devotional-december-26.html",
+    "summary": "To experience a great year, just do what Jesus said, Seek first His kingdom and His righteousness.",
+    "source": "Christianity.com",
+    "section": "faith",
+    "tier": "main",
+    "image": "https://media.swncdn.com/via/images/2025/11/24/44387/44387-gettyimages-2235596084_source_file.jpg",
+    "published": "2026-12-27T00:05:00-05:00",
+    "age_hours": 0.4,
+    "score": 2,
+    "rank": 5
+   },
+   {
+    "title": "10 ways Jesus lived and prayed the Scriptures",
+    "link": "https://www.christianpost.com/voices/10-ways-jesus-lived-and-prayed-the-scriptures.html",
+    "summary": "Jesus did not simply pray; He lived and prayed the Scriptures. If we want the authority, intimacy and alignment that marked His life, we must recover this ancient path.",
+    "source": "Christian Post",
+    "section": "faith",
+    "tier": "main",
+    "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273250_w_550_367_533_340.jpg?v=20261226234159",
+    "published": "2026-12-27T00:03:52-05:00",
+    "age_hours": 0.4,
+    "score": 2,
+    "rank": 5
+   },
+   {
+    "title": "What Psalm 91’s Popularity Reveals about Our Need for God",
+    "link": "https://www.christianity.com/wiki/current-events/psalm-91-popularity-gods-protection-refuge.html",
+    "summary": "",
+    "source": "Christianity.com",
+    "section": "faith",
+    "tier": "main",
+    "image": "https://i.swncdn.com/media/950w/via/9280-gettyimages-1139690005-sergioyoneda.jpg",
+    "published": "2026-12-27T00:01:00-05:00",
+    "age_hours": 0.5,
+    "score": 2,
+    "rank": 5
    },
    {
     "title": "James Talarico’s church alters Christmas hymns, omitting Jesus as King, Lord",
@@ -563,60 +667,8 @@
     "tier": "main",
     "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273254_w_550_335_456_179.jpg?v=20261226112833",
     "published": "2026-12-26T11:25:12-05:00",
-    "age_hours": 12.2,
+    "age_hours": 13.1,
     "score": 4,
-    "rank": 5
-   },
-   {
-    "title": "The 10 Best Christian Moves of 2026",
-    "link": "https://www.christianity.com/wiki/current-events/the-10-best-christian-moves-of-2026.html",
-    "summary": "",
-    "source": "Christianity.com",
-    "section": "faith",
-    "tier": "main",
-    "image": "https://i.swncdn.com/media/950w/via/images/2024/11/21/38962/38962-text-article-image-1200-x-627-px-18_source_file.jpg",
-    "published": "2026-12-26T00:03:00-05:00",
-    "age_hours": 23.6,
-    "score": 5,
-    "rank": 5
-   },
-   {
-    "title": "‘God’s Kingdom is growing’: FCA saw nearly 50K decisions for Christ during latest fiscal year",
-    "link": "https://www.christianpost.com/news/fca-saw-nearly-50k-decisions-for-christ-during-latest-fiscal-year.html",
-    "summary": "The Fellowship of Christian Athletes, an international Christian athlete outreach organization, has reported almost 50,000 decisions to follow Jesus Christ during its most recent fiscal year.",
-    "source": "Christian Post",
-    "section": "faith",
-    "tier": "main",
-    "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273201_w_550_389_473_128.jpg?v=20261226001814",
-    "published": "2026-12-26T00:01:10-05:00",
-    "age_hours": 23.6,
-    "score": 5,
-    "rank": 5
-   },
-   {
-    "title": "Archaeologists reach floor of Sudan's 'Great Church of Jesus,' largest church in medieval Nubia",
-    "link": "https://www.christianpost.com/news/archaeologists-uncover-huge-medieval-church-in-sudan-desert.html",
-    "summary": "Archaeologists excavating the remains of a monumental church in northern Sudan have uncovered new evidence of the scale and influence of one of Africa’s medieval Christian kingdoms, bringing renewed attention to a period of the continent’s religious history…",
-    "source": "Christian Post",
-    "section": "faith",
-    "tier": "main",
-    "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273252_w_550_363_528_265.jpg?v=20261225172208",
-    "published": "2026-12-25T16:56:59-05:00",
-    "age_hours": 30.7,
-    "score": 7,
-    "rank": 5
-   },
-   {
-    "title": "'American Gospel' filmmaker claims Bethel's 'prophetic culture' produces false prophets",
-    "link": "https://www.christianpost.com/news/american-gospel-filmmaker-signs-wonders-overshadow-the-gospel.html",
-    "summary": "Filmmaker Brandon Kimber argues that movements emphasizing the pursuit of signs and wonders often adopt a man-centered approach to faith that distracts Christians from the Gospel message by focusing on human achievements instead of Christ’s divine identity…",
-    "source": "Christian Post",
-    "section": "faith",
-    "tier": "main",
-    "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/31/273123_w_550_367_635_292.jpg?v=20261225165608",
-    "published": "2026-12-25T12:01:24-05:00",
-    "age_hours": 35.6,
-    "score": 7,
     "rank": 5
    },
    {
@@ -644,19 +696,6 @@
     "rank": 5
    },
    {
-    "title": "IDF general says at High Court hearing that he’s ‘ashamed’ of military’s failure to stop violence in Judea and Samaria",
-    "link": "https://www.christianpost.com/news/idf-general-ashamed-of-failure-to-stop-violence-in-west-bank.html",
-    "summary": "The IDF general responsible for Judea and Samaria told the High Court of Justice he was “ashamed” of the military’s failure to rein in the attacks against Palestinian civilians by radical settler activists in a first hearing on the issue.",
-    "source": "Christian Post",
-    "section": "faith",
-    "tier": "main",
-    "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273255_w_550_367_364_215.jpg?v=20261226113412",
-    "published": "2026-12-26T11:33:09-05:00",
-    "age_hours": 12.1,
-    "score": 3,
-    "rank": 4
-   },
-   {
     "title": "Faith In Action | Episode #10 | Highs and Lows of 2026",
     "link": "https://www.christian.org.uk/resource/faith-in-action-episode-10-highs-and-lows-of-2026/",
     "summary": "",
@@ -667,48 +706,270 @@
     "published": "",
     "score": 4,
     "rank": 4
-   },
-   {
-    "title": "'Attack on Christianity': GOP lawmakers slam satanic Christmas display in Wisconsin Capitol",
-    "link": "https://www.christianpost.com/news/gop-lawmakers-slam-satanic-displays-in-wisconsin-state-capitol.html",
-    "summary": "Republican lawmakers shared photos this week of a satanic display in the Wisconsin state Capitol, calling it an “attack on Christianity” just days before Christmas.",
-    "source": "Christian Post",
-    "section": "faith",
-    "tier": "main",
-    "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273238_w_550_413_588_437.jpg?v=20261225112335",
-    "published": "2026-12-25T00:52:09-05:00",
-    "age_hours": 46.8,
-    "score": 5,
-    "rank": 3
-   },
-   {
-    "title": "5 Verses from the Bible That Illuminate the Meaning of Christmas",
-    "link": "https://www.christianity.com/wiki/holidays/5-verses-from-the-bible-that-illuminate-the-meaning-of-christmas.html",
-    "summary": "",
-    "source": "Christianity.com",
-    "section": "faith",
-    "tier": "main",
-    "image": "https://i.swncdn.com/media/950w/via/images/2023/11/29/33780/33780-unsplashjessica-fadal_source_file.jpg",
-    "published": "2026-12-25T00:06:00-05:00",
-    "age_hours": 47.5,
-    "score": 5,
-    "rank": 3
-   },
-   {
-    "title": "10 Bible Characters Who Are Important in the Christmas Story",
-    "link": "https://www.christianity.com/wiki/holidays/10-bible-characters-who-are-important-in-the-christmas-story.html",
-    "summary": "",
-    "source": "Christianity.com",
-    "section": "faith",
-    "tier": "main",
-    "image": "https://i.swncdn.com/media/950w/via/images/2022/12/19/28816/28816-istockgetty-images-plusmanaemedia-1_source_file.jpg",
-    "published": "2026-12-25T00:03:00-05:00",
-    "age_hours": 47.6,
-    "score": 5,
-    "rank": 3
    }
   ],
-  "video": [],
+  "video": [
+   {
+    "title": "Inside a Downtown Vancouver Corner Store 🇨🇦",
+    "link": "https://www.youtube.com/shorts/y0OKU6Qeykk",
+    "summary": "Watch the full investigation https://www.youtube.com/watch?v=1-XqAypPQVw&t=697s",
+    "source": "Nick Shirley",
+    "section": "video",
+    "tier": "main",
+    "image": "https://i2.ytimg.com/vi/y0OKU6Qeykk/hqdefault.jpg",
+    "published": "2026-12-27T01:10:17+00:00",
+    "age_hours": 4.3,
+    "score": 2,
+    "rank": 2
+   },
+   {
+    "title": "Violent Anti-Government Clashes In Israel - IDF Kills Hezbollah Army Leader | BREAKING",
+    "link": "https://www.youtube.com/watch?v=e5mH-Xbi2pg",
+    "summary": "🔴 Use promo code CHRISTMAS to get 50% off Tousi TV+ Annual Memberships: https://tousitvplus.tv/annual-plan ⭐ Explore Tousi Capital: https://tousicapital.com X: @TousiTVOfficial Instagram: @TousiTV TikTok: @TousiTVOfficial",
+    "source": "Tousi TV",
+    "section": "video",
+    "tier": "main",
+    "image": "https://i2.ytimg.com/vi/e5mH-Xbi2pg/hqdefault.jpg",
+    "published": "2026-12-26T22:36:20+00:00",
+    "age_hours": 6.9,
+    "score": 3,
+    "rank": 3
+   },
+   {
+    "title": "Families Across America Thank President Trump For Trump Accounts",
+    "link": "https://www.youtube.com/watch?v=Na7mk6liFg8",
+    "summary": "A HISTORIC INVESTMENT IN AMERICA’S CHILDREN! 🇺🇸 Trump Accounts are here, and families across America are thanking President Trump for helping jumpstart their children’s American Dream! Claim yours today on the App Store or at TrumpAccounts.gov",
+    "source": "The White House",
+    "section": "video",
+    "tier": "main",
+    "image": "https://i3.ytimg.com/vi/Na7mk6liFg8/hqdefault.jpg",
+    "published": "2026-12-26T17:45:40+00:00",
+    "age_hours": 11.7,
+    "score": 6,
+    "rank": 6
+   },
+   {
+    "title": "Zia Yusuf warns the government is treating migrant \"invaders\" more generously than its own people",
+    "link": "https://www.youtube.com/watch?v=yy6urCMfeBg",
+    "summary": "Reform UK Home Affairs Spokesman Zia Yusuf slams the 'Uniparty' over its record on illegal migration after the Conservative Party issued new analysis revealing £31 million is being spent on asylum accommodation over the 12 days of Christmas. He also…",
+    "source": "Reform UK",
+    "section": "video",
+    "tier": "main",
+    "image": "https://i2.ytimg.com/vi/yy6urCMfeBg/hqdefault.jpg",
+    "published": "2026-12-26T16:21:58+00:00",
+    "age_hours": 13.1,
+    "score": 12,
+    "rank": 12
+   },
+   {
+    "title": "We donated 15,000 meals to the kids!",
+    "link": "https://www.youtube.com/shorts/ogVIDHj3e9U",
+    "summary": "",
+    "source": "Nick Shirley",
+    "section": "video",
+    "tier": "main",
+    "image": "https://i4.ytimg.com/vi/ogVIDHj3e9U/hqdefault.jpg",
+    "published": "2026-12-25T23:58:53+00:00",
+    "age_hours": 29.5,
+    "score": 2,
+    "rank": 2
+   },
+   {
+    "title": "They Handed Nick Shirley a Warning About HIMSELF 💀",
+    "link": "https://www.youtube.com/shorts/lQrHDpcIkAE",
+    "summary": "Watch the full investigation https://www.youtube.com/watch?v=1-XqAypPQVw&t=697s",
+    "source": "Nick Shirley",
+    "section": "video",
+    "tier": "main",
+    "image": "https://i1.ytimg.com/vi/lQrHDpcIkAE/hqdefault.jpg",
+    "published": "2026-12-25T04:00:32+00:00",
+    "age_hours": 49.5,
+    "score": 2,
+    "rank": 2
+   },
+   {
+    "title": "President Trump and the First Lady Participate in Calls to Service Members",
+    "link": "https://www.youtube.com/watch?v=GlD2m7b3IU0",
+    "summary": "Palm Beach, FL",
+    "source": "The White House",
+    "section": "video",
+    "tier": "main",
+    "image": "https://i4.ytimg.com/vi/GlD2m7b3IU0/hqdefault.jpg",
+    "published": "2026-12-25T01:22:49+00:00",
+    "age_hours": 52.1,
+    "score": 6,
+    "rank": 6
+   },
+   {
+    "title": "IRGC Admit Defeat In Iran - Israel Launch Strikes On Hezbollah | BREAKING",
+    "link": "https://www.youtube.com/watch?v=ShHAwTUj9a8",
+    "summary": "🔴 Use promo code CHRISTMAS to get 50% off Tousi TV+ Annual Memberships: https://tousitvplus.tv/annual-plan ⭐ Explore Tousi Capital: https://tousicapital.com X: @TousiTVOfficial Instagram: @TousiTV TikTok: @TousiTVOfficial",
+    "source": "Tousi TV",
+    "section": "video",
+    "tier": "main",
+    "image": "https://i4.ytimg.com/vi/ShHAwTUj9a8/hqdefault.jpg",
+    "published": "2026-12-24T19:55:20+00:00",
+    "age_hours": 57.6,
+    "score": 3,
+    "rank": 3
+   },
+   {
+    "title": "Reform MP reacts as BBC and Gaza mob 'IGNORE' Islamist mass murder of Christians",
+    "link": "https://www.youtube.com/watch?v=EYJXnuEPY30",
+    "summary": "Reform UK MP Danny Kruger reacts to the BBC and British government's lack of action following attacks by Islamists that have killed many Christians in recent days. In contrast to the BBC and Labour's obsession with Gaza, they have been accused of…",
+    "source": "Reform UK",
+    "section": "video",
+    "tier": "main",
+    "image": "https://i2.ytimg.com/vi/EYJXnuEPY30/hqdefault.jpg",
+    "published": "2026-12-24T11:00:38+00:00",
+    "age_hours": 66.5,
+    "score": 9,
+    "rank": 9
+   },
+   {
+    "title": "Reform UK MP fears Andy Burnham \"inspired\" by dictators amid ATTACKS on democracy",
+    "link": "https://www.youtube.com/watch?v=uq_ZGNlSLtA",
+    "summary": "Richard Tice tears into Andy Burnham after the Prime Minister praised Communist China’s “clear direction” and appeared to take inspiration from Beijing’s five-year plans. Tice brands the remarks “utterly bizarre” and says looking to an authoritarian regime…",
+    "source": "Reform UK",
+    "section": "video",
+    "tier": "main",
+    "image": "https://i2.ytimg.com/vi/uq_ZGNlSLtA/hqdefault.jpg",
+    "published": "2026-12-23T12:30:29+00:00",
+    "age_hours": 89.0,
+    "score": 7,
+    "rank": 7
+   },
+   {
+    "title": "President Trump Greets the Prime Minister of the State of Israel",
+    "link": "https://www.youtube.com/watch?v=2kWoiE3_qZs",
+    "summary": "Palm Beach, FL",
+    "source": "The White House",
+    "section": "video",
+    "tier": "main",
+    "image": "https://i3.ytimg.com/vi/2kWoiE3_qZs/hqdefault.jpg",
+    "published": "2026-12-23T11:40:23+00:00",
+    "age_hours": 89.8,
+    "score": 7,
+    "rank": 7
+   },
+   {
+    "title": "President Trump Participates in a Working Visit with the Prime Minister of the State of Israel",
+    "link": "https://www.youtube.com/watch?v=9YoC172HTyA",
+    "summary": "Palm Beach, FL",
+    "source": "The White House",
+    "section": "video",
+    "tier": "main",
+    "image": "https://i2.ytimg.com/vi/9YoC172HTyA/hqdefault.jpg",
+    "published": "2026-12-22T23:48:31+00:00",
+    "age_hours": 101.7,
+    "score": 7,
+    "rank": 7
+   },
+   {
+    "title": "U.S. Strikes IRGC Ships As Trump Plans 'Iran War' With Eisenkot | LIVE Coverage",
+    "link": "https://www.youtube.com/watch?v=ukO_m925uDc",
+    "summary": "🔴 Become a member of Tousi TV+ at https://tousi.tv ⭐ Explore Tousi Capital: https://tousicapital.com X: @TousiTVOfficial Instagram: @TousiTV TikTok: @TousiTVOfficial",
+    "source": "Tousi TV",
+    "section": "video",
+    "tier": "main",
+    "image": "https://i2.ytimg.com/vi/ukO_m925uDc/hqdefault.jpg",
+    "published": "2026-12-22T23:10:27+00:00",
+    "age_hours": 102.3,
+    "score": 6,
+    "rank": 6
+   },
+   {
+    "title": "Brits react to Reform UK visa BAN from 5 countries to stop CRIMINAL migrants flooding Britain",
+    "link": "https://www.youtube.com/watch?v=Bk6vTGFKPM8",
+    "summary": "Brits fume over Labour and the Tories' betrayal of the British people by flinging open our borders to criminals from around the world. Reform UK will declare an immigration emergency and ban all visas from five countries, whose citizens disproportionately…",
+    "source": "Reform UK",
+    "section": "video",
+    "tier": "main",
+    "image": "https://i3.ytimg.com/vi/Bk6vTGFKPM8/hqdefault.jpg",
+    "published": "2026-12-22T08:26:45+00:00",
+    "age_hours": 117.1,
+    "score": 8,
+    "rank": 8
+   },
+   {
+    "title": "Trump Assassinates IRGC Leaders As Regime In Iran Prepares Retaliation | BREAKING",
+    "link": "https://www.youtube.com/watch?v=9H7CTbUsrAQ",
+    "summary": "🔴 Become a member of Tousi TV+ at https://tousi.tv ⭐ Explore Tousi Capital: https://tousicapital.com X: @TousiTVOfficial Instagram: @TousiTV TikTok: @TousiTVOfficial",
+    "source": "Tousi TV",
+    "section": "video",
+    "tier": "main",
+    "image": "https://i2.ytimg.com/vi/9H7CTbUsrAQ/hqdefault.jpg",
+    "published": "2026-12-21T20:39:52+00:00",
+    "age_hours": 128.8,
+    "score": 6,
+    "rank": 6
+   },
+   {
+    "title": "Is AI About to Break Bitcoin? | Nigel Farage Speaks to Bitcoin Pioneer Adam Back.",
+    "link": "https://www.youtube.com/watch?v=7foYvCN28E8",
+    "summary": "Is AI about to break Bitcoin? After a sharp drop in the crypto market and warnings over encryption security, Nigel Farage sits down with British cryptographer, Blockstream CEO, and Bitcoin pioneer Adam Back to separate the facts from the panic. With around 8…",
+    "source": "Nigel Farage",
+    "section": "video",
+    "tier": "main",
+    "image": "https://i4.ytimg.com/vi/7foYvCN28E8/hqdefault.jpg",
+    "published": "2026-12-17T16:32:48+00:00",
+    "age_hours": 229.0,
+    "score": 6,
+    "rank": 6
+   },
+   {
+    "title": "Farage EXPOSES Labour's BBC Tax.",
+    "link": "https://www.youtube.com/watch?v=aRl94A3-7Qg",
+    "summary": "Christmas is a time for giving - not for taking. Yet that is exactly what this government is doing with their BBC tax. Reform will fight this every step of the way.",
+    "source": "Nigel Farage",
+    "section": "video",
+    "tier": "main",
+    "image": "https://i2.ytimg.com/vi/aRl94A3-7Qg/hqdefault.jpg",
+    "published": "2026-12-16T13:16:42+00:00",
+    "age_hours": 256.2,
+    "score": 7,
+    "rank": 7
+   },
+   {
+    "title": "Farage SLAMS Burnham's Extortionate BBC Tax.",
+    "link": "https://www.youtube.com/watch?v=gl1tyOPjyeA",
+    "summary": "It's happening. Burnham is making everyone pay his extortionate £150 BBC tax. The Tories are no better. They want to keep the current BBC licence fee. Only Reform will abolish it entirely.",
+    "source": "Nigel Farage",
+    "section": "video",
+    "tier": "main",
+    "image": "https://i4.ytimg.com/vi/gl1tyOPjyeA/hqdefault.jpg",
+    "published": "2026-12-16T11:30:45+00:00",
+    "age_hours": 258.0,
+    "score": 7,
+    "rank": 7
+   },
+   {
+    "title": "2nd POV: Nick Shirley Stops President Trump",
+    "link": "https://www.youtube.com/shorts/eQuppChgn-E",
+    "summary": "",
+    "source": "Nick Shirley",
+    "section": "video",
+    "tier": "main",
+    "image": "https://i2.ytimg.com/vi/eQuppChgn-E/hqdefault.jpg",
+    "published": "2026-12-14T18:00:04+00:00",
+    "age_hours": 299.5,
+    "score": 6,
+    "rank": 6
+   },
+   {
+    "title": "Christmas in Clacton with Nigel Farage.",
+    "link": "https://www.youtube.com/watch?v=LNZbDtjHtdY",
+    "summary": "This is what a day in Clacton looks like with Christmas just around the corner.",
+    "source": "Nigel Farage",
+    "section": "video",
+    "tier": "main",
+    "image": "https://i1.ytimg.com/vi/LNZbDtjHtdY/hqdefault.jpg",
+    "published": "2026-12-13T18:17:10+00:00",
+    "age_hours": 323.2,
+    "score": 6,
+    "rank": 6
+   }
+  ],
   "tommy": [
    {
     "title": "Prince Harry’s ex-girlfriend Chelsy Davy shows off young family in rare personal photo",
@@ -719,7 +980,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-27T03:46:00+00:00",
-    "age_hours": 0.9,
+    "age_hours": 1.7,
     "score": 2,
     "rank": 2
    },
@@ -732,7 +993,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-27T01:22:55+00:00",
-    "age_hours": 3.2,
+    "age_hours": 4.1,
     "score": 2,
     "rank": 2
    },
@@ -745,7 +1006,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-26T18:00:00+00:00",
-    "age_hours": 10.6,
+    "age_hours": 11.5,
     "score": 2,
     "rank": 2
    },
@@ -758,7 +1019,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-26T18:02:22+00:00",
-    "age_hours": 10.6,
+    "age_hours": 11.5,
     "score": 2,
     "rank": 2
    },
@@ -771,7 +1032,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-26T12:10:46+00:00",
-    "age_hours": 16.4,
+    "age_hours": 17.3,
     "score": 2,
     "rank": 2
    },
@@ -784,7 +1045,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-25T15:12:21+00:00",
-    "age_hours": 37.4,
+    "age_hours": 38.3,
     "score": 2,
     "rank": 2
    },
@@ -797,7 +1058,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-25T13:07:00+00:00",
-    "age_hours": 39.5,
+    "age_hours": 40.4,
     "score": 2,
     "rank": 2
    },
@@ -810,7 +1071,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-25T10:26:44+00:00",
-    "age_hours": 42.2,
+    "age_hours": 43.1,
     "score": 6,
     "rank": 6
    },
@@ -823,7 +1084,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-25T10:03:26+00:00",
-    "age_hours": 42.6,
+    "age_hours": 43.5,
     "score": 2,
     "rank": 2
    },
@@ -836,7 +1097,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-25T06:24:34+00:00",
-    "age_hours": 46.2,
+    "age_hours": 47.1,
     "score": 2,
     "rank": 2
    },
@@ -849,9 +1110,22 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-25T05:06:54+00:00",
-    "age_hours": 47.5,
+    "age_hours": 48.4,
     "score": 5,
     "rank": 5
+   },
+   {
+    "title": "Archbishop to warn world ‘teeters precariously on brink of disaster’ in Christmas message",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOLTBIb1NYbmNheFVFSU5Fd1F5MS1iVnFIYXo4RU11X1B2WElGT3p4aUtXUHFnVm93WmVsT2c2Z19RSF81Wmd1c2c4cEM0RGtGMXV3b2NzdWtjTUJNV21URzBJdXhDbnVveUVrRDk5THc4TFE4M0ViVnVwU1YwSlgxQW5kTVZxcUJ2c21ZVnY5eFk4NEFBMjJaQVF4cTJSZk1DUHNMTUl1aTF0bUF4OER6YlZoSEdXM3M?oc=5",
+    "summary": "",
+    "source": "Newswav",
+    "section": "tommy",
+    "tier": "main",
+    "image": "",
+    "published": "2026-12-25T00:01:30+00:00",
+    "age_hours": 53.5,
+    "score": 2,
+    "rank": 2
    },
    {
     "title": "Trump in 'Nazi row' after claims two of his relatives joined Adolf Hitler's party",
@@ -862,7 +1136,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-23T22:52:00+00:00",
-    "age_hours": 77.8,
+    "age_hours": 78.6,
     "score": 6,
     "rank": 6
    },
@@ -875,22 +1149,9 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-22T12:06:00+00:00",
-    "age_hours": 112.5,
+    "age_hours": 113.4,
     "score": 7,
     "rank": 7
-   },
-   {
-    "title": "Why The Far-Right Weaponises Christianity｜The Rest Is Politics: Leading",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOT1FqWkkwVW5pdDRtc210S0RTN2xNeEY1VERLOG96VzYxVFlFNlF3b2lzRWJnR0tlR0ZkamlFX2hUd3k2dzE1dGlJbVpQdmdqcFp6Sy1qSWhOSzgwSTBr?oc=5",
-    "summary": "",
-    "source": "finance.biggo.com",
-    "section": "tommy",
-    "tier": "main",
-    "image": "",
-    "published": "2026-12-21T18:00:07+00:00",
-    "age_hours": 130.6,
-    "score": 5,
-    "rank": 5
    }
   ],
   "wars": [
@@ -903,7 +1164,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-27T03:00:00+00:00",
-    "age_hours": 1.6,
+    "age_hours": 2.5,
     "score": 4,
     "rank": 4
    },
@@ -916,7 +1177,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-27T02:38:20+00:00",
-    "age_hours": 2.0,
+    "age_hours": 2.9,
     "score": 4,
     "rank": 4
    },
@@ -929,7 +1190,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-27T02:38:44+00:00",
-    "age_hours": 2.0,
+    "age_hours": 2.9,
     "score": 4,
     "rank": 4
    },
@@ -942,7 +1203,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-26T23:20:00+00:00",
-    "age_hours": 5.3,
+    "age_hours": 6.2,
     "score": 6,
     "rank": 6
    },
@@ -955,7 +1216,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-26T23:08:03+00:00",
-    "age_hours": 5.5,
+    "age_hours": 6.4,
     "score": 4,
     "rank": 4
    },
@@ -968,7 +1229,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-26T21:57:41+00:00",
-    "age_hours": 6.7,
+    "age_hours": 7.5,
     "score": 4,
     "rank": 4
    },
@@ -981,7 +1242,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-26T21:37:20+00:00",
-    "age_hours": 7.0,
+    "age_hours": 7.9,
     "score": 4,
     "rank": 4
    },
@@ -994,22 +1255,35 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-26T20:57:02+00:00",
-    "age_hours": 7.7,
+    "age_hours": 8.6,
     "score": 4,
     "rank": 4
    },
    {
-    "title": "Trump’s ‘energy dominance’ doctrine clashes with reality",
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMFJxQkJWdTRQRC13LXFmRVBmRmIwSm5WSG1OX3I2YnoyaHVsa29MVnVkNy04Q3RNRHVRNXlTZ1NwZ1ZQUWY2SVlMRGxqMmNMaFZyWkVNRnRVNS1RZkxaSVFCSEkxN1FjWDJCQ2laRjJDYkhsRDRNQjIyR0NScWV4OHVURHhaLUdPcUJwQ0NTbkg?oc=5",
+    "title": "Ethiopia Voices Concern Over Border Fighting, Rejects Claims Linking It to Sudan’s RSF",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSVp4QW5ZWEFvdHpjQjR4OTFBQnVGUkRibHQ5NWRaSDhiSDV4dnhQN3A4QUxQWDhaQXQ0Z3JyLUw4cWFUcGxxZ2JCUXNQWlMwdXhuVjVJeXZhbmpOVXprZGpwckFFRjd4RDAwTDlHa3BBSkt6WGo2T0k1QUluVUZYQjUyeWFJRkdyTHJKQVhRaGZJMVF6QjVWOWx0SlJhWkItOXBmWkhnRVE?oc=5",
     "summary": "",
-    "source": "Stagecraft and Statecraft",
+    "source": "Borkena",
     "section": "wars",
     "tier": "main",
     "image": "",
-    "published": "2026-12-26T18:36:05+00:00",
-    "age_hours": 10.0,
-    "score": 7,
-    "rank": 7
+    "published": "2026-12-26T19:37:39+00:00",
+    "age_hours": 9.9,
+    "score": 4,
+    "rank": 4
+   },
+   {
+    "title": "Sudan Closes Al-Qallabat Crossing Amid Disputed Border Fighting: who 7 outlets blamed",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQM0lPSkctVVh6WXpoT0VPWUZ2WUF0SnFaYnhUZldIZE9WRFFWSWFiOE5NZVkwb3dMa0F3ZTVON3pDRmlBdENCSEpXbm5SZmVtTTFOX3BiU3dzcW00X0Vfb1BkNmNRb1g5RWtlUi1ER3Myd2RnMVJYeTVLNnJPYUNwYk5IZDhwRV9WWDhFMUc1Vkt2eVNiMHNjNFlacHMtTFlVYWpqTDVfS2dVXzdIdFZhdWlNZlNTMG8ySktzRXhmSmZWQnE2eDhxb2cxaXJXenVwS0xz?oc=5",
+    "summary": "",
+    "source": "NewsCord",
+    "section": "wars",
+    "tier": "main",
+    "image": "",
+    "published": "2026-12-26T18:23:35+00:00",
+    "age_hours": 11.1,
+    "score": 4,
+    "rank": 4
    },
    {
     "title": "US Senator Condemns Trump’s ‘Illegal War’ on Iran, Demands Its End",
@@ -1020,7 +1294,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-26T12:47:51+00:00",
-    "age_hours": 15.8,
+    "age_hours": 16.7,
     "score": 6,
     "rank": 6
    },
@@ -1033,7 +1307,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-26T00:11:52+00:00",
-    "age_hours": 28.4,
+    "age_hours": 29.3,
     "score": 7,
     "rank": 7
    },
@@ -1046,22 +1320,9 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-25T12:18:00+00:00",
-    "age_hours": 40.3,
+    "age_hours": 41.2,
     "score": 6,
     "rank": 6
-   },
-   {
-    "title": "‘We pray to stop war’: Gaza’s Christians mark Christmas amid uncertainty",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaWZPM3l6SFhFZGJFc0FoRVFjUDM4c0hvMklxa2RReVRZbUNYU3lRS0F1VVNJVUlPNWh1aVNsLUhGQVc3MEYwYmpTTzBKWFJCc2lUZGd6Y212RlF0bi05aS1YZDU1S2N5Nml1ZUJSbGhqNVJrTWVKMHdtYW5uVnNyTU5JeXF6dXVIZllHbF9Vak5NYm5RSHM1VXV6MGtDU1hMN1VYMXctS2VXdmROTWRj0gG0AUFVX3lxTE1JZnBLWmxHc3dYZTd5LUtiOFVzZk9HU3FoVTJfM2pZZmlTdzNmd0k0M2VxMTl1Z0tTQlQ5T0pUUmdJWG5BTFVDRFBPSlJyODc0cFlqSG1CXzlKZ0pSOGRDOVcxSUw4MFZ3cndFSFpyR1NQMXdjT21VNjhUa2FvazNSQzNVR0h3b0IwUmVkdVNsZnpYZDRhUzEtSmo1c2J5c2FJaUotX3ltWGpRQXRWc3JIZjUyZg?oc=5",
-    "summary": "",
-    "source": "Al Jazeera",
-    "section": "wars",
-    "tier": "main",
-    "image": "",
-    "published": "2026-12-25T11:34:52+00:00",
-    "age_hours": 41.0,
-    "score": 5,
-    "rank": 5
    },
    {
     "title": "Khartoum’s Christians look to church for hope after years of Sudan war",
@@ -1072,12 +1333,25 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-25T05:35:32+00:00",
-    "age_hours": 47.0,
+    "age_hours": 47.9,
     "score": 7,
     "rank": 7
    }
   ],
   "also": [
+   {
+    "title": "Hezbollah's top military commander killed in Israeli air strike",
+    "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+    "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+    "source": "BBC News",
+    "section": "world",
+    "tier": "facts",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a6cf/live/ce43c980-01a4-11f2-83aa-1be806eb3ef7.jpg",
+    "published": "2026-12-27T05:17:18+00:00",
+    "age_hours": 0.2,
+    "score": 1,
+    "rank": 4
+   },
    {
     "title": "People killed in crush at Cameroon stadium before Tiakola concert",
     "link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
@@ -1086,8 +1360,8 @@
     "section": "world",
     "tier": "facts",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2cf5/live/0432b3d0-01a5-11f2-a80c-658aed1e6a74.jpg",
-    "published": "2026-12-27T04:12:33+00:00",
-    "age_hours": 0.4,
+    "published": "2026-12-27T05:20:03+00:00",
+    "age_hours": 0.2,
     "score": 0,
     "rank": 3
    },
@@ -1100,7 +1374,7 @@
     "tier": "facts",
     "image": "https://e3.365dm.com/26/12/1920x1080/skynews-beirut-lebanon-israel_7442251.jpg?20261227022659",
     "published": "2026-12-27T01:13:00+00:00",
-    "age_hours": 3.4,
+    "age_hours": 4.3,
     "score": 1,
     "rank": 3
    },
@@ -1113,7 +1387,7 @@
     "tier": "facts",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bbca/live/6a21fa70-01a5-11f2-a80c-658aed1e6a74.jpg",
     "published": "2026-12-27T00:40:13+00:00",
-    "age_hours": 4.0,
+    "age_hours": 4.8,
     "score": 1,
     "rank": 3
    },
@@ -1126,7 +1400,7 @@
     "tier": "facts",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/81df/live/40accde0-fe0e-11f1-946f-6352b676968a.jpg",
     "published": "2026-12-27T00:03:03+00:00",
-    "age_hours": 4.6,
+    "age_hours": 5.5,
     "score": 0,
     "rank": 2
    },
@@ -1139,7 +1413,7 @@
     "tier": "facts",
     "image": "https://e3.365dm.com/26/12/1920x1080/skynews-israel-tel-aviv-protest_7442245.jpg?20261227003214",
     "published": "2026-12-26T23:42:00+00:00",
-    "age_hours": 4.9,
+    "age_hours": 5.8,
     "score": 1,
     "rank": 3
    },
@@ -1152,7 +1426,7 @@
     "tier": "facts",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d622/live/21b5d0e0-fda9-11f1-83aa-1be806eb3ef7.jpg",
     "published": "2026-12-26T23:06:43+00:00",
-    "age_hours": 5.5,
+    "age_hours": 6.4,
     "score": 0,
     "rank": 2
    },
@@ -1165,20 +1439,7 @@
     "tier": "facts",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/376a/live/21750000-f9c7-11f1-857b-116d6e26972c.jpg",
     "published": "2026-12-26T23:05:52+00:00",
-    "age_hours": 5.5,
-    "score": 0,
-    "rank": 2
-   },
-   {
-    "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-    "link": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
-    "summary": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
-    "source": "BBC News",
-    "section": "world",
-    "tier": "facts",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a752/live/b306f180-0143-11f2-a84a-8b8cbb0ee789.jpg",
-    "published": "2026-12-26T20:45:16+00:00",
-    "age_hours": 7.9,
+    "age_hours": 6.4,
     "score": 0,
     "rank": 2
    }
@@ -1188,32 +1449,32 @@
   {
    "text": "New Yorkers cannot settle for a subway that’s dirty, unsafe and frightening — not to mention expensive: https:// nypost.com/2026/12/23/lifestyl e/new-yorkers-cannot-settle-for-a-subway-thats-dirty-unsafe-and-frightening-not-to-mention-expensive/",
    "link": "https://www.trumpstruth.org/statuses/44086",
-   "age_hours": 26.7
+   "age_hours": 27.6
   },
   {
    "text": "@ realDonaldTrump MERRY CHRISTMAS TO EVERYONE, except for those who rob, murder, and kill innocent people for no reason whatsoever other than, in a certain way, their brains are mixed up, confused, and sick. Our Country has the best Crime Stats in its…",
    "link": "https://www.trumpstruth.org/statuses/44083",
-   "age_hours": 34.1
+   "age_hours": 35.0
   },
   {
    "text": "@ realDonaldTrump MERRY CHRISTMAS TO ALL! Have a great day — It will be an incredible year for America! President DONALD J. TRUMP Reposted Donald J. Trump MERRY CHRISTMAS TO ALL! Have a great day — It will be an incredible year for America! President DONALD…",
    "link": "https://www.trumpstruth.org/statuses/44082",
-   "age_hours": 34.1
+   "age_hours": 35.0
   },
   {
    "text": "Fed’s Warsh may not be able to avoid the Cook case much longer: cnbc.com/2026/12/13/lisa-cook- white-house-hearing-kevin-warsh-fed.html",
    "link": "https://www.trumpstruth.org/statuses/44081",
-   "age_hours": 35.5
+   "age_hours": 36.4
   },
   {
    "text": "MERRY CHRISTMAS TO EVERYONE, except for those who rob, murder, and kill innocent people for no reason whatsoever other than, in a certain way, their brains are mixed up, confused, and sick. Our Country has the best Crime Stats in its History, especially with…",
    "link": "https://www.trumpstruth.org/statuses/44079",
-   "age_hours": 37.2
+   "age_hours": 38.1
   },
   {
    "text": "MERRY CHRISTMAS TO ALL! Have a great day — It will be an incredible year for America! President DONALD J. TRUMP",
    "link": "https://www.trumpstruth.org/statuses/44078",
-   "age_hours": 38.6
+   "age_hours": 39.5
   }
  ],
  "live": {
