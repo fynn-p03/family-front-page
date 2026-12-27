@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T19:56:15.722527+00:00",
+ "updated": "2026-12-27T20:20:10.859497+00:00",
  "sections": {
   "uk": [
    {
@@ -11,7 +11,7 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/69021461/origin.png",
     "published": "2026-12-27T10:05:28+00:00",
-    "age_hours": 9.8,
+    "age_hours": 10.2,
     "score": 12,
     "rank": 13
    },
@@ -24,7 +24,7 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/69021022/origin.jpg",
     "published": "2026-12-27T08:17:45+00:00",
-    "age_hours": 11.6,
+    "age_hours": 12.0,
     "score": 10,
     "rank": 11
    },
@@ -37,21 +37,8 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-27T17:13:00+00:00",
-    "age_hours": 2.7,
+    "age_hours": 3.1,
     "score": 6,
-    "rank": 9
-   },
-   {
-    "title": "Illegal migrants ‘receive six times better GP access than average’",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSDVXell5d042bTJiWlA3VWxGVFVuWmJxb0VRbDZ3UVZvSUhRQ3c1WEJaVnQzUWxTZkhfdkNFRThkUFRfZVBPejRON0ZQM0pzOGwtNVlKOV9MM0o1bklYTlhmSG1odjlGTmlVNjNQOUdpNkYzbHhwblBhSWhPZjZtcEI2VkxQVjVaczR1eURrRlMtTlBpUExuWUpHcWg?oc=5",
-    "summary": "",
-    "source": "The Telegraph",
-    "section": "uk",
-    "tier": "main",
-    "image": "",
-    "published": "2026-12-27T17:00:00+00:00",
-    "age_hours": 2.9,
-    "score": 5,
     "rank": 8
    },
    {
@@ -63,9 +50,22 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/69017566/origin.jpg",
     "published": "2026-12-26T16:32:03+00:00",
-    "age_hours": 27.4,
+    "age_hours": 27.8,
     "score": 10,
     "rank": 8
+   },
+   {
+    "title": "Illegal migrants ‘receive six times better GP access than average’",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSDVXell5d042bTJiWlA3VWxGVFVuWmJxb0VRbDZ3UVZvSUhRQ3c1WEJaVnQzUWxTZkhfdkNFRThkUFRfZVBPejRON0ZQM0pzOGwtNVlKOV9MM0o1bklYTlhmSG1odjlGTmlVNjNQOUdpNkYzbHhwblBhSWhPZjZtcEI2VkxQVjVaczR1eURrRlMtTlBpUExuWUpHcWg?oc=5",
+    "summary": "",
+    "source": "The Telegraph",
+    "section": "uk",
+    "tier": "main",
+    "image": "",
+    "published": "2026-12-27T17:00:00+00:00",
+    "age_hours": 3.3,
+    "score": 5,
+    "rank": 7
    },
    {
     "title": "Rowan Williams: Britain is no longer a Christian country",
@@ -76,7 +76,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-27T15:00:00+00:00",
-    "age_hours": 4.9,
+    "age_hours": 5.3,
     "score": 5,
     "rank": 7
    },
@@ -89,7 +89,7 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/69022376/origin.jpg",
     "published": "2026-12-27T17:49:55+00:00",
-    "age_hours": 2.1,
+    "age_hours": 2.5,
     "score": 3,
     "rank": 6
    },
@@ -102,9 +102,35 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/69021932/origin.jpg",
     "published": "2026-12-27T13:03:31+00:00",
-    "age_hours": 6.9,
+    "age_hours": 7.3,
     "score": 4,
     "rank": 6
+   },
+   {
+    "title": "Andy Burnham's ex-adviser pays grandmother's £150 fine for dropping tissue while helping homeless man",
+    "link": "https://www.gbnews.com/news/council-row-manchester-sacha-lord-covers-gradmother-fine-for-dropping-tissue",
+    "summary": "Andy Burnham's former adviser paid a grandmother's £150 fine after accidentally dropping a tissue while helping a homeless man. Margaret Little, 79, was left aghast after a Jobsworth Parish Council warden pushed her to pay the hefty sum during a visit to…",
+    "source": "GB News",
+    "section": "uk",
+    "tier": "main",
+    "image": "https://assets.rbl.ms/69024107/origin.png",
+    "published": "2026-12-27T19:56:20+00:00",
+    "age_hours": 0.4,
+    "score": 2,
+    "rank": 5
+   },
+   {
+    "title": "Migrant welfare claimant behind 'biggest ever benefits fraud' STILL in UK despite begging to leave",
+    "link": "https://www.gbnews.com/politics/migrant-benefit-fraudster-begs-to-leave-uk-home-office",
+    "summary": "A migrant welfare claimant behind the \"biggest ever benefit fraud\" scheme in Britain is still in the country despite begging to leave. Tsvetka Todorova was jailed for three years in 2024 at the same time as four other Bulgarians for nicking close to…",
+    "source": "GB News",
+    "section": "uk",
+    "tier": "main",
+    "image": "https://assets.rbl.ms/69023818/origin.png",
+    "published": "2026-12-27T18:51:00+00:00",
+    "age_hours": 1.5,
+    "score": 2,
+    "rank": 5
    },
    {
     "title": "A shameful failure to tackle rampant antisemitism is driving an exodus of young Jews out of Britain",
@@ -115,7 +141,7 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/61431433/origin.png",
     "published": "2026-12-27T15:00:01+00:00",
-    "age_hours": 4.9,
+    "age_hours": 5.3,
     "score": 3,
     "rank": 5
    },
@@ -128,7 +154,7 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/68944198/origin.jpg",
     "published": "2026-12-27T14:29:14+00:00",
-    "age_hours": 5.5,
+    "age_hours": 5.8,
     "score": 3,
     "rank": 5
    },
@@ -141,7 +167,7 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/69018301/origin.png",
     "published": "2026-12-26T19:21:15+00:00",
-    "age_hours": 24.6,
+    "age_hours": 25.0,
     "score": 7,
     "rank": 5
    },
@@ -154,33 +180,7 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/69022942/origin.jpg",
     "published": "2026-12-27T16:57:32+00:00",
-    "age_hours": 3.0,
-    "score": 2,
-    "rank": 4
-   },
-   {
-    "title": "Reaching out is so important, but nothing matters more to me than family",
-    "link": "https://www.gbnews.com/opinion/reaching-out-is-so-important-but-nothing-matters-more-to-me-than-family",
-    "summary": "In the last few days before Christmas, the drawbacks of dementia were brought into sharp focus. I cannot drive, so I am dependent on others to take me shopping. Online shopping remains a problem for many of us with dementia. Navigating websites and placing…",
-    "source": "GB News",
-    "section": "uk",
-    "tier": "main",
-    "image": "https://assets.rbl.ms/59743163/origin.webp",
-    "published": "2026-12-27T16:15:01+00:00",
-    "age_hours": 3.7,
-    "score": 2,
-    "rank": 4
-   },
-   {
-    "title": "Motorway closed after serious crash as 'do not travel' warning issued to rail passengers",
-    "link": "https://www.gbnews.com/news/m40-crash-officers-motorcycle-police",
-    "summary": "Two police officers have suffered serious injuries after a horrific double motorcycle crash near Oxford. The collision occurred at around 9am on the M40 and a section of the motorway has been closed. Paramedics treated both officers at the scene before they…",
-    "source": "GB News",
-    "section": "uk",
-    "tier": "main",
-    "image": "https://assets.rbl.ms/69022842/origin.png",
-    "published": "2026-12-27T15:20:59+00:00",
-    "age_hours": 4.6,
+    "age_hours": 3.4,
     "score": 2,
     "rank": 4
    }
@@ -195,7 +195,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/10/1200/675/judge-ana-reyes.jpg?ve=1&tl=1",
     "published": "2026-12-27T13:38:14-05:00",
-    "age_hours": 1.3,
+    "age_hours": 1.7,
     "score": 7,
     "rank": 10
    },
@@ -208,7 +208,7 @@
     "tier": "main",
     "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fcomp-20251229_McKnight_Minnesota-6.jpg?quality%3D90%26strip%3Dall",
     "published": "2026-12-27T13:14:27-05:00",
-    "age_hours": 1.7,
+    "age_hours": 2.1,
     "score": 7,
     "rank": 10
    },
@@ -221,7 +221,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/04/931/524/donald-trump-wh-april-2026.jpg?ve=1&tl=1",
     "published": "2026-12-27T12:53:39-05:00",
-    "age_hours": 2.0,
+    "age_hours": 2.4,
     "score": 6,
     "rank": 9
    },
@@ -234,7 +234,7 @@
     "tier": "main",
     "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fnewspress-collage-a5w1nn5w3-1798352129056.jpg?quality%3D90%26strip%3Dall%261798334216",
     "published": "2026-12-27T02:18:48-05:00",
-    "age_hours": 12.6,
+    "age_hours": 13.0,
     "score": 8,
     "rank": 9
    },
@@ -247,7 +247,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/01/1200/675/ice-la-protest.png?ve=1&tl=1",
     "published": "2026-12-27T11:00:55-05:00",
-    "age_hours": 3.9,
+    "age_hours": 4.3,
     "score": 6,
     "rank": 8
    },
@@ -260,7 +260,7 @@
     "tier": "main",
     "image": "https://dw-wp-production.imgix.net/2026/12/GettyImages-2307320393.jpg",
     "published": "2026-12-27T12:38:31+00:00",
-    "age_hours": 7.3,
+    "age_hours": 7.7,
     "score": 6,
     "rank": 8
    },
@@ -273,7 +273,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/05/1200/675/president-trump-teaching-students-dance-move.jpg?ve=1&tl=1",
     "published": "2026-12-26T06:00:07-05:00",
-    "age_hours": 32.9,
+    "age_hours": 33.3,
     "score": 10,
     "rank": 8
    },
@@ -286,7 +286,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/11/1200/675/f-35a-jet.png?ve=1&tl=1",
     "published": "2026-12-27T13:30:55-05:00",
-    "age_hours": 1.4,
+    "age_hours": 1.8,
     "score": 2,
     "rank": 5
    },
@@ -299,7 +299,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/tourists-maafushi-island-maldives.jpg?ve=1&tl=1",
     "published": "2026-12-27T11:17:29-05:00",
-    "age_hours": 3.6,
+    "age_hours": 4.0,
     "score": 3,
     "rank": 5
    },
@@ -312,20 +312,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/erik-2-1.jpg?ve=1&tl=1",
     "published": "2026-12-27T08:00:25-05:00",
-    "age_hours": 6.9,
-    "score": 3,
-    "rank": 5
-   },
-   {
-    "title": "I Traveled Across The Globe To Fact-Check An Oscar-Winning Documentary. Here’s What I Found.",
-    "link": "https://www.dailywire.com/news/i-traveled-across-the-globe-to-fact-check-an-oscar-winning-documentary-heres-what-i-found-2",
-    "summary": "When the Oscar-winning documentary “No Other Land” captivated Hollywood with its portrayal of the Israeli-Palestinian conflict, The Daily Wire sent me to the West Bank to see the story up close. The film, which won the 2025 Academy Award for Best Documentary…",
-    "source": "Daily Wire",
-    "section": "us",
-    "tier": "main",
-    "image": "https://dw-wp-production.imgix.net/2026/12/kassy-repub-2-.jpg",
-    "published": "2026-12-27T12:00:14+00:00",
-    "age_hours": 7.9,
+    "age_hours": 7.3,
     "score": 3,
     "rank": 5
    },
@@ -338,7 +325,7 @@
     "tier": "main",
     "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2FMitch-Elaine-Chao.jpg?quality%3D90%26strip%3Dall",
     "published": "2026-12-27T11:17:41-05:00",
-    "age_hours": 3.6,
+    "age_hours": 4.0,
     "score": 2,
     "rank": 4
    },
@@ -351,8 +338,21 @@
     "tier": "main",
     "image": "https://dw-wp-production.imgix.net/2026/12/GettyImages-1913164460.jpg",
     "published": "2026-12-27T13:29:17+00:00",
-    "age_hours": 6.4,
+    "age_hours": 6.8,
     "score": 2,
+    "rank": 4
+   },
+   {
+    "title": "I Traveled Across The Globe To Fact-Check An Oscar-Winning Documentary. Here’s What I Found.",
+    "link": "https://www.dailywire.com/news/i-traveled-across-the-globe-to-fact-check-an-oscar-winning-documentary-heres-what-i-found-2",
+    "summary": "When the Oscar-winning documentary “No Other Land” captivated Hollywood with its portrayal of the Israeli-Palestinian conflict, The Daily Wire sent me to the West Bank to see the story up close. The film, which won the 2025 Academy Award for Best Documentary…",
+    "source": "Daily Wire",
+    "section": "us",
+    "tier": "main",
+    "image": "https://dw-wp-production.imgix.net/2026/12/kassy-repub-2-.jpg",
+    "published": "2026-12-27T12:00:14+00:00",
+    "age_hours": 8.3,
+    "score": 3,
     "rank": 4
    },
    {
@@ -364,7 +364,7 @@
     "tier": "main",
     "image": "https://dw-wp-production.imgix.net/2026/10/GettyImages-2258194517.jpg",
     "published": "2026-12-27T11:57:48+00:00",
-    "age_hours": 8.0,
+    "age_hours": 8.4,
     "score": 3,
     "rank": 4
    }
@@ -379,7 +379,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/12/1200/675/taiwan-binoculars-china.jpg?ve=1&tl=1",
     "published": "2026-12-27T09:08:00-05:00",
-    "age_hours": 5.8,
+    "age_hours": 6.2,
     "score": 5,
     "rank": 7
    },
@@ -392,7 +392,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/scotland-christmas-carols-school-assemblies.jpg?ve=1&tl=1",
     "published": "2026-12-25T20:43:40-05:00",
-    "age_hours": 42.2,
+    "age_hours": 42.6,
     "score": 9,
     "rank": 7
    },
@@ -405,7 +405,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/zelenskiy-ukraine-interview-kyiv.jpg?ve=1&tl=1",
     "published": "2026-12-27T07:43:23-05:00",
-    "age_hours": 7.2,
+    "age_hours": 7.6,
     "score": 4,
     "rank": 6
    },
@@ -418,7 +418,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/Ukraine-attack-Vladimir-Putin.jpg?ve=1&tl=1",
     "published": "2026-12-26T08:06:43-05:00",
-    "age_hours": 30.8,
+    "age_hours": 31.2,
     "score": 7,
     "rank": 5
    },
@@ -431,7 +431,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/09/931/523/cuba-power.png?ve=1&tl=1",
     "published": "2026-12-25T20:09:36-05:00",
-    "age_hours": 42.8,
+    "age_hours": 43.2,
     "score": 6,
     "rank": 4
    },
@@ -444,7 +444,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/idf-beirut-strike-aftermath.jpg?ve=1&tl=1",
     "published": "2026-12-26T21:42:33-05:00",
-    "age_hours": 17.2,
+    "age_hours": 17.6,
     "score": 3,
     "rank": 3
    },
@@ -457,7 +457,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/brazil-retirement-.png?ve=1&tl=1",
     "published": "2026-12-26T16:17:32-05:00",
-    "age_hours": 22.6,
+    "age_hours": 23.0,
     "score": 2,
     "rank": 2
    },
@@ -470,7 +470,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/kim-jong-un-samjiyon-ski-resort-opening.jpg?ve=1&tl=1",
     "published": "2026-12-25T23:11:58-05:00",
-    "age_hours": 39.7,
+    "age_hours": 40.1,
     "score": 4,
     "rank": 2
    },
@@ -483,7 +483,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/zelenskiy-ukraine-interview-kyiv.jpg?ve=1&tl=1",
     "published": "2026-12-26T13:57:04-05:00",
-    "age_hours": 25.0,
+    "age_hours": 25.4,
     "score": 3,
     "rank": 1
    },
@@ -496,7 +496,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/12/1200/675/vladimir-putin-valery-gerasimov.jpg?ve=1&tl=1",
     "published": "2026-12-25T18:22:46-05:00",
-    "age_hours": 44.6,
+    "age_hours": 45.0,
     "score": 3,
     "rank": 1
    },
@@ -509,7 +509,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/us-warship-cuba.jpg?ve=1&tl=1",
     "published": "2026-12-26T08:32:25-05:00",
-    "age_hours": 30.4,
+    "age_hours": 30.8,
     "score": 2,
     "rank": 0
    },
@@ -522,7 +522,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/04/931/523/TRINIDAD-TOBAGO-TRAVEL-ADVISORY-CRIME-TERRORISM-WHAT-TO-KNOW-4.jpeg?ve=1&tl=1",
     "published": "2026-12-25T18:15:50-05:00",
-    "age_hours": 44.7,
+    "age_hours": 45.1,
     "score": 2,
     "rank": 0
    }
@@ -537,7 +537,7 @@
     "tier": "main",
     "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273236_w_550_370_473_250.jpg?v=20261227102217",
     "published": "2026-12-27T10:21:00-05:00",
-    "age_hours": 4.6,
+    "age_hours": 5.0,
     "score": 5,
     "rank": 7
    },
@@ -550,7 +550,7 @@
     "tier": "main",
     "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273256_w_550_367.jpg?v=20261226122846",
     "published": "2026-12-26T12:25:07-05:00",
-    "age_hours": 26.5,
+    "age_hours": 26.9,
     "score": 9,
     "rank": 7
    },
@@ -563,21 +563,8 @@
     "tier": "main",
     "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273259_w_550_299.jpg?v=20261227104658",
     "published": "2026-12-27T10:46:00-05:00",
-    "age_hours": 4.2,
+    "age_hours": 4.6,
     "score": 4,
-    "rank": 6
-   },
-   {
-    "title": "5 Easy Ways to Get Back in the Bible This Holiday Season",
-    "link": "https://www.christianity.com/wiki/holidays/5-easy-ways-to-get-back-in-the-bible-this-holiday-season.html",
-    "summary": "",
-    "source": "Christianity.com",
-    "section": "faith",
-    "tier": "main",
-    "image": "https://i.swncdn.com/media/950w/via/images/2023/12/08/33880/33880-pexels-denis-gvozdov_source_file.jpg",
-    "published": "2026-12-27T00:00:00-05:00",
-    "age_hours": 14.9,
-    "score": 5,
     "rank": 6
    },
    {
@@ -589,7 +576,20 @@
     "tier": "main",
     "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273246_w_550_367_507_273.jpg?v=20261226234321",
     "published": "2026-12-27T00:05:14-05:00",
-    "age_hours": 14.9,
+    "age_hours": 15.2,
+    "score": 5,
+    "rank": 6
+   },
+   {
+    "title": "5 Easy Ways to Get Back in the Bible This Holiday Season",
+    "link": "https://www.christianity.com/wiki/holidays/5-easy-ways-to-get-back-in-the-bible-this-holiday-season.html",
+    "summary": "",
+    "source": "Christianity.com",
+    "section": "faith",
+    "tier": "main",
+    "image": "https://i.swncdn.com/media/950w/via/images/2023/12/08/33880/33880-pexels-denis-gvozdov_source_file.jpg",
+    "published": "2026-12-27T00:00:00-05:00",
+    "age_hours": 15.3,
     "score": 5,
     "rank": 6
    },
@@ -602,7 +602,7 @@
     "tier": "main",
     "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273248_w_550_367_559_324.jpg?v=20261226234249",
     "published": "2026-12-27T00:03:21-05:00",
-    "age_hours": 14.9,
+    "age_hours": 15.3,
     "score": 5,
     "rank": 6
    },
@@ -615,7 +615,7 @@
     "tier": "main",
     "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273224_w_550_367_579_355.jpg?v=20261227001711",
     "published": "2026-12-27T00:00:10-05:00",
-    "age_hours": 14.9,
+    "age_hours": 15.3,
     "score": 5,
     "rank": 6
    },
@@ -628,7 +628,7 @@
     "tier": "main",
     "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273245_w_550_308_680_330.jpg?v=20261226001552",
     "published": "2026-12-26T00:07:09-05:00",
-    "age_hours": 38.8,
+    "age_hours": 39.2,
     "score": 8,
     "rank": 6
    },
@@ -641,7 +641,7 @@
     "tier": "main",
     "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273252_w_550_363_528_265.jpg?v=20261225172208",
     "published": "2026-12-25T16:56:59-05:00",
-    "age_hours": 46.0,
+    "age_hours": 46.4,
     "score": 7,
     "rank": 5
    },
@@ -690,7 +690,7 @@
     "tier": "main",
     "image": "https://i.swncdn.com/media/950w/via/images/2022/12/08/28688/28688-istockgetty-images-plusalvaro-moreno-perez_source_file.jpg",
     "published": "2026-12-27T00:05:00-05:00",
-    "age_hours": 14.9,
+    "age_hours": 15.3,
     "score": 2,
     "rank": 3
    },
@@ -703,7 +703,7 @@
     "tier": "main",
     "image": "https://i.swncdn.com/media/950w/via/9280-gettyimages-1139690005-sergioyoneda.jpg",
     "published": "2026-12-27T00:01:00-05:00",
-    "age_hours": 14.9,
+    "age_hours": 15.3,
     "score": 2,
     "rank": 3
    }
@@ -718,7 +718,7 @@
     "tier": "main",
     "image": "https://i2.ytimg.com/vi/ax-WBMWoQPw/hqdefault.jpg",
     "published": "2026-12-27T18:11:39+00:00",
-    "age_hours": 1.7,
+    "age_hours": 2.1,
     "score": 6,
     "rank": 6
    },
@@ -731,7 +731,7 @@
     "tier": "main",
     "image": "https://i1.ytimg.com/vi/0T3vGkTg6NQ/hqdefault.jpg",
     "published": "2026-12-27T14:33:06+00:00",
-    "age_hours": 5.4,
+    "age_hours": 5.8,
     "score": 5,
     "rank": 5
    },
@@ -744,7 +744,7 @@
     "tier": "main",
     "image": "https://i2.ytimg.com/vi/y0OKU6Qeykk/hqdefault.jpg",
     "published": "2026-12-27T01:10:17+00:00",
-    "age_hours": 18.8,
+    "age_hours": 19.2,
     "score": 2,
     "rank": 2
    },
@@ -757,7 +757,7 @@
     "tier": "main",
     "image": "https://i2.ytimg.com/vi/e5mH-Xbi2pg/hqdefault.jpg",
     "published": "2026-12-26T22:36:20+00:00",
-    "age_hours": 21.3,
+    "age_hours": 21.7,
     "score": 3,
     "rank": 3
    },
@@ -770,7 +770,7 @@
     "tier": "main",
     "image": "https://i3.ytimg.com/vi/Na7mk6liFg8/hqdefault.jpg",
     "published": "2026-12-26T17:45:40+00:00",
-    "age_hours": 26.2,
+    "age_hours": 26.6,
     "score": 6,
     "rank": 6
    },
@@ -783,7 +783,7 @@
     "tier": "main",
     "image": "https://i2.ytimg.com/vi/yy6urCMfeBg/hqdefault.jpg",
     "published": "2026-12-26T16:21:58+00:00",
-    "age_hours": 27.6,
+    "age_hours": 28.0,
     "score": 12,
     "rank": 12
    },
@@ -796,7 +796,7 @@
     "tier": "main",
     "image": "https://i4.ytimg.com/vi/ouez9CfJ3nI/hqdefault.jpg",
     "published": "2026-12-26T07:06:00+00:00",
-    "age_hours": 36.8,
+    "age_hours": 37.2,
     "score": 5,
     "rank": 5
    },
@@ -809,7 +809,7 @@
     "tier": "main",
     "image": "https://i4.ytimg.com/vi/ogVIDHj3e9U/hqdefault.jpg",
     "published": "2026-12-25T23:58:53+00:00",
-    "age_hours": 44.0,
+    "age_hours": 44.4,
     "score": 2,
     "rank": 2
    },
@@ -822,7 +822,7 @@
     "tier": "main",
     "image": "https://i1.ytimg.com/vi/lQrHDpcIkAE/hqdefault.jpg",
     "published": "2026-12-25T04:00:32+00:00",
-    "age_hours": 63.9,
+    "age_hours": 64.3,
     "score": 2,
     "rank": 2
    },
@@ -835,7 +835,7 @@
     "tier": "main",
     "image": "https://i4.ytimg.com/vi/GlD2m7b3IU0/hqdefault.jpg",
     "published": "2026-12-25T01:22:49+00:00",
-    "age_hours": 66.6,
+    "age_hours": 67.0,
     "score": 6,
     "rank": 6
    },
@@ -848,7 +848,7 @@
     "tier": "main",
     "image": "https://i4.ytimg.com/vi/ShHAwTUj9a8/hqdefault.jpg",
     "published": "2026-12-24T19:55:20+00:00",
-    "age_hours": 72.0,
+    "age_hours": 72.4,
     "score": 3,
     "rank": 3
    },
@@ -861,7 +861,7 @@
     "tier": "main",
     "image": "https://i2.ytimg.com/vi/EYJXnuEPY30/hqdefault.jpg",
     "published": "2026-12-24T11:00:38+00:00",
-    "age_hours": 80.9,
+    "age_hours": 81.3,
     "score": 9,
     "rank": 9
    },
@@ -874,7 +874,7 @@
     "tier": "main",
     "image": "https://i2.ytimg.com/vi/uq_ZGNlSLtA/hqdefault.jpg",
     "published": "2026-12-23T12:30:29+00:00",
-    "age_hours": 103.4,
+    "age_hours": 103.8,
     "score": 7,
     "rank": 7
    },
@@ -887,7 +887,7 @@
     "tier": "main",
     "image": "https://i3.ytimg.com/vi/2kWoiE3_qZs/hqdefault.jpg",
     "published": "2026-12-23T11:40:23+00:00",
-    "age_hours": 104.3,
+    "age_hours": 104.7,
     "score": 7,
     "rank": 7
    },
@@ -900,7 +900,7 @@
     "tier": "main",
     "image": "https://i2.ytimg.com/vi/9YoC172HTyA/hqdefault.jpg",
     "published": "2026-12-22T23:48:31+00:00",
-    "age_hours": 116.1,
+    "age_hours": 116.5,
     "score": 7,
     "rank": 7
    },
@@ -913,7 +913,7 @@
     "tier": "main",
     "image": "https://i2.ytimg.com/vi/ukO_m925uDc/hqdefault.jpg",
     "published": "2026-12-22T23:10:27+00:00",
-    "age_hours": 116.8,
+    "age_hours": 117.2,
     "score": 6,
     "rank": 6
    },
@@ -926,7 +926,7 @@
     "tier": "main",
     "image": "https://i3.ytimg.com/vi/Bk6vTGFKPM8/hqdefault.jpg",
     "published": "2026-12-22T08:26:45+00:00",
-    "age_hours": 131.5,
+    "age_hours": 131.9,
     "score": 8,
     "rank": 8
    },
@@ -939,7 +939,7 @@
     "tier": "main",
     "image": "https://i2.ytimg.com/vi/UHxjEKi4iBc/hqdefault.jpg",
     "published": "2026-12-21T23:00:15+00:00",
-    "age_hours": 140.9,
+    "age_hours": 141.3,
     "score": 7,
     "rank": 7
    },
@@ -952,7 +952,7 @@
     "tier": "main",
     "image": "https://i2.ytimg.com/vi/9H7CTbUsrAQ/hqdefault.jpg",
     "published": "2026-12-21T20:39:52+00:00",
-    "age_hours": 143.3,
+    "age_hours": 143.7,
     "score": 6,
     "rank": 6
    },
@@ -965,7 +965,7 @@
     "tier": "main",
     "image": "https://i4.ytimg.com/vi/7foYvCN28E8/hqdefault.jpg",
     "published": "2026-12-17T16:32:48+00:00",
-    "age_hours": 243.4,
+    "age_hours": 243.8,
     "score": 6,
     "rank": 6
    },
@@ -978,7 +978,7 @@
     "tier": "main",
     "image": "https://i2.ytimg.com/vi/aRl94A3-7Qg/hqdefault.jpg",
     "published": "2026-12-16T13:16:42+00:00",
-    "age_hours": 270.7,
+    "age_hours": 271.1,
     "score": 7,
     "rank": 7
    },
@@ -991,7 +991,7 @@
     "tier": "main",
     "image": "https://i4.ytimg.com/vi/gl1tyOPjyeA/hqdefault.jpg",
     "published": "2026-12-16T11:30:45+00:00",
-    "age_hours": 272.4,
+    "age_hours": 272.8,
     "score": 7,
     "rank": 7
    },
@@ -1004,7 +1004,7 @@
     "tier": "main",
     "image": "https://i2.ytimg.com/vi/udDSH1YHdIw/hqdefault.jpg",
     "published": "2026-12-14T23:00:37+00:00",
-    "age_hours": 308.9,
+    "age_hours": 309.3,
     "score": 7,
     "rank": 7
    },
@@ -1017,7 +1017,7 @@
     "tier": "main",
     "image": "https://i2.ytimg.com/vi/eQuppChgn-E/hqdefault.jpg",
     "published": "2026-12-14T18:00:04+00:00",
-    "age_hours": 313.9,
+    "age_hours": 314.3,
     "score": 6,
     "rank": 6
    }
@@ -1032,7 +1032,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-27T08:50:47+00:00",
-    "age_hours": 11.1,
+    "age_hours": 11.5,
     "score": 2,
     "rank": 2
    },
@@ -1045,7 +1045,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-27T03:46:00+00:00",
-    "age_hours": 16.2,
+    "age_hours": 16.6,
     "score": 2,
     "rank": 2
    },
@@ -1058,7 +1058,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-27T01:22:55+00:00",
-    "age_hours": 18.6,
+    "age_hours": 19.0,
     "score": 2,
     "rank": 2
    },
@@ -1071,7 +1071,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-26T20:02:00+00:00",
-    "age_hours": 23.9,
+    "age_hours": 24.3,
     "score": 2,
     "rank": 2
    },
@@ -1084,7 +1084,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-26T18:00:00+00:00",
-    "age_hours": 25.9,
+    "age_hours": 26.3,
     "score": 2,
     "rank": 2
    },
@@ -1097,7 +1097,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-26T18:02:22+00:00",
-    "age_hours": 25.9,
+    "age_hours": 26.3,
     "score": 2,
     "rank": 2
    },
@@ -1110,7 +1110,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-26T12:10:46+00:00",
-    "age_hours": 31.8,
+    "age_hours": 32.2,
     "score": 2,
     "rank": 2
    },
@@ -1123,7 +1123,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-26T08:00:00+00:00",
-    "age_hours": 35.9,
+    "age_hours": 36.3,
     "score": 2,
     "rank": 2
    },
@@ -1136,7 +1136,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-25T15:12:21+00:00",
-    "age_hours": 52.7,
+    "age_hours": 53.1,
     "score": 2,
     "rank": 2
    },
@@ -1149,7 +1149,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-25T13:07:00+00:00",
-    "age_hours": 54.8,
+    "age_hours": 55.2,
     "score": 2,
     "rank": 2
    },
@@ -1162,7 +1162,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-25T10:03:26+00:00",
-    "age_hours": 57.9,
+    "age_hours": 58.3,
     "score": 2,
     "rank": 2
    },
@@ -1175,7 +1175,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-25T05:06:54+00:00",
-    "age_hours": 62.8,
+    "age_hours": 63.2,
     "score": 5,
     "rank": 5
    },
@@ -1188,7 +1188,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-23T08:51:39+00:00",
-    "age_hours": 107.1,
+    "age_hours": 107.5,
     "score": 9,
     "rank": 9
    },
@@ -1201,12 +1201,38 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-22T12:06:00+00:00",
-    "age_hours": 127.8,
+    "age_hours": 128.2,
     "score": 7,
     "rank": 7
    }
   ],
   "wars": [
+   {
+    "title": "Sudan says it recalled ambassador in Ethiopia after border conflict",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUGJjZmktWUVGUVNtS3FoOTFzeUhiVmdRbFJ4OFpmdW02Z0RRdGFZM0xDclF3Zk1BZ2EydTRHbGZhMXB0elhUeWlUSHJpcjNxb1luT0JhRjA5Z0hUenUza04yQWg0UUdZckkwai1ZaXR6bklCQWxjYUZXZi1Yd2RrcHdhN0VkOXF6NEEwRUpkODRzSW4wOTVpZW1QeThmNmNMYi1nWXVJcmdrQQ?oc=5",
+    "summary": "",
+    "source": "Arab News",
+    "section": "wars",
+    "tier": "main",
+    "image": "",
+    "published": "2026-12-27T20:02:39+00:00",
+    "age_hours": 0.3,
+    "score": 4,
+    "rank": 4
+   },
+   {
+    "title": "Sudan says it recalled ambassador in Ethiopia’s Addis Ababa after border conflict",
+    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOdWEtc2Zia192OWZyQV9PX2NwZV81TV83VEg5ZWhIRGxVLVV5TC0zMDk3c3FYeGNhVFA1RnpRQkRuSDdMdnlSdmYyeDI5blliLVVlQ1ZaRmhSc0ZXM25vUFlsMG1rc3hLdTJBdE84Yi1aaVRMSFk5a25oQjZfLXdraHdIMVdxT2V6QTR3ZExHV2tmRTRHQXVJX1dIQnFJYVo0T2Zydl9CMGFlOXVBSjNiS3hISlF5TzB5VWM0d0VUQjR5NTRkb2phRmt3NDljZnJES0NtYWJpWkJGUlBZYXc?oc=5",
+    "summary": "",
+    "source": "Internazionale",
+    "section": "wars",
+    "tier": "main",
+    "image": "",
+    "published": "2026-12-27T19:51:03+00:00",
+    "age_hours": 0.5,
+    "score": 4,
+    "rank": 4
+   },
    {
     "title": "Sudan declares Ethiopia an 'aggressor state' over alleged cross-border attacks",
     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNY0V0QXpIcjc5Y0xDZTJWeFBMZmp0RGk1SWN2akJzcVRTY1dfU28ySEt3ZWlXcU9JUl9LeFBfSm1OZGc3V1k5R1J4dHhEZk9VeDZsbjNSV0E3a25OWmNVR0drcmpHTlRnLU9EcmRzQTktcGhBV0ZVMGxVbnExYm5ONkI4WE1hMDdhUms2RU1qS2gxZkJUb19QTUJqY3l6bmpUSWFXVDI3ZndPTTZnWXVRZldfazNnZw?oc=5",
@@ -1215,8 +1241,21 @@
     "section": "wars",
     "tier": "main",
     "image": "",
-    "published": "2026-12-27T19:48:28+00:00",
-    "age_hours": 0.1,
+    "published": "2026-12-27T19:48:04+00:00",
+    "age_hours": 0.5,
+    "score": 4,
+    "rank": 4
+   },
+   {
+    "title": "Scoop: Vance and Bessent told Iran direct talks needed \"to avoid escalation\"",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0wRDFZaXFaUVhmODB3NHFGZ0RjS0FsY3padTBtTUpkQ1pfRE9TM3Z1dzlOejBXSDl1RW4xNXFqLUVpX2hma055cGM2c2VEMktyajdSaXFfaEUyV0FWZ3R3RDE4WEdzZkxNTFdpUkZ4b0ZMQQ?oc=5",
+    "summary": "",
+    "source": "Axios",
+    "section": "wars",
+    "tier": "main",
+    "image": "",
+    "published": "2026-12-27T19:37:12+00:00",
+    "age_hours": 0.7,
     "score": 4,
     "rank": 4
    },
@@ -1229,20 +1268,20 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-27T19:30:17+00:00",
-    "age_hours": 0.4,
+    "age_hours": 0.8,
     "score": 4,
     "rank": 4
    },
    {
-    "title": "Sudan declares Ethiopia 'aggressor state' as thousands flee border fighting",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPbmk5bmF6cDdZWks0Y0kydnhoX2hKdXRXNEtCeDJROU15YlBvc1J0cDViM3RqaW5jUFkzZEpKZnNFbUotNTVrZHFjN3J6bVEtby1VdVFEN25DS0IzOTd3ZGc3c2ZUZERNeTNwNDVPWEtDZzNRZHdGN0F1NG9lR0MyaVBYTDVMZzdqWEJhRHZjckZZRlBMYW04SXRCNVJzdTRSLThkc1Bqanl6SUdlRGI3RUpyUU1tdlRYNnRhZ1ZMdllZZV9JdjlMVmJNcw?oc=5",
+    "title": "Sudan Says Paramilitaries Launched Cross-Border Attack From Ethiopia",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9qMlZDTzZYbzJRaTY4ZHhPcXhQMjhGaS1ZbGQ4UUtNSF9BdGpJVjdxWmpIWmZ5Wmd0c195OVlGZjEyYVFkdzV2ZkkzelZLZ0hxMUdpLVpWM3p5ZWppeVY2cHVNMm1XMmxacnM5WWljcExTWEhTY3lod0pzMA?oc=5",
     "summary": "",
-    "source": "The Standard",
+    "source": "The New York Times",
     "section": "wars",
     "tier": "main",
     "image": "",
-    "published": "2026-12-27T18:32:13+00:00",
-    "age_hours": 1.4,
+    "published": "2026-12-27T19:34:21+00:00",
+    "age_hours": 0.8,
     "score": 4,
     "rank": 4
    },
@@ -1255,22 +1294,9 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-27T18:19:00+00:00",
-    "age_hours": 1.6,
+    "age_hours": 2.0,
     "score": 7,
     "rank": 7
-   },
-   {
-    "title": "Sudanese Army Says It Destroyed RSF Vehicles Near Ethiopian Border: 15 outlets compared",
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMFNmUzFkU2VZTFJVZXJobUl5ZGZjcXdHelpjd2ZCYzhEYnJKMlMzZXU5MDB6LTFOSVV5djVvMDJnSG56U2twVjhYdnczU2VDWkZhVURyc2hoRmM3QlpRdVRfQ0U1SHh5VENyLUdadi1CQlhqNGtvc2x5bUhJMmc2QVVKQUtfNnVoLWc1WGRNbS1zVVB2UThSZlVJdERtLVk4am90MHZrcElEd2RpNkJuTzRiUmpic3hpRkZTZA?oc=5",
-    "summary": "",
-    "source": "NewsCord",
-    "section": "wars",
-    "tier": "main",
-    "image": "",
-    "published": "2026-12-27T18:21:00+00:00",
-    "age_hours": 1.6,
-    "score": 4,
-    "rank": 4
    },
    {
     "title": "Putin Says He Trusts Trump, Offers No New Ukraine Peace Terms",
@@ -1281,35 +1307,9 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-27T18:09:00+00:00",
-    "age_hours": 1.8,
+    "age_hours": 2.2,
     "score": 7,
     "rank": 7
-   },
-   {
-    "title": "Scoop: Vance and Bessent told Iran direct talks needed \"to avoid escalation\"",
-    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0wRDFZaXFaUVhmODB3NHFGZ0RjS0FsY3padTBtTUpkQ1pfRE9TM3Z1dzlOejBXSDl1RW4xNXFqLUVpX2hma055cGM2c2VEMktyajdSaXFfaEUyV0FWZ3R3RDE4WEdzZkxNTFdpUkZ4b0ZMQQ?oc=5",
-    "summary": "",
-    "source": "Axios",
-    "section": "wars",
-    "tier": "main",
-    "image": "",
-    "published": "2026-12-27T18:05:16+00:00",
-    "age_hours": 1.8,
-    "score": 4,
-    "rank": 4
-   },
-   {
-    "title": "Sudan declares Ethiopia ‘aggressor state’ over border fighting: statement",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTm94ZWJrTTZybzU1VVFyTTJmejhlQm8wUW5CaldYc2hoLVJid1NZNDBMelpBd1JvZU9oaXZZcHZsQThvUlBxWTJtbkFOczhZRUtVMng0UUJGTEYxc3JPWGYxdWd5MVY1bGRVbUpyVXd0WjZsNFl2ajBPUUhKQlprbFRpX1RoUmxwMWN2T1RYRWNuNUQ0d0VwbXNibzFGb0JFVEw2dGJFaVVBTDFxTmVyaVVtNnhaUQ?oc=5",
-    "summary": "",
-    "source": "Arab News",
-    "section": "wars",
-    "tier": "main",
-    "image": "",
-    "published": "2026-12-27T17:45:09+00:00",
-    "age_hours": 2.2,
-    "score": 4,
-    "rank": 4
    },
    {
     "title": "US commanders kept in dark ahead of Donald Trump, Netanyahu’s Iran war",
@@ -1320,7 +1320,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-27T16:58:56+00:00",
-    "age_hours": 3.0,
+    "age_hours": 3.4,
     "score": 6,
     "rank": 6
    },
@@ -1333,20 +1333,20 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-27T16:44:05+00:00",
-    "age_hours": 3.2,
+    "age_hours": 3.6,
     "score": 7,
     "rank": 7
    },
    {
-    "title": "Donald Trump Jr. Breaks With His Father Over Iran War: ‘Not a Fan’",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQkhUQkhNNFRfdHhRM1FuV1NISHBldTFiOE4zdDNfVzhyRkFsTmlyM1BsUG9aZUFNMWdPVVJDQjBzQzV0Nk1oVElXelJHTHdIRHdJejVONkE5SHdYWGc0REZiV1E3MEU5V0JRc0hfM2dDQzdDWnRVemd1UHRKcHVJRXVmeGw1a0diaGw1NDRnNndwQThoWjd2bm1GZVI?oc=5",
+    "title": "Donald Trump Jr. breaks with his father over Iran war: 'Not a fan'",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPblF2bFNKQkx4Mk85d1BFNWhxbFQ3RURuc25zUlE1VE12QXo3X09WT1M5ZmIzOHZnVjIxYjRhak1wMnh0TGpjbVB3Uy14NXN3NWlNOFpwa1hDdWJ1Y3lUTTVvUC01X2g3NURSakE1NER4cUp0OFpBLVFFWVhfU2h4YQ?oc=5",
     "summary": "",
-    "source": "Newsweek",
+    "source": "AOL.co.uk",
     "section": "wars",
     "tier": "main",
     "image": "",
-    "published": "2026-12-27T15:23:00+00:00",
-    "age_hours": 4.6,
+    "published": "2026-12-27T15:50:24+00:00",
+    "age_hours": 4.5,
     "score": 6,
     "rank": 6
    },
@@ -1359,7 +1359,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-27T15:08:39+00:00",
-    "age_hours": 4.8,
+    "age_hours": 5.2,
     "score": 5,
     "rank": 5
    },
@@ -1372,7 +1372,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-27T12:52:49+00:00",
-    "age_hours": 7.1,
+    "age_hours": 7.5,
     "score": 5,
     "rank": 5
    },
@@ -1385,12 +1385,25 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-27T06:02:24+00:00",
-    "age_hours": 13.9,
+    "age_hours": 14.3,
     "score": 6,
     "rank": 6
    }
   ],
   "also": [
+   {
+    "title": "Polls close in Serbia's election for new president weeks after Vučić ousted",
+    "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+    "summary": "The campaign has been overshadowed by a factory explosion earlier this month, in which 20 people were killed and 1,800 were injured.",
+    "source": "BBC News",
+    "section": "world",
+    "tier": "facts",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9b88/live/24789bd0-0206-11f2-a9ee-63164e9a10c6.jpg",
+    "published": "2026-12-27T20:01:39+00:00",
+    "age_hours": 0.3,
+    "score": 0,
+    "rank": 3
+   },
    {
     "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
     "link": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss",
@@ -1400,7 +1413,7 @@
     "tier": "facts",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7872/live/00063900-0225-11f2-857b-116d6e26972c.jpg",
     "published": "2026-12-27T19:07:14+00:00",
-    "age_hours": 0.8,
+    "age_hours": 1.2,
     "score": 0,
     "rank": 3
    },
@@ -1413,7 +1426,7 @@
     "tier": "facts",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9c03/live/7af7cf20-021b-11f2-bd56-651598cca0c5.jpg",
     "published": "2026-12-27T18:22:24+00:00",
-    "age_hours": 1.6,
+    "age_hours": 2.0,
     "score": 2,
     "rank": 5
    },
@@ -1426,7 +1439,7 @@
     "tier": "facts",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2d6d/live/b359e8e0-0206-11f2-83aa-1be806eb3ef7.jpg",
     "published": "2026-12-27T18:18:37+00:00",
-    "age_hours": 1.6,
+    "age_hours": 2.0,
     "score": 0,
     "rank": 3
    },
@@ -1439,7 +1452,7 @@
     "tier": "facts",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1c55/live/d180b020-0214-11f2-83aa-1be806eb3ef7.jpg",
     "published": "2026-12-27T16:40:24+00:00",
-    "age_hours": 3.3,
+    "age_hours": 3.7,
     "score": 1,
     "rank": 3
    },
@@ -1452,7 +1465,7 @@
     "tier": "facts",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/797d/live/de2d4030-020b-11f2-8513-c3d68b3d46ba.jpg",
     "published": "2026-12-27T16:09:39+00:00",
-    "age_hours": 3.8,
+    "age_hours": 4.2,
     "score": 0,
     "rank": 2
    },
@@ -1465,7 +1478,7 @@
     "tier": "facts",
     "image": "https://e3.365dm.com/26/12/1920x1080/skynews-tiakola-cameroon-concert_7442547.jpg?20261227162918",
     "published": "2026-12-27T15:55:00+00:00",
-    "age_hours": 4.0,
+    "age_hours": 4.4,
     "score": 0,
     "rank": 2
    },
@@ -1478,20 +1491,7 @@
     "tier": "facts",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2cf5/live/0432b3d0-01a5-11f2-a80c-658aed1e6a74.jpg",
     "published": "2026-12-27T15:37:15+00:00",
-    "age_hours": 4.3,
-    "score": 0,
-    "rank": 2
-   },
-   {
-    "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
-    "link": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
-    "summary": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
-    "source": "BBC News",
-    "section": "world",
-    "tier": "facts",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/780b/live/dab3a470-01f8-11f2-857b-116d6e26972c.jpg",
-    "published": "2026-12-27T13:34:38+00:00",
-    "age_hours": 6.4,
+    "age_hours": 4.7,
     "score": 0,
     "rank": 2
    }
@@ -1501,32 +1501,32 @@
   {
    "text": "Iran says that their Nuclear Activity is “stronger than before.” What is that all about? President DJT",
    "link": "https://www.trumpstruth.org/statuses/44089",
-   "age_hours": 1.6
+   "age_hours": 2.0
   },
   {
    "text": "Biden and the Democrats imported hundreds of thousands of Somali SCAMMERS into our Country who have looted BILLIONS in Welfare Dollars from the American People, and who are sending this money back to Somalia where it routinely winds up in the hands of…",
    "link": "https://www.trumpstruth.org/statuses/44088",
-   "age_hours": 2.9
+   "age_hours": 3.3
   },
   {
    "text": "New Yorkers cannot settle for a subway that’s dirty, unsafe and frightening — not to mention expensive: https:// nypost.com/2026/12/23/lifestyl e/new-yorkers-cannot-settle-for-a-subway-thats-dirty-unsafe-and-frightening-not-to-mention-expensive/",
    "link": "https://www.trumpstruth.org/statuses/44086",
-   "age_hours": 42.0
+   "age_hours": 42.4
   },
   {
    "text": "@ realDonaldTrump MERRY CHRISTMAS TO EVERYONE, except for those who rob, murder, and kill innocent people for no reason whatsoever other than, in a certain way, their brains are mixed up, confused, and sick. Our Country has the best Crime Stats in its…",
    "link": "https://www.trumpstruth.org/statuses/44083",
-   "age_hours": 49.4
+   "age_hours": 49.8
   },
   {
    "text": "@ realDonaldTrump MERRY CHRISTMAS TO ALL! Have a great day — It will be an incredible year for America! President DONALD J. TRUMP Reposted Donald J. Trump MERRY CHRISTMAS TO ALL! Have a great day — It will be an incredible year for America! President DONALD…",
    "link": "https://www.trumpstruth.org/statuses/44082",
-   "age_hours": 49.4
+   "age_hours": 49.8
   },
   {
    "text": "Fed’s Warsh may not be able to avoid the Cook case much longer: cnbc.com/2026/12/13/lisa-cook- white-house-hearing-kevin-warsh-fed.html",
    "link": "https://www.trumpstruth.org/statuses/44081",
-   "age_hours": 50.8
+   "age_hours": 51.2
   }
  ],
  "live": {
