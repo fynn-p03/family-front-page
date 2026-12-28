@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T15:36:20.988863+00:00",
+ "updated": "2026-12-28T16:37:25.922206+00:00",
  "sections": {
   "uk": [
    {
@@ -11,7 +11,7 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/69021461/origin.png",
     "published": "2026-12-27T10:05:28+00:00",
-    "age_hours": 29.5,
+    "age_hours": 30.5,
     "score": 12,
     "rank": 10
    },
@@ -24,46 +24,7 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/69029045/origin.jpg",
     "published": "2026-12-28T15:34:03+00:00",
-    "age_hours": 0.0,
-    "score": 6,
-    "rank": 9
-   },
-   {
-    "title": "No 10 ‘concerned’ over Trump’s strikes on Cuba",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQW53VjF1UFhOU1Z1S3pwRDhRMjh0ZGNGckVUeW9IS19iSXhHbXQxejR5X0V1V1hHbEpSN3ZULVpQM1pQa2NVWHNlSXgzdHh2RG03UnBRb3BOQXRFbjNGSEdPV18zd3JsTUlFR05ncHdDaEozVV9ObFN5OUxLX3VxSUFLZ24tTW1IVGo4dW4yNHhzdXZQSEhSNUZhWFBiOFBzTEJES0ZvV1gyUQ?oc=5",
-    "summary": "",
-    "source": "The Telegraph",
-    "section": "uk",
-    "tier": "main",
-    "image": "",
-    "published": "2026-12-28T13:10:00+00:00",
-    "age_hours": 2.4,
-    "score": 6,
-    "rank": 9
-   },
-   {
-    "title": "Trump launches air strikes on Cuba",
-    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZVZoaHhFUjc2dGRmX0x2UTlrU2o3dlpiQ0tQVllUamtXbXlrZ0NDUUhIU19SQ29OV0pzVmlQYldlNDY5LTJHMlVCdGZYelRtck9ZSHZtcTByWkJUSXlUemxJd1h5RFJiUW9IUFZWRFpTTWVvMFFGalAtbUhMWDdtZ0pnTVFCZUZDV2pqUC1R?oc=5",
-    "summary": "",
-    "source": "The Telegraph",
-    "section": "uk",
-    "tier": "main",
-    "image": "",
-    "published": "2026-12-28T13:03:00+00:00",
-    "age_hours": 2.6,
-    "score": 6,
-    "rank": 9
-   },
-   {
-    "title": "Andy Burnham left 'concerned' over Cuba strikes as Labour Left put pressure on PM to condemn Donald Trump",
-    "link": "https://www.gbnews.com/politics/andy-burnham-cuba-labour-donald-trump",
-    "summary": "Andy Burnham is \"concerned\" after the US carried out \"precision strikes\" against Cuba, a Government spokesman has said. The Prime Minister has been facing calls from the Labour Left to condemn Donald Trump , with a protest scheduled to take place outside…",
-    "source": "GB News",
-    "section": "uk",
-    "tier": "main",
-    "image": "https://assets.rbl.ms/69027850/origin.jpg",
-    "published": "2026-12-28T12:46:17+00:00",
-    "age_hours": 2.8,
+    "age_hours": 1.1,
     "score": 6,
     "rank": 9
    },
@@ -76,9 +37,35 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-28T10:51:00+00:00",
-    "age_hours": 4.8,
+    "age_hours": 5.8,
     "score": 7,
     "rank": 9
+   },
+   {
+    "title": "No 10 ‘concerned’ over Trump’s strikes on Cuba",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQW53VjF1UFhOU1Z1S3pwRDhRMjh0ZGNGckVUeW9IS19iSXhHbXQxejR5X0V1V1hHbEpSN3ZULVpQM1pQa2NVWHNlSXgzdHh2RG03UnBRb3BOQXRFbjNGSEdPV18zd3JsTUlFR05ncHdDaEozVV9ObFN5OUxLX3VxSUFLZ24tTW1IVGo4dW4yNHhzdXZQSEhSNUZhWFBiOFBzTEJES0ZvV1gyUQ?oc=5",
+    "summary": "",
+    "source": "The Telegraph",
+    "section": "uk",
+    "tier": "main",
+    "image": "",
+    "published": "2026-12-28T13:10:00+00:00",
+    "age_hours": 3.5,
+    "score": 6,
+    "rank": 8
+   },
+   {
+    "title": "Andy Burnham left 'concerned' over Cuba strikes as Labour Left put pressure on PM to condemn Donald Trump",
+    "link": "https://www.gbnews.com/politics/andy-burnham-cuba-labour-donald-trump",
+    "summary": "Andy Burnham is \"concerned\" after the US carried out \"precision strikes\" against Cuba, a Government spokesman has said. The Prime Minister has been facing calls from the Labour Left to condemn Donald Trump , with a protest scheduled to take place outside…",
+    "source": "GB News",
+    "section": "uk",
+    "tier": "main",
+    "image": "https://assets.rbl.ms/69027850/origin.jpg",
+    "published": "2026-12-28T12:46:17+00:00",
+    "age_hours": 3.9,
+    "score": 6,
+    "rank": 8
    },
    {
     "title": "British tourists issued urgent travel warning after US attacks Cuba",
@@ -89,7 +76,7 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/69028091/origin.jpg",
     "published": "2026-12-28T12:29:53+00:00",
-    "age_hours": 3.1,
+    "age_hours": 4.1,
     "score": 6,
     "rank": 8
    },
@@ -102,7 +89,20 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/69027787/origin.jpg",
     "published": "2026-12-28T12:01:01+00:00",
-    "age_hours": 3.6,
+    "age_hours": 4.6,
+    "score": 6,
+    "rank": 8
+   },
+   {
+    "title": "Trump can’t bomb Cuba into becoming a democracy",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZEtPZ0gtcEdJX2xHV0tPdzRmc3RpRy1BYW9KLU1lOEgxZEUzcThwX1VkOTZOWE85VlNfUEtwbkhRcTBXcndFRzgyV1VUZnVhYXZISnNtbDA2czc5MkJqX2RNQnhYVHd1YURWTkFkZy1IM28xMGs5V0RYV2llWmJ3M0UyZ2FGWFg0YVJicFJUQlJTS3ktY3QwZnA0WjlJREE?oc=5",
+    "summary": "",
+    "source": "The Telegraph",
+    "section": "uk",
+    "tier": "main",
+    "image": "",
+    "published": "2026-12-28T10:09:00+00:00",
+    "age_hours": 6.5,
     "score": 6,
     "rank": 8
    },
@@ -115,7 +115,7 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/69027252/origin.jpg",
     "published": "2026-12-28T09:33:51+00:00",
-    "age_hours": 6.0,
+    "age_hours": 7.1,
     "score": 6,
     "rank": 8
    },
@@ -128,33 +128,20 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/69021022/origin.jpg",
     "published": "2026-12-27T08:17:45+00:00",
-    "age_hours": 31.3,
-    "score": 10,
-    "rank": 8
-   },
-   {
-    "title": "Nigel Farage slams Andy Burnham's plan to ban trail hunting: ‘Assault on Britain's way of life!'",
-    "link": "https://www.gbnews.com/politics/nigel-farage-hits-out-andy-burnham-plan-ban-trail-hunting-assault-britain-way-of-life-rural-community",
-    "summary": "Nigel Farage has blasted Andy Burnham's plan to ban trail hunting as an \"assault on Britain's way of life\", as communities warn the Prime Minister could face a High Court battle should he plough ahead. The Reform UK leader said the move could cost the Prime…",
-    "source": "GB News",
-    "section": "uk",
-    "tier": "main",
-    "image": "https://assets.rbl.ms/69017566/origin.jpg",
-    "published": "2026-12-26T16:32:03+00:00",
-    "age_hours": 47.1,
+    "age_hours": 32.3,
     "score": 10,
     "rank": 8
    },
    {
     "title": "Donald Trump launches 'precision' strikes on Cuba to 'eliminate drone and missile programme'",
     "link": "https://www.gbnews.com/news/us/donald-trump-launches-precision-strikes-cuba",
-    "summary": "Donald Trump has launched \"precision strikes\" on Cuba to \"to eliminate its offensive drone and missile programme\". Taking to Truth Social, the US President confirmed the US military had launched the strike, which he declared was \"completely successful\". Four…",
+    "summary": "Donald Trump has launched \"precision strikes\" on Cuba to \"to eliminate its offensive drone and missile programme\". The US President confirmed the US military had launched the overnight strike, which he hailed as a \"complete success\". Four warehouses were hit…",
     "source": "GB News",
     "section": "uk",
     "tier": "main",
     "image": "https://assets.rbl.ms/69028380/origin.jpg",
     "published": "2026-12-28T07:21:28+00:00",
-    "age_hours": 8.2,
+    "age_hours": 9.3,
     "score": 6,
     "rank": 7
    },
@@ -167,38 +154,38 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/69025477/origin.jpg",
     "published": "2026-12-28T01:00:36+00:00",
-    "age_hours": 14.6,
+    "age_hours": 15.6,
     "score": 6,
     "rank": 7
    },
    {
-    "title": "Former Archbishop of Canterbury admits Britain is NOT a Christian nation as he brands Tommy Robinson's Christmas rally 'baffling'",
-    "link": "https://www.gbnews.com/news/tommy-robinson-former-archbishop-canterbury",
-    "summary": "The former Archbishop of Canterbury has said Britain is not a Christian nation as he slammed convicted activist Tommy Robinson's Christmas rally as \"baffling\". Rowan Williams has said Christianity is a \"very bad candidate for nationalist mythology\" as he…",
+    "title": "Donald Trump sparks Cuban missile fears as he vows to 'free' nation from dictatorship",
+    "link": "https://www.gbnews.com/politics/us/donald-trump-cuba-missile-crisis-free-nation-from-dictatorship",
+    "summary": "Donald Trump has sparked fears over Cuban missiles as he vowed to \"free\" the nation from dictatorship. The United States President said he was \"not happy\" the communist state had been ramping up its menacing drone and missile stock in recent weeks. Simmering…",
     "source": "GB News",
     "section": "uk",
     "tier": "main",
-    "image": "https://assets.rbl.ms/69025240/origin.png",
-    "published": "2026-12-28T00:31:13+00:00",
-    "age_hours": 15.1,
-    "score": 5,
+    "image": "https://assets.rbl.ms/69024797/origin.png",
+    "published": "2026-12-27T22:32:00+00:00",
+    "age_hours": 18.1,
+    "score": 6,
+    "rank": 6
+   },
+   {
+    "title": "Trump: US has chance to free Cuba",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMi1LUnFLSFVGN0hVQy04RXNMTVNidFBYVTZaV202UGVsazU4Nkdhdm11VnQ1THVPSlpLVTZEUUlzQ0x2ZFh6QVlBdEREVjM1TG1SYmN0ZkJNTUs3RTRMQ2RTbDZNcGxrOUJKQ0dRS083cGxGenlUQ3JZOEs4TGJHOTUxR21yLTFiYWdUdkk3dVVQVnhmV2ZITk5tRmh5MHdZcnRTR1NoX243UUJP?oc=5",
+    "summary": "",
+    "source": "The Telegraph",
+    "section": "uk",
+    "tier": "main",
+    "image": "",
+    "published": "2026-12-27T17:42:00+00:00",
+    "age_hours": 22.9,
+    "score": 6,
     "rank": 6
    }
   ],
   "us": [
-   {
-    "title": "Vice President JD Vance notably silent on Cuba strikes",
-    "link": "https://nypost.com/2026/12/28/us-news/vice-president-jd-vance-notably-silent-on-cuba-strikes/",
-    "summary": "Secretary of State Marco Rubio and War Secretary Pete Hegseth took to social media to tout the mission, making Vance’s silence all the more louder.",
-    "source": "NY Post",
-    "section": "us",
-    "tier": "main",
-    "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fjd-vance-cuba-attacks-silence-comp.jpg?quality%3D90%26strip%3Dall",
-    "published": "2026-12-28T07:42:59-05:00",
-    "age_hours": 2.9,
-    "score": 8,
-    "rank": 11
-   },
    {
     "title": "Trump’s ‘made in China’ comments about Taiwan chips spark policy debate",
     "link": "https://nypost.com/2026/12/28/tech/trumps-china-comments-about-taiwan-chips-spark-policy-debate/",
@@ -208,22 +195,61 @@
     "tier": "main",
     "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F153199814.jpg?quality%3D90%26strip%3Dall",
     "published": "2026-12-28T10:01:52-05:00",
-    "age_hours": 0.6,
+    "age_hours": 1.6,
     "score": 7,
     "rank": 10
    },
    {
-    "title": "World governments react to Trump's Cuba strikes with skepticism, urge no further escalation",
-    "link": "https://www.foxnews.com/politics/world-governments-react-trumps-cuba-strikes-skepticism-urge-no-further-escalation",
-    "summary": "China and Russia condemn Donald Trump's strikes on Cuban military installations as illegal aggression, while Germany demands the U.S. explain the threat.",
+    "title": "Vice President JD Vance notably silent on Cuba strikes",
+    "link": "https://nypost.com/2026/12/28/us-news/vice-president-jd-vance-notably-silent-on-cuba-strikes/",
+    "summary": "Secretary of State Marco Rubio and War Secretary Pete Hegseth took to social media to tout the mission, making Vance’s silence all the more louder.",
+    "source": "NY Post",
+    "section": "us",
+    "tier": "main",
+    "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fjd-vance-cuba-attacks-silence-comp.jpg?quality%3D90%26strip%3Dall",
+    "published": "2026-12-28T07:42:59-05:00",
+    "age_hours": 3.9,
+    "score": 8,
+    "rank": 10
+   },
+   {
+    "title": "Fidel Castro’s exiled daughter sends powerful message to family still in Cuba: ‘Realize you have lost’",
+    "link": "https://nypost.com/2026/12/28/us-news/fidel-castros-exiled-daughter-sends-powerful-message-to-family-still-in-cuba-realize-you-have-lost/",
+    "summary": "Fidel Castro’s exiled daughter has sent a message to her family in the Cuban regime after the Trump administration launched a military strike on the island: “Realize you have lost.”",
+    "source": "NY Post",
+    "section": "us",
+    "tier": "main",
+    "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Ffidel-castoru-daughter-cuba-attack-comp.jpg?quality%3D90%26strip%3Dall",
+    "published": "2026-12-28T11:25:04-05:00",
+    "age_hours": 0.2,
+    "score": 6,
+    "rank": 9
+   },
+   {
+    "title": "What were the Cuban weapons that led to Trump strike?",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcXh1WE1VTERlNVNWdTNubnl5UTZvd0tCOHdGd0VGMWwxMlJrVTgwSVBUTFFGWnlZYWN1VDFOUGVkMTJDUTFXSTBPdGl2LTJNSUtkR1FWSHVScWdpNnBSN0U4TWllUm4tSEx0RFBwa09NZTNrMGZ2b1FtLXlpNnRVZ1B1NUhVU0V4azY4VDRRdUVKYkpCeUxJTkdIajhJWldtY3U5UUp3?oc=5",
+    "summary": "",
+    "source": "The Telegraph",
+    "section": "us",
+    "tier": "main",
+    "image": "",
+    "published": "2026-12-28T16:00:00+00:00",
+    "age_hours": 0.6,
+    "score": 6,
+    "rank": 9
+   },
+   {
+    "title": "Ro Khanna condemns Cuba strike, says Democrats 'must' impeach Trump when they take over Congress in January",
+    "link": "https://www.foxnews.com/politics/ro-khanna-condemns-cuba-strike-says-democrats-must-impeach-trump-they-take-congress-january",
+    "summary": "Rep. Ro Khanna says Democrats must impeach Donald Trump after the Cuba strike, citing the Iran war and firings as the House reconvenes on January 3.",
     "source": "Fox News",
     "section": "us",
     "tier": "main",
-    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/president-donald-trump-december-12-2026.png?ve=1&tl=1",
-    "published": "2026-12-28T07:44:11-05:00",
-    "age_hours": 2.9,
-    "score": 7,
-    "rank": 10
+    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/ro-khanna-december.jpg?ve=1&tl=1",
+    "published": "2026-12-28T10:37:54-05:00",
+    "age_hours": 1.0,
+    "score": 6,
+    "rank": 9
    },
    {
     "title": "Cubans must be able to ‘choose their own leaders,’ Rubio says after US strikes",
@@ -234,20 +260,20 @@
     "tier": "main",
     "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Frubio-cubans-leaders-choice-comp.jpg?quality%3D90%26strip%3Dall",
     "published": "2026-12-28T10:20:08-05:00",
-    "age_hours": 0.3,
+    "age_hours": 1.3,
     "score": 6,
     "rank": 9
    },
    {
     "title": "Trump hails 'flawless performance' in Cuba military operation, warns Havana against 'foolish' retaliation",
     "link": "https://www.foxnews.com/politics/trump-hails-flawless-performance-cuba-military-operation-warns-havana-foolish-retaliation",
-    "summary": "",
+    "summary": "President Donald Trump defended U.S. military strikes against Cuba, citing threats to American national security and Havana's ties to U.S. adversaries, as experts weighed the prospects for ending communist rule.",
     "source": "Fox News",
     "section": "us",
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/trump4.jpg?ve=1&tl=1",
     "published": "2026-12-28T10:00:22-05:00",
-    "age_hours": 0.6,
+    "age_hours": 1.6,
     "score": 6,
     "rank": 9
    },
@@ -260,46 +286,46 @@
     "tier": "main",
     "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fro-khanna-trump-impeachment-cuba-strikes-comp.jpg?quality%3D90%26strip%3Dall",
     "published": "2026-12-28T09:57:09-05:00",
-    "age_hours": 0.7,
+    "age_hours": 1.7,
     "score": 6,
     "rank": 9
    },
    {
-    "title": "Key 2026 White House moments: Staff shake-ups, foreign policy reset and crushing midterms mark whirlwind year",
-    "link": "https://www.foxnews.com/politics/key-2026-white-house-moments-staff-shakeups-foreign-policy-reset-crushing-midterms-mark-whirlwind-year",
-    "summary": "President Donald Trump's sixth year brought the Iran War, Kristi Noem's DHS firing and crushing GOP midterm losses.",
+    "title": "World governments react to Trump's Cuba strikes with skepticism, urge no further escalation",
+    "link": "https://www.foxnews.com/politics/world-governments-react-trumps-cuba-strikes-skepticism-urge-no-further-escalation",
+    "summary": "China and Russia condemn Donald Trump's strikes on Cuban military installations as illegal aggression, while Germany demands the U.S. explain the threat.",
     "source": "Fox News",
     "section": "us",
     "tier": "main",
-    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/07/1200/675/trump-thumbs-up.jpg?ve=1&tl=1",
-    "published": "2026-12-28T08:00:12-05:00",
-    "age_hours": 2.6,
-    "score": 6,
+    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/president-donald-trump-december-12-2026.png?ve=1&tl=1",
+    "published": "2026-12-28T07:44:11-05:00",
+    "age_hours": 3.9,
+    "score": 7,
     "rank": 9
    },
    {
-    "title": "President Trump to sign Kayleigh’s law to protect survivors from ever being contacted again by their abusers",
-    "link": "https://nypost.com/2026/12/28/us-news/president-trump-to-sign-kayleighs-law-to-protect-survivors-from-ever-being-contacted-again-by-their-abusers/",
-    "summary": "Named after Kayleigh Kozak, an Arizona woman who was abused by her coach in the sixth grade, the law gives victims of serious felonies, violent crimes, and sex offenses lifetime no-contact protection.",
-    "source": "NY Post",
+    "title": "Trump launches air strikes on Cuba",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZVZoaHhFUjc2dGRmX0x2UTlrU2o3dlpiQ0tQVllUamtXbXlrZ0NDUUhIU19SQ29OV0pzVmlQYldlNDY5LTJHMlVCdGZYelRtck9ZSHZtcTByWkJUSXlUemxJd1h5RFJiUW9IUFZWRFpTTWVvMFFGalAtbUhMWDdtZ0pnTVFCZUZDV2pqUC1R?oc=5",
+    "summary": "",
+    "source": "The Telegraph",
     "section": "us",
     "tier": "main",
-    "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F153166524.jpg?quality%3D90%26strip%3Dall",
-    "published": "2026-12-28T07:00:00-05:00",
+    "image": "",
+    "published": "2026-12-28T13:03:00+00:00",
     "age_hours": 3.6,
     "score": 6,
     "rank": 8
    },
    {
-    "title": "Trump’s Cuba strike draws battle lines between anti-regime lawmakers and growing number of Democrats",
-    "link": "https://www.foxnews.com/politics/trumps-cuba-strike-draws-battle-lines-between-anti-regime-lawmakers-growing-number-democrats",
-    "summary": "President Donald Trump ordered a strike on Cuba's Havana drone program as Rep. Gimenez cheered it and Sen. Ruben Gallego fumed over a \"stupid war.\"",
-    "source": "Fox News",
+    "title": "Navy Vet Explains Just How Real Cuba’s Terror Threat Was To U.S. Cruise Ships",
+    "link": "https://www.dailywire.com/news/navy-vet-explains-just-how-real-cubas-terror-threat-was-to-u-s-cruise-ships",
+    "summary": "A former Navy fighter pilot is sounding the alarm over the threat posed by America’s enemies just 90 miles from its shores, arguing that President Donald Trump’s strike on Cuba was long overdue. Trump said the U.S. military destroyed the targeted weapons…",
+    "source": "Daily Wire",
     "section": "us",
     "tier": "main",
-    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/trump-hegseth-july-2026.png?ve=1&tl=1",
-    "published": "2026-12-28T06:00:12-05:00",
-    "age_hours": 4.6,
+    "image": "https://dw-wp-production.imgix.net/2026/12/GettyImages-72701700.jpg",
+    "published": "2026-12-28T10:35:41+00:00",
+    "age_hours": 6.0,
     "score": 6,
     "rank": 8
    },
@@ -312,20 +338,20 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-28T10:39:00+00:00",
-    "age_hours": 5.0,
+    "age_hours": 6.0,
     "score": 6,
     "rank": 8
    },
    {
-    "title": "Trump can’t bomb Cuba into becoming a democracy",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZEtPZ0gtcEdJX2xHV0tPdzRmc3RpRy1BYW9KLU1lOEgxZEUzcThwX1VkOTZOWE85VlNfUEtwbkhRcTBXcndFRzgyV1VUZnVhYXZISnNtbDA2czc5MkJqX2RNQnhYVHd1YURWTkFkZy1IM28xMGs5V0RYV2llWmJ3M0UyZ2FGWFg0YVJicFJUQlJTS3ktY3QwZnA0WjlJREE?oc=5",
-    "summary": "",
-    "source": "The Telegraph",
+    "title": "WATCH: Trump’s Full Remarks Following U.S. Strike On Cuba",
+    "link": "https://www.dailywire.com/news/watch-trumps-full-remarks-following-u-s-strike-on-cuba",
+    "summary": "Read the full transcript of President Donald Trump’s remarks below: Thank you very much. A busy evening. Thank you for being here. At my direction last night, the United States military and Southern Command carried out precision strikes against the communist…",
+    "source": "Daily Wire",
     "section": "us",
     "tier": "main",
-    "image": "",
-    "published": "2026-12-28T10:09:00+00:00",
-    "age_hours": 5.5,
+    "image": "https://news.dailywire.com/wp-content/uploads/2026/12/GettyImages-2311013003.jpg",
+    "published": "2026-12-28T10:21:07+00:00",
+    "age_hours": 6.3,
     "score": 6,
     "rank": 8
    },
@@ -338,34 +364,8 @@
     "tier": "main",
     "image": "https://dw-wp-production.imgix.net/2026/12/GettyImages-2311266852.jpg",
     "published": "2026-12-28T09:20:24+00:00",
-    "age_hours": 6.3,
+    "age_hours": 7.3,
     "score": 6,
-    "rank": 8
-   },
-   {
-    "title": "Trump Orders Strike On Cuba’s Military Arsenal Over Threats To U.S.",
-    "link": "https://www.dailywire.com/news/trump-orders-strike-on-cubas-military-arsenal-over-threats-to-u-s",
-    "summary": "The United States launched a precision military strike against Cuba’s communist regime early Monday morning, following weeks of mounting public pressure from the Trump administration. In a post on Truth Social shortly after 2 a.m. ET, President Donald Trump…",
-    "source": "Daily Wire",
-    "section": "us",
-    "tier": "main",
-    "image": "https://dw-wp-production.imgix.net/2026/12/missile-.jpeg",
-    "published": "2026-12-28T09:01:36+00:00",
-    "age_hours": 6.6,
-    "score": 6,
-    "rank": 8
-   },
-   {
-    "title": "The Other Trump Making History In Washington",
-    "link": "https://www.dailywire.com/news/the-other-trump-making-history-in-washington",
-    "summary": "While most Americans know Melania Trump for her elegance and poise, behind the scenes, the first lady has been working tirelessly to make history. From negotiating a ceasefire between Russia and Ukraine to securing legislative victories, Trump has spent 2026…",
-    "source": "Daily Wire",
-    "section": "us",
-    "tier": "main",
-    "image": "https://news.dailywire.com/wp-content/uploads/2026/12/GettyImages-2211264301.jpg",
-    "published": "2026-12-28T05:00:46+00:00",
-    "age_hours": 10.6,
-    "score": 7,
     "rank": 8
    }
   ],
@@ -379,22 +379,9 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/08/1200/675/trump-rubio-maduro-fox-news.png?ve=1&tl=1",
     "published": "2026-12-28T02:17:38-05:00",
-    "age_hours": 8.3,
+    "age_hours": 9.3,
     "score": 6,
     "rank": 7
-   },
-   {
-    "title": "Christmas Day travelers stranded hundreds of miles from destination after airport curfew derails flight",
-    "link": "https://www.foxnews.com/world/christmas-day-travelers-stranded-hundreds-miles-from-destination-after-airport-curfew-derails-flight",
-    "summary": "A Christmas Day Jetstar flight carrying 180 people was diverted hundreds of miles after the crew narrowly missed Sydney Airport's overnight curfew.",
-    "source": "Fox News",
-    "section": "world",
-    "tier": "main",
-    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/10/1200/675/AUSTRALIA-SYDNEY-AIRPORT-INVESTIGATION-TRAVEL-4.jpg?ve=1&tl=1",
-    "published": "2026-12-27T18:50:37-05:00",
-    "age_hours": 15.8,
-    "score": 2,
-    "rank": 3
    },
    {
     "title": "Why Taiwan matters to America's national security as experts weigh threats from China",
@@ -405,9 +392,22 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/12/1200/675/taiwan-binoculars-china.jpg?ve=1&tl=1",
     "published": "2026-12-27T09:08:00-05:00",
-    "age_hours": 25.5,
+    "age_hours": 26.5,
     "score": 5,
     "rank": 3
+   },
+   {
+    "title": "Christmas Day travelers stranded hundreds of miles from destination after airport curfew derails flight",
+    "link": "https://www.foxnews.com/world/christmas-day-travelers-stranded-hundreds-miles-from-destination-after-airport-curfew-derails-flight",
+    "summary": "A Christmas Day Jetstar flight carrying 180 people was diverted hundreds of miles after the crew narrowly missed Sydney Airport's overnight curfew.",
+    "source": "Fox News",
+    "section": "world",
+    "tier": "main",
+    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/10/1200/675/AUSTRALIA-SYDNEY-AIRPORT-INVESTIGATION-TRAVEL-4.jpg?ve=1&tl=1",
+    "published": "2026-12-27T18:50:37-05:00",
+    "age_hours": 16.8,
+    "score": 2,
+    "rank": 2
    },
    {
     "title": "Zelenskyy accuses Russia of deadly overnight strikes on energy and residential targets, looks to 'response'",
@@ -418,7 +418,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/zelenskiy-ukraine-interview-kyiv.jpg?ve=1&tl=1",
     "published": "2026-12-27T07:43:23-05:00",
-    "age_hours": 26.9,
+    "age_hours": 27.9,
     "score": 4,
     "rank": 2
    },
@@ -431,7 +431,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/idf-beirut-strike-aftermath.jpg?ve=1&tl=1",
     "published": "2026-12-26T21:42:33-05:00",
-    "age_hours": 36.9,
+    "age_hours": 37.9,
     "score": 3,
     "rank": 1
    },
@@ -444,7 +444,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/zelenskiy-ukraine-interview-kyiv.jpg?ve=1&tl=1",
     "published": "2026-12-26T13:57:04-05:00",
-    "age_hours": 44.7,
+    "age_hours": 45.7,
     "score": 3,
     "rank": 1
    },
@@ -457,12 +457,25 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/brazil-retirement-.png?ve=1&tl=1",
     "published": "2026-12-26T16:17:32-05:00",
-    "age_hours": 42.3,
+    "age_hours": 43.3,
     "score": 2,
     "rank": 0
    }
   ],
   "faith": [
+   {
+    "title": "Pioneering Christian rock musician Darrell Mansfield dies on Christmas Day",
+    "link": "https://www.christianpost.com/news/christian-rock-musician-darrell-mansfield-dies-on-christmas-day.html",
+    "summary": "Darrell Mansfield, an American Christian rock singer, songwriter and harmonica player, died in his sleep on Christmas Day. He was 75.",
+    "source": "Christian Post",
+    "section": "faith",
+    "tier": "main",
+    "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273260_w_550_304_808_297.jpg?v=20261228104928",
+    "published": "2026-12-28T10:49:00-05:00",
+    "age_hours": 0.8,
+    "score": 5,
+    "rank": 8
+   },
    {
     "title": "Islamists behead 34 Christians in Mozambique as attacks mount: bishop",
     "link": "https://www.christianpost.com/news/islamists-behead-34-christians-in-mozambique-as-attacks-mount.html",
@@ -472,7 +485,7 @@
     "tier": "main",
     "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273258_w_550_367.jpg?v=20261228101022",
     "published": "2026-12-28T10:09:00-05:00",
-    "age_hours": 0.5,
+    "age_hours": 1.5,
     "score": 5,
     "rank": 8
    },
@@ -485,7 +498,7 @@
     "tier": "main",
     "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273256_w_550_367.jpg?v=20261226122846",
     "published": "2026-12-26T12:25:07-05:00",
-    "age_hours": 46.2,
+    "age_hours": 47.2,
     "score": 9,
     "rank": 7
    },
@@ -498,7 +511,7 @@
     "tier": "main",
     "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273262_w_550_367.jpg?v=20261228091250",
     "published": "2026-12-28T09:00:31-05:00",
-    "age_hours": 1.6,
+    "age_hours": 2.6,
     "score": 2,
     "rank": 5
    },
@@ -527,19 +540,6 @@
     "rank": 5
    },
    {
-    "title": "Donors more than replace nearly 1,000 toys stolen from Texas church before Christmas",
-    "link": "https://www.christianpost.com/news/donors-more-than-replace-toys-stolen-from-texas-church.html",
-    "summary": "Donors have more than replaced nearly 1,000 toys that thieves stole from a Dallas church’s holiday drive last week. Families who came for the giveaway on Christmas Eve found more gifts waiting than before the theft.",
-    "source": "Christian Post",
-    "section": "faith",
-    "tier": "main",
-    "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273259_w_550_299.jpg?v=20261227104658",
-    "published": "2026-12-27T10:46:00-05:00",
-    "age_hours": 23.8,
-    "score": 4,
-    "rank": 4
-   },
-   {
     "title": "Faith In Action | Episode #10 | Highs and Lows of 2026",
     "link": "https://www.christian.org.uk/resource/faith-in-action-episode-10-highs-and-lows-of-2026/",
     "summary": "",
@@ -560,7 +560,7 @@
     "tier": "main",
     "image": "https://media.swncdn.com/via/images/2022/05/12/25473-speaker-gettyimages-wavebreakmedia_source_file.jpg",
     "published": "2026-12-28T01:05:00-05:00",
-    "age_hours": 9.5,
+    "age_hours": 10.5,
     "score": 2,
     "rank": 3
    },
@@ -573,7 +573,7 @@
     "tier": "main",
     "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273249_w_550_367_691_458.jpg?v=20261227235950",
     "published": "2026-12-28T00:02:03-05:00",
-    "age_hours": 10.6,
+    "age_hours": 11.6,
     "score": 2,
     "rank": 3
    },
@@ -586,7 +586,7 @@
     "tier": "main",
     "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273240_w_550_367_539_235.jpg?v=20261227235918",
     "published": "2026-12-28T00:01:03-05:00",
-    "age_hours": 10.6,
+    "age_hours": 11.6,
     "score": 2,
     "rank": 3
    },
@@ -597,9 +597,9 @@
     "source": "Christian Post",
     "section": "faith",
     "tier": "main",
-    "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273236_w_550_370_473_250.jpg?v=20261227102217",
+    "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273236_w_550_370_473_250.jpg?v=20261228105252",
     "published": "2026-12-27T10:21:00-05:00",
-    "age_hours": 24.3,
+    "age_hours": 25.3,
     "score": 5,
     "rank": 3
    },
@@ -612,7 +612,7 @@
     "tier": "main",
     "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273246_w_550_367_507_273.jpg?v=20261226234321",
     "published": "2026-12-27T00:05:14-05:00",
-    "age_hours": 34.5,
+    "age_hours": 35.5,
     "score": 5,
     "rank": 3
    },
@@ -625,7 +625,7 @@
     "tier": "main",
     "image": "https://i.swncdn.com/media/950w/via/images/2023/12/08/33880/33880-pexels-denis-gvozdov_source_file.jpg",
     "published": "2026-12-27T00:00:00-05:00",
-    "age_hours": 34.6,
+    "age_hours": 35.6,
     "score": 5,
     "rank": 3
    },
@@ -638,22 +638,22 @@
     "tier": "main",
     "image": "https://i.swncdn.com/media/950w/via/images/2022/12/08/28688/28688-istockgetty-images-plusalvaro-moreno-perez_source_file.jpg",
     "published": "2026-12-27T00:05:00-05:00",
-    "age_hours": 34.5,
+    "age_hours": 35.5,
     "score": 2,
     "rank": 0
    }
   ],
   "video": [
    {
-    "title": "BREAKING: Donald Trump says Cuba strike was 'a success' as he delivers press conference | GB News",
-    "link": "https://www.youtube.com/shorts/pYFsdqZhSDU",
+    "title": "Donald Trump's strike on Iran is a huge concern for the rest of the world | GB News",
+    "link": "https://www.youtube.com/shorts/0tjFjm36WyY",
     "summary": "For more content go to https://www.gbnews.com or download the GB News app: https://www.gbnews.com/app Become a Friend of GB News: gbnews.com/friend SUBSCRIBE to our YouTube channel for more videos: https://www.youtube.com/@GBNewsOnline Follow us on X…",
     "source": "GB News",
     "section": "video",
     "tier": "main",
-    "image": "https://i1.ytimg.com/vi/pYFsdqZhSDU/hqdefault.jpg",
-    "published": "2026-12-28T15:09:25+00:00",
-    "age_hours": 0.4,
+    "image": "https://i1.ytimg.com/vi/0tjFjm36WyY/hqdefault.jpg",
+    "published": "2026-12-28T16:00:33+00:00",
+    "age_hours": 0.6,
     "score": 6,
     "rank": 6
    },
@@ -665,34 +665,8 @@
     "section": "video",
     "tier": "main",
     "image": "https://i4.ytimg.com/vi/GbBie6kWVss/hqdefault.jpg",
-    "published": "2026-12-28T14:53:57+00:00",
-    "age_hours": 0.7,
-    "score": 6,
-    "rank": 6
-   },
-   {
-    "title": "UK 'CONCERNED' over Trump's Cuba strikes as government breaks silence | GB News",
-    "link": "https://www.youtube.com/watch?v=6A7nSwBwg8Y",
-    "summary": "Former Defence Minister Al Carns joins Good Afternoon Britain to weigh in on the US strikes on Cuba - as the British government releases a statement saying the UK is \"concerned about developments overnight For more content go to https://www.gbnews.com or…",
-    "source": "GB News",
-    "section": "video",
-    "tier": "main",
-    "image": "https://i3.ytimg.com/vi/6A7nSwBwg8Y/hqdefault.jpg",
-    "published": "2026-12-28T13:57:28+00:00",
-    "age_hours": 1.6,
-    "score": 6,
-    "rank": 6
-   },
-   {
-    "title": "BREAKING: UK Government responds to Donald Trump's strike on Cuba | GB News",
-    "link": "https://www.youtube.com/shorts/jSDzJnRJrmU",
-    "summary": "For more content go to https://www.gbnews.com or download the GB News app: https://www.gbnews.com/app Become a Friend of GB News: gbnews.com/friend SUBSCRIBE to our YouTube channel for more videos: https://www.youtube.com/@GBNewsOnline Follow us on X…",
-    "source": "GB News",
-    "section": "video",
-    "tier": "main",
-    "image": "https://i3.ytimg.com/vi/jSDzJnRJrmU/hqdefault.jpg",
-    "published": "2026-12-28T13:12:21+00:00",
-    "age_hours": 2.4,
+    "published": "2026-12-28T15:51:30+00:00",
+    "age_hours": 0.8,
     "score": 6,
     "rank": 6
    },
@@ -704,8 +678,47 @@
     "section": "video",
     "tier": "main",
     "image": "https://i1.ytimg.com/vi/hi01ITCt71A/hqdefault.jpg",
-    "published": "2026-12-28T10:35:04+00:00",
-    "age_hours": 5.0,
+    "published": "2026-12-28T15:45:52+00:00",
+    "age_hours": 0.9,
+    "score": 6,
+    "rank": 6
+   },
+   {
+    "title": "President Trump speaks for FIRST TIME following US strikes on CUBA | GB News",
+    "link": "https://www.youtube.com/watch?v=cHI-SNXO1qQ",
+    "summary": "US President Donald Trump addresses the nation following successful military strikes on Cuba. Get the latest details here. President Trump, speaking alongside Secretary of State Rubio, confirms that the targeted operations were a complete success. The mission…",
+    "source": "GB News",
+    "section": "video",
+    "tier": "main",
+    "image": "https://i4.ytimg.com/vi/cHI-SNXO1qQ/hqdefault.jpg",
+    "published": "2026-12-28T15:40:24+00:00",
+    "age_hours": 1.0,
+    "score": 10,
+    "rank": 10
+   },
+   {
+    "title": "President Trump on America's successful strikes on Cuba's attack drones and missile program.",
+    "link": "https://www.youtube.com/shorts/tzW43TutEOs",
+    "summary": "At President Trump's direction, the United States carried out successful precision strikes against the communist Cuban regime's attack drones and missile program. \"From the time the regime first seized power, they have continually provided a foothold for…",
+    "source": "The White House",
+    "section": "video",
+    "tier": "main",
+    "image": "https://i1.ytimg.com/vi/tzW43TutEOs/hqdefault.jpg",
+    "published": "2026-12-28T15:38:06+00:00",
+    "age_hours": 1.0,
+    "score": 6,
+    "rank": 6
+   },
+   {
+    "title": "Donald Trump sends STERN warning to Cuba: 'To retaliate would be FOOLISH' | GB News",
+    "link": "https://www.youtube.com/shorts/O5_eUd91d3Q",
+    "summary": "For more content go to https://www.gbnews.com or download the GB News app: https://www.gbnews.com/app Become a Friend of GB News: gbnews.com/friend SUBSCRIBE to our YouTube channel for more videos: https://www.youtube.com/@GBNewsOnline Follow us on X…",
+    "source": "GB News",
+    "section": "video",
+    "tier": "main",
+    "image": "https://i4.ytimg.com/vi/O5_eUd91d3Q/hqdefault.jpg",
+    "published": "2026-12-28T15:28:23+00:00",
+    "age_hours": 1.2,
     "score": 6,
     "rank": 6
    },
@@ -718,7 +731,7 @@
     "tier": "main",
     "image": "https://i1.ytimg.com/vi/pxmR1vPfjes/hqdefault.jpg",
     "published": "2026-12-28T01:36:03+00:00",
-    "age_hours": 14.0,
+    "age_hours": 15.0,
     "score": 2,
     "rank": 2
    },
@@ -731,7 +744,7 @@
     "tier": "main",
     "image": "https://i2.ytimg.com/vi/ax-WBMWoQPw/hqdefault.jpg",
     "published": "2026-12-27T18:11:39+00:00",
-    "age_hours": 21.4,
+    "age_hours": 22.4,
     "score": 6,
     "rank": 6
    },
@@ -744,22 +757,9 @@
     "tier": "main",
     "image": "https://i2.ytimg.com/vi/e5mH-Xbi2pg/hqdefault.jpg",
     "published": "2026-12-26T22:36:20+00:00",
-    "age_hours": 41.0,
+    "age_hours": 42.0,
     "score": 3,
     "rank": 3
-   },
-   {
-    "title": "Families Across America Thank President Trump For Trump Accounts",
-    "link": "https://www.youtube.com/watch?v=Na7mk6liFg8",
-    "summary": "A HISTORIC INVESTMENT IN AMERICA’S CHILDREN! 🇺🇸 Trump Accounts are here, and families across America are thanking President Trump for helping jumpstart their children’s American Dream! Claim yours today on the App Store or at TrumpAccounts.gov",
-    "source": "The White House",
-    "section": "video",
-    "tier": "main",
-    "image": "https://i3.ytimg.com/vi/Na7mk6liFg8/hqdefault.jpg",
-    "published": "2026-12-26T17:45:40+00:00",
-    "age_hours": 45.8,
-    "score": 6,
-    "rank": 6
    },
    {
     "title": "Zia Yusuf warns the government is treating migrant \"invaders\" more generously than its own people",
@@ -770,7 +770,7 @@
     "tier": "main",
     "image": "https://i2.ytimg.com/vi/yy6urCMfeBg/hqdefault.jpg",
     "published": "2026-12-26T16:21:58+00:00",
-    "age_hours": 47.2,
+    "age_hours": 48.3,
     "score": 12,
     "rank": 12
    },
@@ -783,7 +783,7 @@
     "tier": "main",
     "image": "https://i4.ytimg.com/vi/ShHAwTUj9a8/hqdefault.jpg",
     "published": "2026-12-24T19:55:20+00:00",
-    "age_hours": 91.7,
+    "age_hours": 92.7,
     "score": 3,
     "rank": 3
    },
@@ -796,7 +796,7 @@
     "tier": "main",
     "image": "https://i2.ytimg.com/vi/EYJXnuEPY30/hqdefault.jpg",
     "published": "2026-12-24T11:00:38+00:00",
-    "age_hours": 100.6,
+    "age_hours": 101.6,
     "score": 9,
     "rank": 9
    },
@@ -809,7 +809,7 @@
     "tier": "main",
     "image": "https://i2.ytimg.com/vi/uq_ZGNlSLtA/hqdefault.jpg",
     "published": "2026-12-23T12:30:29+00:00",
-    "age_hours": 123.1,
+    "age_hours": 124.1,
     "score": 7,
     "rank": 7
    },
@@ -822,7 +822,7 @@
     "tier": "main",
     "image": "https://i3.ytimg.com/vi/2kWoiE3_qZs/hqdefault.jpg",
     "published": "2026-12-23T11:40:23+00:00",
-    "age_hours": 123.9,
+    "age_hours": 125.0,
     "score": 7,
     "rank": 7
    },
@@ -835,7 +835,7 @@
     "tier": "main",
     "image": "https://i2.ytimg.com/vi/9YoC172HTyA/hqdefault.jpg",
     "published": "2026-12-22T23:48:31+00:00",
-    "age_hours": 135.8,
+    "age_hours": 136.8,
     "score": 7,
     "rank": 7
    },
@@ -848,7 +848,7 @@
     "tier": "main",
     "image": "https://i2.ytimg.com/vi/ukO_m925uDc/hqdefault.jpg",
     "published": "2026-12-22T23:10:27+00:00",
-    "age_hours": 136.4,
+    "age_hours": 137.4,
     "score": 6,
     "rank": 6
    },
@@ -861,7 +861,7 @@
     "tier": "main",
     "image": "https://i3.ytimg.com/vi/Bk6vTGFKPM8/hqdefault.jpg",
     "published": "2026-12-22T08:26:45+00:00",
-    "age_hours": 151.2,
+    "age_hours": 152.2,
     "score": 8,
     "rank": 8
    },
@@ -874,7 +874,7 @@
     "tier": "main",
     "image": "https://i2.ytimg.com/vi/UHxjEKi4iBc/hqdefault.jpg",
     "published": "2026-12-21T23:00:15+00:00",
-    "age_hours": 160.6,
+    "age_hours": 161.6,
     "score": 7,
     "rank": 7
    },
@@ -887,7 +887,7 @@
     "tier": "main",
     "image": "https://i2.ytimg.com/vi/9H7CTbUsrAQ/hqdefault.jpg",
     "published": "2026-12-21T20:39:52+00:00",
-    "age_hours": 162.9,
+    "age_hours": 164.0,
     "score": 6,
     "rank": 6
    },
@@ -900,7 +900,7 @@
     "tier": "main",
     "image": "https://i4.ytimg.com/vi/7foYvCN28E8/hqdefault.jpg",
     "published": "2026-12-17T16:32:48+00:00",
-    "age_hours": 263.1,
+    "age_hours": 264.1,
     "score": 6,
     "rank": 6
    },
@@ -913,7 +913,7 @@
     "tier": "main",
     "image": "https://i2.ytimg.com/vi/aRl94A3-7Qg/hqdefault.jpg",
     "published": "2026-12-16T13:16:42+00:00",
-    "age_hours": 290.3,
+    "age_hours": 291.3,
     "score": 7,
     "rank": 7
    },
@@ -926,7 +926,7 @@
     "tier": "main",
     "image": "https://i4.ytimg.com/vi/gl1tyOPjyeA/hqdefault.jpg",
     "published": "2026-12-16T11:30:45+00:00",
-    "age_hours": 292.1,
+    "age_hours": 293.1,
     "score": 7,
     "rank": 7
    },
@@ -939,7 +939,7 @@
     "tier": "main",
     "image": "https://i2.ytimg.com/vi/udDSH1YHdIw/hqdefault.jpg",
     "published": "2026-12-14T23:00:37+00:00",
-    "age_hours": 328.6,
+    "age_hours": 329.6,
     "score": 7,
     "rank": 7
    },
@@ -952,12 +952,25 @@
     "tier": "main",
     "image": "https://i2.ytimg.com/vi/eQuppChgn-E/hqdefault.jpg",
     "published": "2026-12-14T18:00:04+00:00",
-    "age_hours": 333.6,
+    "age_hours": 334.6,
     "score": 6,
     "rank": 6
    }
   ],
   "tommy": [
+   {
+    "title": "EV drivers with home chargers risk £16.34 cost from January 1",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcHhjYjlKRVFIRnNIRG1Fc0VXVkc2c2pyY1pwVUN4RmRFR3Nxak1yZnFrRFlfSUpEZWZNel9EYWJVMU4zVm9DRUZlMDl3d2ZKdEg1dGNfTVJDX2hvNWVsb3M1UU9zUUJqLXZuN0dKQURIRHJPZUNUUTBZQTVOcHRCWWJTS3pGT0txOFFwR3VQWEszelBsZHphdXpn0gGfAUFVX3lxTE50WEcwMDRhcGNUWEtOR1ZfeWhVbWlyWW42azBTSXE4MmwtTDc5b0xSVnhOLTlTdE1FN0F3dE9FT0hnWnJ6bDB0Yk42ekZOeXJpNTNYcXdWZWt2OEp3MnpUM3RXcDFXZ05mejAyby1aYUxYbzljRDZCelJWeTE0OGY0YzlSWk5XcUVMTXZibnY1dFlkZ0Rtdm9NUUlwUkpWQQ?oc=5",
+    "summary": "",
+    "source": "Birmingham Live",
+    "section": "tommy",
+    "tier": "main",
+    "image": "",
+    "published": "2026-12-28T15:48:00+00:00",
+    "age_hours": 0.8,
+    "score": 2,
+    "rank": 2
+   },
    {
     "title": "Resting Uneasy: London in the Fray",
     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9naTRtWXUtaGp1aWVXUlgycG5lZ3F0MWJzWmlydTdkRWxKWmdRMG9QY045NFhOQW03RDVjVl9zSEsyX0hwYl9fTE5aWFo1MDduT1NzeGtKWDMySnhyTVNaeGNQaDFGY1hYNUpySVo4MTJOWnNNaUFwZ3VoYw?oc=5",
@@ -967,7 +980,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-28T10:42:29+00:00",
-    "age_hours": 4.9,
+    "age_hours": 5.9,
     "score": 2,
     "rank": 2
    },
@@ -980,7 +993,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-28T09:34:56+00:00",
-    "age_hours": 6.0,
+    "age_hours": 7.0,
     "score": 5,
     "rank": 5
    },
@@ -993,7 +1006,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-28T05:46:51+00:00",
-    "age_hours": 9.8,
+    "age_hours": 10.8,
     "score": 6,
     "rank": 6
    },
@@ -1006,7 +1019,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-28T05:30:00+00:00",
-    "age_hours": 10.1,
+    "age_hours": 11.1,
     "score": 2,
     "rank": 2
    },
@@ -1019,20 +1032,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-28T05:00:00+00:00",
-    "age_hours": 10.6,
-    "score": 2,
-    "rank": 2
-   },
-   {
-    "title": "How the Left Fought Back in 2026",
-    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1kQVlKQVFmSW9LOFZaTUJ3WmE4c3BVR3hfYU9LQzhDSGxPcnZTSUxTSlNPTjg1UV94UExDcDZ3Z01ZaUpEYXNHaGZsYVhOZHRLOXA1ZkVNZXhnMFNOMXdudC1jV1RNSEhNdmh5MDRBZnRwaTBFY0Fn?oc=5",
-    "summary": "",
-    "source": "Novara Media",
-    "section": "tommy",
-    "tier": "main",
-    "image": "",
-    "published": "2026-12-27T08:50:47+00:00",
-    "age_hours": 30.8,
+    "age_hours": 11.6,
     "score": 2,
     "rank": 2
    },
@@ -1045,7 +1045,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-27T03:46:00+00:00",
-    "age_hours": 35.8,
+    "age_hours": 36.9,
     "score": 2,
     "rank": 2
    },
@@ -1058,7 +1058,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-27T01:22:55+00:00",
-    "age_hours": 38.2,
+    "age_hours": 39.2,
     "score": 2,
     "rank": 2
    },
@@ -1071,7 +1071,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-26T18:00:00+00:00",
-    "age_hours": 45.6,
+    "age_hours": 46.6,
     "score": 2,
     "rank": 2
    },
@@ -1084,7 +1084,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-26T18:02:20+00:00",
-    "age_hours": 45.6,
+    "age_hours": 46.6,
     "score": 2,
     "rank": 2
    },
@@ -1097,7 +1097,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-26T17:50:00+00:00",
-    "age_hours": 45.8,
+    "age_hours": 46.8,
     "score": 2,
     "rank": 2
    },
@@ -1110,7 +1110,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-26T12:10:46+00:00",
-    "age_hours": 51.4,
+    "age_hours": 52.4,
     "score": 2,
     "rank": 2
    },
@@ -1123,7 +1123,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-25T05:06:54+00:00",
-    "age_hours": 82.5,
+    "age_hours": 83.5,
     "score": 5,
     "rank": 5
    },
@@ -1136,7 +1136,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-22T12:06:00+00:00",
-    "age_hours": 147.5,
+    "age_hours": 148.5,
     "score": 7,
     "rank": 7
    }
@@ -1151,7 +1151,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-28T13:00:00+00:00",
-    "age_hours": 2.6,
+    "age_hours": 3.6,
     "score": 7,
     "rank": 7
    },
@@ -1164,7 +1164,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-28T12:30:11+00:00",
-    "age_hours": 3.1,
+    "age_hours": 4.1,
     "score": 6,
     "rank": 6
    },
@@ -1177,7 +1177,20 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-28T12:02:05+00:00",
-    "age_hours": 3.6,
+    "age_hours": 4.6,
+    "score": 6,
+    "rank": 6
+   },
+   {
+    "title": "US launches strike against Cuba, Trump says",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOakxLUVlZOGJZZXY1RUpBMERlQ0RYX3YtY2ZEcXJDczZvLWFHajg4aGtEd3RHWkpMc0pfVHBuMmhjM095ZUp6WHVnYmdmbmFSczZQbHNjWjZ1bjVjQnF3bGRCZEVoLXl0aXpYWFVXV0NjdlpZbW16Z0pnME5tSnVmTmVWVEtyUDN2bVZZRtIBkgFBVV95cUxQbWdUM3JrSVZxS3UwWkhhbTFrTmYxRjZudkdkQk45MWpFSUh1ZWFYZ3M5ZlhhZlVSRU8tZ3YtNVJyLVhVZHM2TW9qUmdQLVdkeHdBQWxMb0NtNGFfU3g5MTJaZkVtNnBpNHRMellPbUt5eHV2TzAwZlpfSTFUM3pIb1A2eVgzRTdSa1BFMkFpYW9kQQ?oc=5",
+    "summary": "",
+    "source": "Al Jazeera",
+    "section": "wars",
+    "tier": "main",
+    "image": "",
+    "published": "2026-12-28T11:52:59+00:00",
+    "age_hours": 4.7,
     "score": 6,
     "rank": 6
    },
@@ -1190,19 +1203,6 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-28T11:10:14+00:00",
-    "age_hours": 4.4,
-    "score": 6,
-    "rank": 6
-   },
-   {
-    "title": "US launches strike against Cuba, Trump says",
-    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOakxLUVlZOGJZZXY1RUpBMERlQ0RYX3YtY2ZEcXJDczZvLWFHajg4aGtEd3RHWkpMc0pfVHBuMmhjM095ZUp6WHVnYmdmbmFSczZQbHNjWjZ1bjVjQnF3bGRCZEVoLXl0aXpYWFVXV0NjdlpZbW16Z0pnME5tSnVmTmVWVEtyUDN2bVZZRtIBkgFBVV95cUxQbWdUM3JrSVZxS3UwWkhhbTFrTmYxRjZudkdkQk45MWpFSUh1ZWFYZ3M5ZlhhZlVSRU8tZ3YtNVJyLVhVZHM2TW9qUmdQLVdkeHdBQWxMb0NtNGFfU3g5MTJaZkVtNnBpNHRMellPbUt5eHV2TzAwZlpfSTFUM3pIb1A2eVgzRTdSa1BFMkFpYW9kQQ?oc=5",
-    "summary": "",
-    "source": "Al Jazeera",
-    "section": "wars",
-    "tier": "main",
-    "image": "",
-    "published": "2026-12-28T10:08:50+00:00",
     "age_hours": 5.5,
     "score": 6,
     "rank": 6
@@ -1216,7 +1216,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-28T08:54:48+00:00",
-    "age_hours": 6.7,
+    "age_hours": 7.7,
     "score": 7,
     "rank": 7
    },
@@ -1229,7 +1229,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-28T08:49:27+00:00",
-    "age_hours": 6.8,
+    "age_hours": 7.8,
     "score": 7,
     "rank": 7
    },
@@ -1242,7 +1242,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-28T08:42:00+00:00",
-    "age_hours": 6.9,
+    "age_hours": 7.9,
     "score": 7,
     "rank": 7
    },
@@ -1255,7 +1255,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-28T05:51:00+00:00",
-    "age_hours": 9.8,
+    "age_hours": 10.8,
     "score": 7,
     "rank": 7
    },
@@ -1268,7 +1268,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-28T03:20:08+00:00",
-    "age_hours": 12.3,
+    "age_hours": 13.3,
     "score": 7,
     "rank": 7
    },
@@ -1281,7 +1281,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-28T02:54:03+00:00",
-    "age_hours": 12.7,
+    "age_hours": 13.7,
     "score": 7,
     "rank": 7
    },
@@ -1294,7 +1294,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-28T01:23:00+00:00",
-    "age_hours": 14.2,
+    "age_hours": 15.2,
     "score": 7,
     "rank": 7
    },
@@ -1307,7 +1307,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-27T23:20:28+00:00",
-    "age_hours": 16.3,
+    "age_hours": 17.3,
     "score": 7,
     "rank": 7
    },
@@ -1320,12 +1320,25 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-27T18:17:03+00:00",
-    "age_hours": 21.3,
+    "age_hours": 22.3,
     "score": 7,
     "rank": 7
    }
   ],
   "also": [
+   {
+    "title": "Why has the US struck Cuba and what do we know so far?",
+    "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+    "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+    "source": "BBC News",
+    "section": "world",
+    "tier": "facts",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de1f/live/50b622b0-02d5-11f2-abcf-c1c05d62fe1b.jpg",
+    "published": "2026-12-28T16:36:02+00:00",
+    "age_hours": 0.0,
+    "score": 4,
+    "rank": 7
+   },
    {
     "title": "Why the pressure on Burnham to deliver will ratchet up in 2027",
     "link": "https://www.bbc.co.uk/news/articles/c6702ldj0r45o?at_medium=RSS&at_campaign=rss",
@@ -1335,7 +1348,7 @@
     "tier": "facts",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c7fc/live/a4a1aa40-fdf1-11f1-857b-116d6e26972c.jpg",
     "published": "2026-12-28T14:56:00+00:00",
-    "age_hours": 0.7,
+    "age_hours": 1.7,
     "score": 0,
     "rank": 3
    },
@@ -1348,22 +1361,9 @@
     "tier": "facts",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b108/live/aa94a1e0-02cf-11f2-857b-116d6e26972c.jpg",
     "published": "2026-12-28T14:47:15+00:00",
-    "age_hours": 0.8,
+    "age_hours": 1.8,
     "score": 0,
     "rank": 3
-   },
-   {
-    "title": "Why has the US struck Cuba and what do we know so far?",
-    "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-    "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
-    "source": "BBC News",
-    "section": "world",
-    "tier": "facts",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/472e/live/0e9d24c0-029c-11f2-857b-116d6e26972c.jpg",
-    "published": "2026-12-28T14:23:43+00:00",
-    "age_hours": 1.2,
-    "score": 4,
-    "rank": 7
    },
    {
     "title": "Why has the US launched an attack on Cuba?",
@@ -1374,7 +1374,7 @@
     "tier": "facts",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c124/live/67ca5480-02c6-11f2-b462-6bbda1ac84cb.jpg",
     "published": "2026-12-28T14:19:07+00:00",
-    "age_hours": 1.3,
+    "age_hours": 2.3,
     "score": 0,
     "rank": 3
    },
@@ -1387,7 +1387,7 @@
     "tier": "facts",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4b68/live/50c85150-02b8-11f2-83aa-1be806eb3ef7.jpg",
     "published": "2026-12-28T12:07:00+00:00",
-    "age_hours": 3.5,
+    "age_hours": 4.5,
     "score": 4,
     "rank": 6
    },
@@ -1400,7 +1400,7 @@
     "tier": "facts",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c338/live/5db2aeb0-02a4-11f2-842d-97e6dbca8917.jpg",
     "published": "2026-12-28T10:58:53+00:00",
-    "age_hours": 4.6,
+    "age_hours": 5.6,
     "score": 0,
     "rank": 2
    },
@@ -1413,7 +1413,7 @@
     "tier": "facts",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/af13/live/d16a2300-02a5-11f2-857b-116d6e26972c.jpg",
     "published": "2026-12-28T09:35:35+00:00",
-    "age_hours": 6.0,
+    "age_hours": 7.0,
     "score": 0,
     "rank": 2
    },
@@ -1426,9 +1426,9 @@
     "tier": "facts",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
     "published": "2026-12-28T08:29:23+00:00",
-    "age_hours": 7.1,
+    "age_hours": 8.1,
     "score": 5,
-    "rank": 7
+    "rank": 6
    }
   ]
  },
@@ -1436,32 +1436,32 @@
   {
    "text": "Press Conference at Mar-a-Lago, on CUBA, at 9:30! Thank you! President DJT",
    "link": "https://www.trumpstruth.org/statuses/44109",
-   "age_hours": 2.1
+   "age_hours": 3.1
   },
   {
    "text": "A STATEMENT FROM THE PRESIDENT OF THE UNITED STATES At my direction, the United States Military and the United States Southern Command have launched a precision strike against Cuba to eliminate its offensive drone and missile program, which program is…",
    "link": "https://www.trumpstruth.org/statuses/44108",
-   "age_hours": 8.5
+   "age_hours": 9.5
   },
   {
    "text": "Trump Scores Legal Victory Against New York Times, Judge Allows Key Defamation Claims to Proceed: newsmax.com/newsfront/trump-ny times-defamation/2026/11/19/id/1276942/",
    "link": "https://www.trumpstruth.org/statuses/44097",
-   "age_hours": 10.1
+   "age_hours": 11.1
   },
   {
    "text": "White House: Trump Economy 'Roaring, Soaring' as Holiday Sales Break Records: newsmax.com/finance/streettalk /white-house-donald-trump-economy/2026/11/30/id/1277931/",
    "link": "https://www.trumpstruth.org/statuses/44095",
-   "age_hours": 10.1
+   "age_hours": 11.1
   },
   {
    "text": "Trump Hits 17 Major Accomplishments in 2026: newsmax.com/newsfront/donald-t rump-congress-economy/2026/12/25/id/1280734/",
    "link": "https://www.trumpstruth.org/statuses/44096",
-   "age_hours": 10.1
+   "age_hours": 11.1
   },
   {
    "text": "The Kennedy Center Honors is now airing on CBS. Watch it, it’s really a great Show! President DONALD J. TRUMP",
    "link": "https://www.trumpstruth.org/statuses/44094",
-   "age_hours": 13.5
+   "age_hours": 14.5
   }
  ],
  "live": {
