@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T06:14:47.960206+00:00",
+ "updated": "2026-12-29T07:45:04.599478+00:00",
  "sections": {
   "uk": [
    {
@@ -11,7 +11,7 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/69021461/origin.png",
     "published": "2026-12-27T10:05:28+00:00",
-    "age_hours": 44.2,
+    "age_hours": 45.7,
     "score": 12,
     "rank": 10
    },
@@ -24,33 +24,7 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/69033497/origin.jpg",
     "published": "2026-12-29T02:45:27+00:00",
-    "age_hours": 3.5,
-    "score": 6,
-    "rank": 8
-   },
-   {
-    "title": "Donald Trump lashes out at Emmanuel Macron over Cuba rebuke: 'Should focus on French revolution!'",
-    "link": "https://www.gbnews.com/news/world/donald-trump-lashes-out-at-emmanuel-macron-over-cuba-rebuke-should-focus-on-french-revolution",
-    "summary": "Donald Trump has lashed out at Emmanuel Macron over the French President's condemnation of US military strikes on Havana . Mr Macron had accused the US of violating international law, while the US President threatened the communist state with further action…",
-    "source": "GB News",
-    "section": "uk",
-    "tier": "main",
-    "image": "https://assets.rbl.ms/69031713/origin.png",
-    "published": "2026-12-28T22:25:35+00:00",
-    "age_hours": 7.8,
-    "score": 6,
-    "rank": 8
-   },
-   {
-    "title": "Burnham under pressure to condemn Trump’s Cuba strikes",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQW53VjF1UFhOU1Z1S3pwRDhRMjh0ZGNGckVUeW9IS19iSXhHbXQxejR5X0V1V1hHbEpSN3ZULVpQM1pQa2NVWHNlSXgzdHh2RG03UnBRb3BOQXRFbjNGSEdPV18zd3JsTUlFR05ncHdDaEozVV9ObFN5OUxLX3VxSUFLZ24tTW1IVGo4dW4yNHhzdXZQSEhSNUZhWFBiOFBzTEJES0ZvV1gyUQ?oc=5",
-    "summary": "",
-    "source": "The Telegraph",
-    "section": "uk",
-    "tier": "main",
-    "image": "",
-    "published": "2026-12-28T22:25:00+00:00",
-    "age_hours": 7.8,
+    "age_hours": 5.0,
     "score": 6,
     "rank": 8
    },
@@ -63,9 +37,35 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/69021022/origin.jpg",
     "published": "2026-12-27T08:17:45+00:00",
-    "age_hours": 46.0,
+    "age_hours": 47.5,
     "score": 10,
     "rank": 8
+   },
+   {
+    "title": "Britain falls behind France, Germany and Ireland in ranking of the world's most powerful passports",
+    "link": "https://www.gbnews.com/news/british-passport-world-ranking-france-germany",
+    "summary": "Britain has slipped to 20th place in the Passport Reports index, which measures how freely citizens can travel beyond their own borders. Nineteen nations now hold more powerful travel documents than the UK, among them Ireland, which has edged into 19th spot…",
+    "source": "GB News",
+    "section": "uk",
+    "tier": "main",
+    "image": "https://assets.rbl.ms/59814462/origin.jpg",
+    "published": "2026-12-29T07:43:58+00:00",
+    "age_hours": 0.0,
+    "score": 4,
+    "rank": 7
+   },
+   {
+    "title": "Abu Hamza's £1.7million council house on leafy London street set for £70,000 Net Zero upgrade",
+    "link": "https://www.gbnews.com/news/abu-hamzas-house-net-zero",
+    "summary": "Hook-handed hate preacher Abu Hamza's council house on a leafy London street is to get a £70,000 Net Zero upgrade, GB News can reveal The twisted Islamist, 68, is currently serving a life sentence in ADX Florence (Administrative Maximum Facility) — a federal…",
+    "source": "GB News",
+    "section": "uk",
+    "tier": "main",
+    "image": "https://assets.rbl.ms/69031865/origin.png",
+    "published": "2026-12-29T06:01:03+00:00",
+    "age_hours": 1.7,
+    "score": 4,
+    "rank": 7
    },
    {
     "title": "Former Bristol fetish club closed over safety concerns could reopen as church",
@@ -76,8 +76,34 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/69034041/origin.png",
     "published": "2026-12-29T04:59:57+00:00",
-    "age_hours": 1.2,
+    "age_hours": 2.8,
     "score": 4,
+    "rank": 7
+   },
+   {
+    "title": "Burnham under pressure to condemn Trump’s Cuba strikes",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQW53VjF1UFhOU1Z1S3pwRDhRMjh0ZGNGckVUeW9IS19iSXhHbXQxejR5X0V1V1hHbEpSN3ZULVpQM1pQa2NVWHNlSXgzdHh2RG03UnBRb3BOQXRFbjNGSEdPV18zd3JsTUlFR05ncHdDaEozVV9ObFN5OUxLX3VxSUFLZ24tTW1IVGo4dW4yNHhzdXZQSEhSNUZhWFBiOFBzTEJES0ZvV1gyUQ?oc=5",
+    "summary": "",
+    "source": "The Telegraph",
+    "section": "uk",
+    "tier": "main",
+    "image": "",
+    "published": "2026-12-28T22:25:00+00:00",
+    "age_hours": 9.3,
+    "score": 6,
+    "rank": 7
+   },
+   {
+    "title": "Donald Trump lashes out at Emmanuel Macron over Cuba rebuke: 'Should focus on French revolution!'",
+    "link": "https://www.gbnews.com/news/world/donald-trump-lashes-out-at-emmanuel-macron-over-cuba-rebuke-should-focus-on-french-revolution",
+    "summary": "Donald Trump has lashed out at Emmanuel Macron over the French President's condemnation of US military strikes on Havana . Mr Macron had accused the US of violating international law, while the US President threatened the communist state with further action…",
+    "source": "GB News",
+    "section": "uk",
+    "tier": "main",
+    "image": "https://assets.rbl.ms/69031713/origin.png",
+    "published": "2026-12-28T22:25:35+00:00",
+    "age_hours": 9.3,
+    "score": 6,
     "rank": 7
    },
    {
@@ -89,7 +115,20 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-28T20:07:00+00:00",
-    "age_hours": 10.1,
+    "age_hours": 11.6,
+    "score": 6,
+    "rank": 7
+   },
+   {
+    "title": "Trump facing impeachment calls over Cuba",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMXFQRHcwTFVBUkQ3WWxUWVdnVW1WMVRuNFFhdlhrM0pPV2JuN1ZVLXA3RmZwbHVtZlMzQTJZVjRVeGpBb3h2TklkRGtjUFlETnhCWlRYMHB3cE41RlVQaFhUeVI4REE0V3huZm1XdnoxNHNzcG1TUW5NdlN2eW5Hd2ZGVndvUnZJaVR2eTlRdldERkZYYnc?oc=5",
+    "summary": "",
+    "source": "The Telegraph",
+    "section": "uk",
+    "tier": "main",
+    "image": "",
+    "published": "2026-12-28T20:08:00+00:00",
+    "age_hours": 11.6,
     "score": 6,
     "rank": 7
    },
@@ -102,20 +141,7 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/69029599/origin.png",
     "published": "2026-12-28T16:51:46+00:00",
-    "age_hours": 13.4,
-    "score": 6,
-    "rank": 7
-   },
-   {
-    "title": "WATCH: Donald Trump threatens communist Cuba with 'force never seen before'",
-    "link": "https://www.gbnews.com/news/us/donald-trump-cuba-strikes-havana",
-    "summary": "Donald Trump has threatened communist Cuba with a \"force never seen before\". During a press conference at his Mar-a-Lago resort in Florida this afternoon, the President delivered an update after his United States military carried out an overnight strike on a…",
-    "source": "GB News",
-    "section": "uk",
-    "tier": "main",
-    "image": "https://assets.rbl.ms/69029045/origin.jpg",
-    "published": "2026-12-28T15:34:03+00:00",
-    "age_hours": 14.7,
+    "age_hours": 14.9,
     "score": 6,
     "rank": 7
    },
@@ -128,8 +154,21 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/65313533/origin.png",
     "published": "2026-12-28T17:39:36+00:00",
-    "age_hours": 12.6,
+    "age_hours": 14.1,
     "score": 5,
+    "rank": 6
+   },
+   {
+    "title": "WATCH: Donald Trump threatens communist Cuba with 'force never seen before'",
+    "link": "https://www.gbnews.com/news/us/donald-trump-cuba-strikes-havana",
+    "summary": "Donald Trump has threatened communist Cuba with a \"force never seen before\". During a press conference at his Mar-a-Lago resort in Florida this afternoon, the President delivered an update after his United States military carried out an overnight strike on a…",
+    "source": "GB News",
+    "section": "uk",
+    "tier": "main",
+    "image": "https://assets.rbl.ms/69029045/origin.jpg",
+    "published": "2026-12-28T15:34:03+00:00",
+    "age_hours": 16.2,
+    "score": 6,
     "rank": 6
    },
    {
@@ -141,46 +180,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-28T13:03:00+00:00",
-    "age_hours": 17.2,
-    "score": 6,
-    "rank": 6
-   },
-   {
-    "title": "Andy Burnham left 'concerned' over Cuba strikes as Labour Left put pressure on PM to condemn Donald Trump",
-    "link": "https://www.gbnews.com/politics/andy-burnham-cuba-labour-donald-trump",
-    "summary": "Andy Burnham is \"concerned\" after the US carried out \"precision strikes\" against Cuba, a Government spokesman has said. The Prime Minister has been facing calls from the Labour Left to condemn Donald Trump , with a protest scheduled to take place outside…",
-    "source": "GB News",
-    "section": "uk",
-    "tier": "main",
-    "image": "https://assets.rbl.ms/69027850/origin.jpg",
-    "published": "2026-12-28T12:46:17+00:00",
-    "age_hours": 17.5,
-    "score": 6,
-    "rank": 6
-   },
-   {
-    "title": "British tourists issued urgent travel warning after US attacks Cuba",
-    "link": "https://www.gbnews.com/news/cuba-british-tourists-urgent-travel-warning-us-attacks",
-    "summary": "British tourists have been issued with an urgent travel warning after US President Donald Trump's strikes on Cuba. The Foreign Office has advised against \"all but essential travel\" to the island nation after it was struck by the US military. Issuing advice on…",
-    "source": "GB News",
-    "section": "uk",
-    "tier": "main",
-    "image": "https://assets.rbl.ms/69028091/origin.jpg",
-    "published": "2026-12-28T12:29:53+00:00",
-    "age_hours": 17.7,
-    "score": 6,
-    "rank": 6
-   },
-   {
-    "title": "Protesters to descend on London for 'emergency' demonstration over Donald Trump's attack on Cuba",
-    "link": "https://www.gbnews.com/news/cuba-protest-london-emergency-demonstration-donald-trump",
-    "summary": "Campaigners in support of Cuba are set to descend on London after US President Donald Trump's attack on the island nation. Following the \"precision strikes\" on an \"offensive drone and missile programme\", Cuba Solidarity Campaign has announced a demonstration…",
-    "source": "GB News",
-    "section": "uk",
-    "tier": "main",
-    "image": "https://assets.rbl.ms/69027787/origin.jpg",
-    "published": "2026-12-28T12:01:01+00:00",
-    "age_hours": 18.2,
+    "age_hours": 18.7,
     "score": 6,
     "rank": 6
    }
@@ -195,7 +195,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/marco-rubio-donald-trump-jd-vance-outside.jpg?ve=1&tl=1",
     "published": "2026-12-28T14:00:02-05:00",
-    "age_hours": 11.2,
+    "age_hours": 12.8,
     "score": 12,
     "rank": 13
    },
@@ -208,48 +208,9 @@
     "tier": "main",
     "image": "https://dw-wp-production.imgix.net/2026/12/GettyImages-2312014534.jpg",
     "published": "2026-12-28T10:46:52+00:00",
-    "age_hours": 19.5,
+    "age_hours": 21.0,
     "score": 10,
     "rank": 10
-   },
-   {
-    "title": "Illegal migrant living in NYC admits laundering cash for Russia-based ring in $3B Medicare catheter scam",
-    "link": "https://nypost.com/2026/12/28/us-news/illegal-migrant-living-in-nyc-admits-laundering-cash-for-russia-based-ring-in-3b-medicare-catheter-scam/",
-    "summary": "A medical supply company billed Medicare for $2.9 billion in catheters within eight months of getting new owners, including for about 174 patients who were already dead. All the bills were bogus.",
-    "source": "NY Post",
-    "section": "us",
-    "tier": "main",
-    "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fmigrant-brooklyn-address-admits-laundering-153229116.jpg?quality%3D90%26strip%3Dall",
-    "published": "2026-12-28T23:17:28-05:00",
-    "age_hours": 2.0,
-    "score": 5,
-    "rank": 8
-   },
-   {
-    "title": "CNN claims ‘no evidence’ Cuba funds left-wing agitators — but The Post has receipts",
-    "link": "https://nypost.com/2026/12/28/us-news/trump-claims-cuba-funds-left-wing-agitators-in-us-and-state-dept-backs-it-up/",
-    "summary": "\"Virtually every violent and radical left-wing group in the Western Hemisphere has relied at some point on the support from this corrupt and violent Cuban regime,\" Trump told reporters Monday.",
-    "source": "NY Post",
-    "section": "us",
-    "tier": "main",
-    "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fnewspress-collage-6uvvltsp5-1798497012673.jpg?quality%3D90%26strip%3Dall%261798479097",
-    "published": "2026-12-28T17:37:36-05:00",
-    "age_hours": 7.6,
-    "score": 6,
-    "rank": 8
-   },
-   {
-    "title": "Trump’s ‘made in China’ comments about Taiwan chips spark policy debate",
-    "link": "https://nypost.com/2026/12/28/tech/trumps-china-comments-about-taiwan-chips-spark-policy-debate/",
-    "summary": "“The chips are made in the country that everyone’s talking about. They’re made in Taiwan, to be exact. They’re made in China,\" Trump previously told reporters.",
-    "source": "NY Post",
-    "section": "us",
-    "tier": "main",
-    "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F153199814.jpg?quality%3D90%26strip%3Dall",
-    "published": "2026-12-28T10:01:52-05:00",
-    "age_hours": 15.2,
-    "score": 7,
-    "rank": 8
    },
    {
     "title": "Vance keeps low profile after Cuba attack, but didn’t oppose strike: sources",
@@ -260,9 +221,48 @@
     "tier": "main",
     "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fjd-vance-cuba-attacks-silence-comp.jpg?quality%3D90%26strip%3Dall",
     "published": "2026-12-28T07:42:59-05:00",
-    "age_hours": 17.5,
+    "age_hours": 19.0,
     "score": 8,
     "rank": 8
+   },
+   {
+    "title": "Illegal migrant living in NYC admits laundering cash for Russia-based ring in $3B Medicare catheter scam",
+    "link": "https://nypost.com/2026/12/28/us-news/illegal-migrant-living-in-nyc-admits-laundering-cash-for-russia-based-ring-in-3b-medicare-catheter-scam/",
+    "summary": "A medical supply company billed Medicare for $2.9 billion in catheters within eight months of getting new owners, including for about 174 patients who were already dead. All the bills were bogus.",
+    "source": "NY Post",
+    "section": "us",
+    "tier": "main",
+    "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fmigrant-brooklyn-address-admits-laundering-153229116.jpg?quality%3D90%26strip%3Dall",
+    "published": "2026-12-28T23:17:28-05:00",
+    "age_hours": 3.5,
+    "score": 5,
+    "rank": 7
+   },
+   {
+    "title": "CNN claims ‘no evidence’ Cuba funds left-wing agitators — but The Post has receipts",
+    "link": "https://nypost.com/2026/12/28/us-news/trump-claims-cuba-funds-left-wing-agitators-in-us-and-state-dept-backs-it-up/",
+    "summary": "\"Virtually every violent and radical left-wing group in the Western Hemisphere has relied at some point on the support from this corrupt and violent Cuban regime,\" Trump told reporters Monday.",
+    "source": "NY Post",
+    "section": "us",
+    "tier": "main",
+    "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fnewspress-collage-6uvvltsp5-1798497012673.jpg?quality%3D90%26strip%3Dall%261798479097",
+    "published": "2026-12-28T17:37:36-05:00",
+    "age_hours": 9.1,
+    "score": 6,
+    "rank": 7
+   },
+   {
+    "title": "How Trump rocked Cuba in ‘darkest hour of the night’",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcmpsZkRkcklzdWk2MnEwTzN1Y2E5SkdYRktWOFVjQjFUdm9TaVh6ZjI4N25SbGMzcExaYkpJTENoMXAxeXR5RUVnNFRIX0VLWFVac2J6SFhZeTNLbU5ZT1NDZ1ZhdWVlWWdiZ01fd2lKcUZqcUZpZnVPenl2dXpTYUF4XzlBay1pNTlic2d2VndDaEQtRHFFdEhPbTRmbDZuZGg0?oc=5",
+    "summary": "",
+    "source": "The Telegraph",
+    "section": "us",
+    "tier": "main",
+    "image": "",
+    "published": "2026-12-28T21:54:00+00:00",
+    "age_hours": 9.9,
+    "score": 6,
+    "rank": 7
    },
    {
     "title": "Trump teases new case against ex-Venezuela dictator Maduro hours after US attack on Cuba",
@@ -273,20 +273,20 @@
     "tier": "main",
     "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Ftrump-maduro-case-comp.jpg?quality%3D90%26strip%3Dall",
     "published": "2026-12-28T15:47:36-05:00",
-    "age_hours": 9.5,
+    "age_hours": 11.0,
     "score": 6,
     "rank": 7
    },
    {
-    "title": "Trump facing impeachment calls over Cuba",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMXFQRHcwTFVBUkQ3WWxUWVdnVW1WMVRuNFFhdlhrM0pPV2JuN1ZVLXA3RmZwbHVtZlMzQTJZVjRVeGpBb3h2TklkRGtjUFlETnhCWlRYMHB3cE41RlVQaFhUeVI4REE0V3huZm1XdnoxNHNzcG1TUW5NdlN2eW5Hd2ZGVndvUnZJaVR2eTlRdldERkZYYnc?oc=5",
+    "title": "Revealed: Spiralling cost of Trump’s vanity projects",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaTF0c21ZZWdiLXNnUTRsT0RZUHB2YTJGNFcwcXJFWTB5c180VU9FVzhXZURJQVdOLTNQQzhkbGlXMGRmY2RzQV9BaUhPSHc5MGgxWEs4RThsbnUzSFBOZnE4cTdtWk85ajZLZVJCY1JxTXBqaXEtOUstamRqQWlOQUIyUFFkOFQ0Sk1paVZQWllvcUxCc0lBVGljdmZxMkd6?oc=5",
     "summary": "",
     "source": "The Telegraph",
     "section": "us",
     "tier": "main",
     "image": "",
-    "published": "2026-12-28T20:08:00+00:00",
-    "age_hours": 10.1,
+    "published": "2026-12-28T20:12:00+00:00",
+    "age_hours": 11.6,
     "score": 6,
     "rank": 7
    },
@@ -299,7 +299,20 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-28T20:07:00+00:00",
-    "age_hours": 10.1,
+    "age_hours": 11.6,
+    "score": 6,
+    "rank": 7
+   },
+   {
+    "title": "Trump needs a plan to avoid chaos in Cuba",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMVRJNnh5SkpOUU1aRTJwdWgxVlBNeHpWazBzRWU4QW8ybkNOemRWTmowUzdvSGxmU2ZEZlBhZzV3MUJnMEEtR1dBbEhjS2wzS2EtV09mTV9vMlpIVlhVYl9wT2lmc0RDc2xRaG9DVUVnZE1PWGRPSnNWcnlzNzEtQi1GYnpWRU1BUFY1Wmo4ZHhtUFk?oc=5",
+    "summary": "",
+    "source": "The Telegraph",
+    "section": "us",
+    "tier": "main",
+    "image": "",
+    "published": "2026-12-28T20:06:00+00:00",
+    "age_hours": 11.7,
     "score": 6,
     "rank": 7
    },
@@ -312,7 +325,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/maria-machado.jpg?ve=1&tl=1",
     "published": "2026-12-28T13:57:59-05:00",
-    "age_hours": 11.3,
+    "age_hours": 12.8,
     "score": 6,
     "rank": 7
    },
@@ -325,7 +338,7 @@
     "tier": "main",
     "image": "https://dw-wp-production.imgix.net/2026/12/GettyImages-2310974022.jpg",
     "published": "2026-12-28T18:01:51+00:00",
-    "age_hours": 12.2,
+    "age_hours": 13.7,
     "score": 6,
     "rank": 7
    },
@@ -338,35 +351,22 @@
     "tier": "main",
     "image": "https://dw-wp-production.imgix.net/2026/12/GettyImages-2305269260.jpg",
     "published": "2026-12-28T16:02:47+00:00",
-    "age_hours": 14.2,
+    "age_hours": 15.7,
     "score": 6,
     "rank": 7
    },
    {
-    "title": "Ro Khanna condemns Cuba strike, says Democrats 'must' impeach Trump when they take over Congress in January",
-    "link": "https://www.foxnews.com/politics/ro-khanna-condemns-cuba-strike-says-democrats-must-impeach-trump-they-take-congress-january",
-    "summary": "Rep. Ro Khanna says Democrats must impeach Donald Trump after the Cuba strike, citing the Iran war and firings as the House reconvenes on January 3.",
+    "title": "World governments react to Trump's Cuba strikes with skepticism, urge no further escalation",
+    "link": "https://www.foxnews.com/politics/world-governments-react-trumps-cuba-strikes-skepticism-urge-no-further-escalation",
+    "summary": "China and Russia condemn Donald Trump's strikes on Cuban military installations as illegal aggression, while Germany demands the U.S. explain the threat.",
     "source": "Fox News",
     "section": "us",
     "tier": "main",
-    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/ro-khanna-december.jpg?ve=1&tl=1",
-    "published": "2026-12-28T10:37:54-05:00",
-    "age_hours": 14.6,
-    "score": 6,
+    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/president-donald-trump-december-12-2026.png?ve=1&tl=1",
+    "published": "2026-12-28T07:44:11-05:00",
+    "age_hours": 19.0,
+    "score": 7,
     "rank": 7
-   },
-   {
-    "title": "Trump: US has chance to free Cuba",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMi1LUnFLSFVGN0hVQy04RXNMTVNidFBYVTZaV202UGVsazU4Nkdhdm11VnQ1THVPSlpLVTZEUUlzQ0x2ZFh6QVlBdEREVjM1TG1SYmN0ZkJNTUs3RTRMQ2RTbDZNcGxrOUJKQ0dRS083cGxGenlUQ3JZOEs4TGJHOTUxR21yLTFiYWdUdkk3dVVQVnhmV2ZITk5tRmh5MHdZcnRTR1NoX243UUJP?oc=5",
-    "summary": "",
-    "source": "The Telegraph",
-    "section": "us",
-    "tier": "main",
-    "image": "",
-    "published": "2026-12-27T17:42:00+00:00",
-    "age_hours": 36.5,
-    "score": 6,
-    "rank": 4
    }
   ],
   "world": [
@@ -379,22 +379,9 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/cuba-allies-iran-china-russia.jpg?ve=1&tl=1",
     "published": "2026-12-28T15:52:52-05:00",
-    "age_hours": 9.4,
+    "age_hours": 10.9,
     "score": 7,
     "rank": 8
-   },
-   {
-    "title": "US launches military operation in Cuba after months of Trump pressure on communist regime",
-    "link": "https://www.foxnews.com/world/us-launches-military-operation-cuba-after-months-trump-pressure-communist-regime",
-    "summary": "President Donald Trump ordered a U.S. military operation against Cuba as opposition figures described a population desperate for change amid blackouts.",
-    "source": "Fox News",
-    "section": "world",
-    "tier": "main",
-    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/08/1200/675/trump-rubio-maduro-fox-news.png?ve=1&tl=1",
-    "published": "2026-12-28T02:17:38-05:00",
-    "age_hours": 23.0,
-    "score": 6,
-    "rank": 6
    },
    {
     "title": "After US strikes on Havana, Florida official warns drone danger is far from over",
@@ -405,7 +392,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/drone-2.png?ve=1&tl=1",
     "published": "2026-12-28T20:33:55-05:00",
-    "age_hours": 4.7,
+    "age_hours": 6.2,
     "score": 2,
     "rank": 4
    },
@@ -418,8 +405,21 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/centcom-us-military-strike-iranian-sea-drone-strait-of-hormuz.png?ve=1&tl=1",
     "published": "2026-12-28T20:15:45-05:00",
-    "age_hours": 5.0,
+    "age_hours": 6.5,
     "score": 2,
+    "rank": 4
+   },
+   {
+    "title": "US launches military operation in Cuba after months of Trump pressure on communist regime",
+    "link": "https://www.foxnews.com/world/us-launches-military-operation-cuba-after-months-trump-pressure-communist-regime",
+    "summary": "President Donald Trump ordered a U.S. military operation against Cuba as opposition figures described a population desperate for change amid blackouts.",
+    "source": "Fox News",
+    "section": "world",
+    "tier": "main",
+    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/08/1200/675/trump-rubio-maduro-fox-news.png?ve=1&tl=1",
+    "published": "2026-12-28T02:17:38-05:00",
+    "age_hours": 24.5,
+    "score": 6,
     "rank": 4
    },
    {
@@ -431,7 +431,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/12/1200/675/taiwan-binoculars-china.jpg?ve=1&tl=1",
     "published": "2026-12-27T09:08:00-05:00",
-    "age_hours": 40.1,
+    "age_hours": 41.6,
     "score": 5,
     "rank": 3
    },
@@ -444,7 +444,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/zelenskiy-ukraine-interview-kyiv.jpg?ve=1&tl=1",
     "published": "2026-12-27T07:43:23-05:00",
-    "age_hours": 41.5,
+    "age_hours": 43.0,
     "score": 4,
     "rank": 2
    },
@@ -457,7 +457,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/10/1200/675/AUSTRALIA-SYDNEY-AIRPORT-INVESTIGATION-TRAVEL-4.jpg?ve=1&tl=1",
     "published": "2026-12-27T18:50:37-05:00",
-    "age_hours": 30.4,
+    "age_hours": 31.9,
     "score": 2,
     "rank": 0
    }
@@ -472,7 +472,7 @@
     "tier": "main",
     "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273268_w_550_367_605_554.jpg?v=20261229001638",
     "published": "2026-12-29T00:15:00-05:00",
-    "age_hours": 1.0,
+    "age_hours": 2.5,
     "score": 6,
     "rank": 9
    },
@@ -485,7 +485,7 @@
     "tier": "main",
     "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/30/273051_w_550_367.jpg?v=20261229001852",
     "published": "2026-12-29T00:17:36-05:00",
-    "age_hours": 1.0,
+    "age_hours": 2.5,
     "score": 5,
     "rank": 8
    },
@@ -498,7 +498,7 @@
     "tier": "main",
     "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273265_w_550_478.jpg?v=20261228142636",
     "published": "2026-12-28T14:26:00-05:00",
-    "age_hours": 10.8,
+    "age_hours": 12.3,
     "score": 7,
     "rank": 8
    },
@@ -511,7 +511,7 @@
     "tier": "main",
     "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273261_w_550_440.jpg?v=20261228120149",
     "published": "2026-12-28T12:01:00-05:00",
-    "age_hours": 13.2,
+    "age_hours": 14.7,
     "score": 7,
     "rank": 8
    },
@@ -524,7 +524,7 @@
     "tier": "main",
     "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/14/271446_w_550_310_899_242.jpg?v=20261229002401",
     "published": "2026-12-29T00:20:00-05:00",
-    "age_hours": 0.9,
+    "age_hours": 2.4,
     "score": 3,
     "rank": 6
    },
@@ -537,7 +537,7 @@
     "tier": "main",
     "image": "https://media.swncdn.com/via/17403-postive-change-newyear-fb.jpg",
     "published": "2026-12-29T00:05:00-05:00",
-    "age_hours": 1.2,
+    "age_hours": 2.7,
     "score": 3,
     "rank": 6
    },
@@ -550,7 +550,7 @@
     "tier": "main",
     "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273264_w_550_369_599_161.jpg?v=20261228135411",
     "published": "2026-12-28T13:49:58-05:00",
-    "age_hours": 11.4,
+    "age_hours": 12.9,
     "score": 5,
     "rank": 6
    },
@@ -563,7 +563,7 @@
     "tier": "main",
     "image": "https://i.swncdn.com/media/950w/via/images/2023/05/16/30722/30722-unsplashjacob-bentzinger_source_file.jpg",
     "published": "2026-12-28T11:30:00-05:00",
-    "age_hours": 13.7,
+    "age_hours": 15.3,
     "score": 5,
     "rank": 6
    },
@@ -576,7 +576,7 @@
     "tier": "main",
     "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273253_w_550_367.jpg?v=20261228112915",
     "published": "2026-12-28T11:28:00-05:00",
-    "age_hours": 13.8,
+    "age_hours": 15.3,
     "score": 5,
     "rank": 6
    },
@@ -589,7 +589,7 @@
     "tier": "main",
     "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273260_w_550_304_808_297.jpg?v=20261228104928",
     "published": "2026-12-28T10:49:00-05:00",
-    "age_hours": 14.4,
+    "age_hours": 15.9,
     "score": 5,
     "rank": 6
    },
@@ -638,7 +638,7 @@
     "tier": "main",
     "image": "https://i.swncdn.com/media/1024w/via/images/2025/09/17/43348/43348-gettyimages-1488370537_source_file.jpg",
     "published": "2026-12-28T11:32:00-05:00",
-    "age_hours": 13.7,
+    "age_hours": 15.2,
     "score": 2,
     "rank": 3
    }
@@ -653,7 +653,7 @@
     "tier": "main",
     "image": "https://i3.ytimg.com/vi/zSrzm0J8nds/hqdefault.jpg",
     "published": "2026-12-29T00:48:01+00:00",
-    "age_hours": 5.4,
+    "age_hours": 7.0,
     "score": 6,
     "rank": 6
    },
@@ -666,22 +666,48 @@
     "tier": "main",
     "image": "https://i3.ytimg.com/vi/zDbv70qOWUU/hqdefault.jpg",
     "published": "2026-12-28T16:53:22+00:00",
-    "age_hours": 13.4,
+    "age_hours": 14.9,
     "score": 6,
     "rank": 6
    },
    {
-    "title": "DULCE DU LECHE BROWNIES from Brethren Kitchen",
-    "link": "https://www.youtube.com/shorts/5AqcDhgYqb8",
-    "summary": "Rich, fudgy chocolate brownies layered with creamy dulce de leche and silky chocolate ganache. A deliciously indulgent treat that's perfect for sharing with family and friends. 🍫 ✅ Prep: 30 mins | Cook: 35 mins | Chill: 2 hrs ✅ Serves: 16 Ingredients…",
-    "source": "PBCC",
+    "title": "Farage at Boxing Day Hunt.",
+    "link": "https://www.youtube.com/watch?v=ax-WBMWoQPw",
+    "summary": "It was an honour to take part in this year’s Boxing Day trail hunt. It is a proud tradition with no harm done to any animals whatsoever. Yet Labour still want to wipe it out. Only Reform is standing up for rural communities.",
+    "source": "Nigel Farage",
     "section": "video",
     "tier": "main",
-    "image": "https://i2.ytimg.com/vi/5AqcDhgYqb8/hqdefault.jpg",
-    "published": "2026-12-24T02:36:16+00:00",
-    "age_hours": 123.6,
-    "score": 2,
-    "rank": 2
+    "image": "https://i2.ytimg.com/vi/ax-WBMWoQPw/hqdefault.jpg",
+    "published": "2026-12-27T18:11:39+00:00",
+    "age_hours": 37.6,
+    "score": 6,
+    "rank": 6
+   },
+   {
+    "title": "Violent Anti-Government Clashes In Israel - IDF Kills Hezbollah Army Leader | BREAKING",
+    "link": "https://www.youtube.com/watch?v=e5mH-Xbi2pg",
+    "summary": "🔴 Use promo code CHRISTMAS to get 50% off Tousi TV+ Annual Memberships: https://tousitvplus.tv/annual-plan ⭐ Explore Tousi Capital: https://tousicapital.com X: @TousiTVOfficial Instagram: @TousiTV TikTok: @TousiTVOfficial",
+    "source": "Tousi TV",
+    "section": "video",
+    "tier": "main",
+    "image": "https://i2.ytimg.com/vi/e5mH-Xbi2pg/hqdefault.jpg",
+    "published": "2026-12-26T22:36:20+00:00",
+    "age_hours": 57.1,
+    "score": 3,
+    "rank": 3
+   },
+   {
+    "title": "IRGC Admit Defeat In Iran - Israel Launch Strikes On Hezbollah | BREAKING",
+    "link": "https://www.youtube.com/watch?v=ShHAwTUj9a8",
+    "summary": "🔴 Use promo code CHRISTMAS to get 50% off Tousi TV+ Annual Memberships: https://tousitvplus.tv/annual-plan ⭐ Explore Tousi Capital: https://tousicapital.com X: @TousiTVOfficial Instagram: @TousiTV TikTok: @TousiTVOfficial",
+    "source": "Tousi TV",
+    "section": "video",
+    "tier": "main",
+    "image": "https://i4.ytimg.com/vi/ShHAwTUj9a8/hqdefault.jpg",
+    "published": "2026-12-24T19:55:20+00:00",
+    "age_hours": 107.8,
+    "score": 3,
+    "rank": 3
    },
    {
     "title": "President Trump Greets the Prime Minister of the State of Israel",
@@ -692,7 +718,7 @@
     "tier": "main",
     "image": "https://i3.ytimg.com/vi/2kWoiE3_qZs/hqdefault.jpg",
     "published": "2026-12-23T11:40:23+00:00",
-    "age_hours": 138.6,
+    "age_hours": 140.1,
     "score": 7,
     "rank": 7
    },
@@ -705,20 +731,72 @@
     "tier": "main",
     "image": "https://i2.ytimg.com/vi/9YoC172HTyA/hqdefault.jpg",
     "published": "2026-12-22T23:48:31+00:00",
-    "age_hours": 150.4,
+    "age_hours": 151.9,
     "score": 7,
     "rank": 7
    },
    {
-    "title": "A Time of Division - Dan",
-    "link": "https://www.youtube.com/shorts/UHxjEKi4iBc",
-    "summary": "Dan is a member of the Plymouth Brethren Christian Church who lives in the US with his wife and children, but he grew up in Northern Ireland. In this episode of Behind the Plymouth Brethren, he reflects on what life was like in his homeland in the 80s and 90s.",
-    "source": "PBCC",
+    "title": "U.S. Strikes IRGC Ships As Trump Plans 'Iran War' With Eisenkot | LIVE Coverage",
+    "link": "https://www.youtube.com/watch?v=ukO_m925uDc",
+    "summary": "🔴 Become a member of Tousi TV+ at https://tousi.tv ⭐ Explore Tousi Capital: https://tousicapital.com X: @TousiTVOfficial Instagram: @TousiTV TikTok: @TousiTVOfficial",
+    "source": "Tousi TV",
     "section": "video",
     "tier": "main",
-    "image": "https://i2.ytimg.com/vi/UHxjEKi4iBc/hqdefault.jpg",
-    "published": "2026-12-21T23:00:15+00:00",
-    "age_hours": 175.2,
+    "image": "https://i2.ytimg.com/vi/ukO_m925uDc/hqdefault.jpg",
+    "published": "2026-12-22T23:10:27+00:00",
+    "age_hours": 152.6,
+    "score": 6,
+    "rank": 6
+   },
+   {
+    "title": "Trump Assassinates IRGC Leaders As Regime In Iran Prepares Retaliation | BREAKING",
+    "link": "https://www.youtube.com/watch?v=9H7CTbUsrAQ",
+    "summary": "🔴 Become a member of Tousi TV+ at https://tousi.tv ⭐ Explore Tousi Capital: https://tousicapital.com X: @TousiTVOfficial Instagram: @TousiTV TikTok: @TousiTVOfficial",
+    "source": "Tousi TV",
+    "section": "video",
+    "tier": "main",
+    "image": "https://i2.ytimg.com/vi/9H7CTbUsrAQ/hqdefault.jpg",
+    "published": "2026-12-21T20:39:52+00:00",
+    "age_hours": 179.1,
+    "score": 6,
+    "rank": 6
+   },
+   {
+    "title": "Is AI About to Break Bitcoin? | Nigel Farage Speaks to Bitcoin Pioneer Adam Back.",
+    "link": "https://www.youtube.com/watch?v=7foYvCN28E8",
+    "summary": "Is AI about to break Bitcoin? After a sharp drop in the crypto market and warnings over encryption security, Nigel Farage sits down with British cryptographer, Blockstream CEO, and Bitcoin pioneer Adam Back to separate the facts from the panic. With around 8…",
+    "source": "Nigel Farage",
+    "section": "video",
+    "tier": "main",
+    "image": "https://i4.ytimg.com/vi/7foYvCN28E8/hqdefault.jpg",
+    "published": "2026-12-17T16:32:48+00:00",
+    "age_hours": 279.2,
+    "score": 6,
+    "rank": 6
+   },
+   {
+    "title": "Farage EXPOSES Labour's BBC Tax.",
+    "link": "https://www.youtube.com/watch?v=aRl94A3-7Qg",
+    "summary": "Christmas is a time for giving - not for taking. Yet that is exactly what this government is doing with their BBC tax. Reform will fight this every step of the way.",
+    "source": "Nigel Farage",
+    "section": "video",
+    "tier": "main",
+    "image": "https://i2.ytimg.com/vi/aRl94A3-7Qg/hqdefault.jpg",
+    "published": "2026-12-16T13:16:42+00:00",
+    "age_hours": 306.5,
+    "score": 7,
+    "rank": 7
+   },
+   {
+    "title": "Farage SLAMS Burnham's Extortionate BBC Tax.",
+    "link": "https://www.youtube.com/watch?v=gl1tyOPjyeA",
+    "summary": "It's happening. Burnham is making everyone pay his extortionate £150 BBC tax. The Tories are no better. They want to keep the current BBC licence fee. Only Reform will abolish it entirely.",
+    "source": "Nigel Farage",
+    "section": "video",
+    "tier": "main",
+    "image": "https://i4.ytimg.com/vi/gl1tyOPjyeA/hqdefault.jpg",
+    "published": "2026-12-16T11:30:45+00:00",
+    "age_hours": 308.2,
     "score": 7,
     "rank": 7
    }
@@ -733,7 +811,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-29T01:13:22+00:00",
-    "age_hours": 5.0,
+    "age_hours": 6.5,
     "score": 2,
     "rank": 2
    },
@@ -746,7 +824,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-28T10:42:29+00:00",
-    "age_hours": 19.5,
+    "age_hours": 21.0,
     "score": 2,
     "rank": 2
    },
@@ -759,7 +837,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-28T09:34:56+00:00",
-    "age_hours": 20.7,
+    "age_hours": 22.2,
     "score": 5,
     "rank": 5
    },
@@ -772,7 +850,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-28T05:30:00+00:00",
-    "age_hours": 24.7,
+    "age_hours": 26.3,
     "score": 2,
     "rank": 2
    },
@@ -785,7 +863,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-28T05:00:00+00:00",
-    "age_hours": 25.2,
+    "age_hours": 26.8,
     "score": 2,
     "rank": 2
    },
@@ -798,9 +876,22 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-28T02:22:05+00:00",
-    "age_hours": 27.9,
+    "age_hours": 29.4,
     "score": 5,
     "rank": 5
+   },
+   {
+    "title": "Thousands march in UK against Islamization of the country",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdkk5bmUtRDJuYmlfV2ZqRmRTbGxRcFJyclJBUFNESDB2OEhoZ1JYX0dMTVpsc0ZNdkFOZmNFbHI0TktLTk44UDBrQUNXZXdfUVM1WjZfQm1OMUR5QmR6U3BHUXJuV2I1NENiVWlhMFRZTHd2cWxnVTdza080S3ZZdU9YZzF2dGxUYWNodnVvczA?oc=5",
+    "summary": "",
+    "source": "СПЖ",
+    "section": "tommy",
+    "tier": "main",
+    "image": "",
+    "published": "2026-12-27T23:21:43+00:00",
+    "age_hours": 32.4,
+    "score": 2,
+    "rank": 2
    },
    {
     "title": "Tommy Robinson thanking his supporters for the Christmas gifts and showing appreciation for their continued support. 🙏🎁 #TommyRobinson #ChristmasGifts #Supporters",
@@ -811,7 +902,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-27T20:19:54+00:00",
-    "age_hours": 33.9,
+    "age_hours": 35.4,
     "score": 2,
     "rank": 2
    },
@@ -824,7 +915,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-27T15:33:05+00:00",
-    "age_hours": 38.7,
+    "age_hours": 40.2,
     "score": 2,
     "rank": 2
    },
@@ -837,7 +928,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-27T15:03:00+00:00",
-    "age_hours": 39.2,
+    "age_hours": 40.7,
     "score": 2,
     "rank": 2
    },
@@ -850,7 +941,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-27T03:46:00+00:00",
-    "age_hours": 50.5,
+    "age_hours": 52.0,
     "score": 2,
     "rank": 2
    },
@@ -863,20 +954,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-27T01:22:55+00:00",
-    "age_hours": 52.9,
-    "score": 2,
-    "rank": 2
-   },
-   {
-    "title": "Sacked stars, more mergers and AI upheaval: The media in 2026",
-    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbG5DQ0dLNnctdWtIS2pDZHZ2YnpwNEpyN01mUFFjUHFKcF9VaXhROG1yTVJoMzhYcEhGV0dOSmxBWFg0eHZZMV9laTV4bXVKc0NCcnZwdlZHMlZ1bzNGSWx6UlRSNFhkWDlRQUcyWXRyQTN5N2dweENtVG44WWhUQmh4R0Zfcm82X05CTXJ5SEc3SGxUZnNmVkhWTDkwRmpESTZ5Y0Fyb3B2NVVCQ1BCMFM5cVdYX1hEcTJMa1h5WQ?oc=5",
-    "summary": "",
-    "source": "SMH.com.au",
-    "section": "tommy",
-    "tier": "main",
-    "image": "",
-    "published": "2026-12-26T18:00:00+00:00",
-    "age_hours": 60.2,
+    "age_hours": 54.4,
     "score": 2,
     "rank": 2
    },
@@ -889,7 +967,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-25T05:06:54+00:00",
-    "age_hours": 97.1,
+    "age_hours": 98.6,
     "score": 5,
     "rank": 5
    },
@@ -902,12 +980,38 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-22T12:06:00+00:00",
-    "age_hours": 162.1,
+    "age_hours": 163.7,
     "score": 7,
     "rank": 7
    }
   ],
   "wars": [
+   {
+    "title": "Trump's war in Iran causes nightmare increase in UK petrol and diesel prices",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUER1dnhfTXVpRkdzX3V2bGZoTWRtbVJvandSV1ZrUTlDYmVhWkoyTWxHSVRYcEhVT3MxY1VDQnNGTWphMGswNU5EbW15VWUtbE81VUYtM0Q2WjZHcEpxMGcwRGpUOWIyYWNRRjlhc2RaRjRpZEVCM3NvNU5PSEt3OU9qMEFIYV9aN0Npd0duY2xrOGhD?oc=5",
+    "summary": "",
+    "source": "The Mirror",
+    "section": "wars",
+    "tier": "main",
+    "image": "",
+    "published": "2026-12-29T07:30:00+00:00",
+    "age_hours": 0.3,
+    "score": 6,
+    "rank": 6
+   },
+   {
+    "title": "Iran War, a $3 Trillion Saudi-UAE Rift and a Trump Bet at Risk",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdUJWWHFkZGhqeGJUODUyZnMzdHdjTVF0OS1qSnVjTjdudENiRUo2SXgyeEtlNE5YR3ZSZnk2bnp2SGlENGhxXzRkN1VRbGo5Smp3XzRqaElBYXFzdEs2RXdReE5MWUZ3LUpXTFg3RW02eUVXNERQdUZacExpRnQ0NEVONjZsR0daNGhSeXVldDdZRGhrREpxbHhCMkxYUnJFd2tidHJyU3hlYkdna0ZRcFZNS1E?oc=5",
+    "summary": "",
+    "source": "Bloomberg.com",
+    "section": "wars",
+    "tier": "main",
+    "image": "",
+    "published": "2026-12-29T06:07:34+00:00",
+    "age_hours": 1.6,
+    "score": 6,
+    "rank": 6
+   },
    {
     "title": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBiRHg3ck1ibkg1UDRRTzc2bmZDc2Q4ZU9XUXRfVkNhSUZXUEgzemZLcnkwVk9fNUhxNFFaYUttU2FBbFFuc19xMm1aam1uR2lseWxkNnRmcmZwcU94RjBDY2tWUjVQN1FyZXfSAW9BVV95cUxOcWpMSTI5cmZKUWVpQ3p5a0h5M0dUZ3ZaVnRPMnBtaERlSE5GRmNyaUZtMWZfWXRFNkRWOW02aEI3dDYxRnNEelk0ckR2N0Y3eEJsQi1aMkJMclNhc0NHaGVHSjZibnJDbnRPeEUwM2s?oc=5",
@@ -917,7 +1021,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-29T03:59:00+00:00",
-    "age_hours": 2.3,
+    "age_hours": 3.8,
     "score": 6,
     "rank": 6
    },
@@ -930,20 +1034,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-29T02:51:30+00:00",
-    "age_hours": 3.4,
-    "score": 6,
-    "rank": 6
-   },
-   {
-    "title": "Iran War, a $3 Trillion Saudi-UAE Rift and a Trump Bet at Risk",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdUJWWHFkZGhqeGJUODUyZnMzdHdjTVF0OS1qSnVjTjdudENiRUo2SXgyeEtlNE5YR3ZSZnk2bnp2SGlENGhxXzRkN1VRbGo5Smp3XzRqaElBYXFzdEs2RXdReE5MWUZ3LUpXTFg3RW02eUVXNERQdUZacExpRnQ0NEVONjZsR0daNGhSeXVldDdZRGhrREpxbHhCMkxYUnJFd2tidHJyU3hlYkdna0ZRcFZNS1E?oc=5",
-    "summary": "",
-    "source": "Bloomberg.com",
-    "section": "wars",
-    "tier": "main",
-    "image": "",
-    "published": "2026-12-29T02:38:31+00:00",
-    "age_hours": 3.6,
+    "age_hours": 4.9,
     "score": 6,
     "rank": 6
    },
@@ -956,7 +1047,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-29T02:16:45+00:00",
-    "age_hours": 4.0,
+    "age_hours": 5.5,
     "score": 6,
     "rank": 6
    },
@@ -969,20 +1060,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-29T00:01:38+00:00",
-    "age_hours": 6.2,
-    "score": 6,
-    "rank": 6
-   },
-   {
-    "title": "Why did Trump strike Cuba now?",
-    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5sWDVodDJYUVNsQ0dWVXpzU2g5UF9ZOTl2UmJ1SXNPWHQ2N3MzdFNERjM1dXpEM1plcU1vUkQtamJJQk9zUUszOHQ5Y2M1NFpMdTdnd21vRlVrWW1nSzMtMzZMcTdRVzFLaFV1RjhscVRIcVFfNXFfV0Fub9IBgAFBVV95cUxPajNPa3RnZkQzOU96WU45STlNbDM3MGM3TFBOMnFqSkhkcEY1S29XdEdpYnRmT2wwZUZMeHNGcUl6a29xc0hkT1owTTRURWRTUDVDTkJRZ1FDVWlLOFNnWDhIb2hfWXFVZ0lEWThwcHBPT3FOV2tmOE9GLXJYX2MxZg?oc=5",
-    "summary": "",
-    "source": "Al Jazeera",
-    "section": "wars",
-    "tier": "main",
-    "image": "",
-    "published": "2026-12-28T22:40:28+00:00",
-    "age_hours": 7.6,
+    "age_hours": 7.7,
     "score": 6,
     "rank": 6
    },
@@ -995,7 +1073,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-28T20:08:08+00:00",
-    "age_hours": 10.1,
+    "age_hours": 11.6,
     "score": 7,
     "rank": 7
    },
@@ -1008,7 +1086,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-28T13:00:00+00:00",
-    "age_hours": 17.2,
+    "age_hours": 18.8,
     "score": 7,
     "rank": 7
    },
@@ -1021,7 +1099,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-28T09:03:30+00:00",
-    "age_hours": 21.2,
+    "age_hours": 22.7,
     "score": 7,
     "rank": 7
    },
@@ -1034,7 +1112,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-28T08:49:27+00:00",
-    "age_hours": 21.4,
+    "age_hours": 22.9,
     "score": 7,
     "rank": 7
    },
@@ -1047,7 +1125,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-28T08:42:00+00:00",
-    "age_hours": 21.5,
+    "age_hours": 23.1,
     "score": 7,
     "rank": 7
    },
@@ -1060,7 +1138,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-28T02:54:03+00:00",
-    "age_hours": 27.3,
+    "age_hours": 28.9,
     "score": 7,
     "rank": 7
    },
@@ -1073,7 +1151,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-28T01:23:00+00:00",
-    "age_hours": 28.9,
+    "age_hours": 30.4,
     "score": 7,
     "rank": 7
    },
@@ -1086,7 +1164,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-27T18:17:03+00:00",
-    "age_hours": 36.0,
+    "age_hours": 37.5,
     "score": 7,
     "rank": 7
    }
@@ -1101,7 +1179,7 @@
     "tier": "facts",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9b7c/live/559ae600-02ce-11f2-abcf-c1c05d62fe1b.jpg",
     "published": "2026-12-29T05:48:49+00:00",
-    "age_hours": 0.4,
+    "age_hours": 1.9,
     "score": 0,
     "rank": 3
    },
@@ -1114,7 +1192,7 @@
     "tier": "facts",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de1f/live/50b622b0-02d5-11f2-abcf-c1c05d62fe1b.jpg",
     "published": "2026-12-29T05:18:53+00:00",
-    "age_hours": 0.9,
+    "age_hours": 2.4,
     "score": 4,
     "rank": 7
    },
@@ -1127,7 +1205,7 @@
     "tier": "facts",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/173c/live/5ebe2340-fe1a-11f1-8a12-ff4890b186c7.jpg",
     "published": "2026-12-29T03:11:34+00:00",
-    "age_hours": 3.1,
+    "age_hours": 4.6,
     "score": 0,
     "rank": 2
    },
@@ -1140,7 +1218,7 @@
     "tier": "facts",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dfba/live/dd2b73a0-02e7-11f2-93fb-ad5532332e86.jpg",
     "published": "2026-12-29T02:49:28+00:00",
-    "age_hours": 3.4,
+    "age_hours": 4.9,
     "score": 4,
     "rank": 6
    },
@@ -1153,7 +1231,7 @@
     "tier": "facts",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e046/live/4a9dc1c0-0326-11f2-a1dd-dbf9f6fdb878.jpg",
     "published": "2026-12-29T01:41:10+00:00",
-    "age_hours": 4.6,
+    "age_hours": 6.1,
     "score": 4,
     "rank": 6
    },
@@ -1164,9 +1242,9 @@
     "source": "BBC News",
     "section": "world",
     "tier": "facts",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ee53/live/c304cdb0-0322-11f2-b462-6bbda1ac84cb.jpg",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b248/live/7bad9c00-0357-11f2-b462-6bbda1ac84cb.jpg",
     "published": "2026-12-29T01:01:47+00:00",
-    "age_hours": 5.2,
+    "age_hours": 6.7,
     "score": 0,
     "rank": 2
    },
@@ -1177,9 +1255,9 @@
     "source": "BBC News",
     "section": "world",
     "tier": "facts",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/df7d/live/0e3efce0-fa51-11f1-8842-a7f17367fb32.jpg",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c4ab/live/78c73a60-0356-11f2-b462-6bbda1ac84cb.jpg",
     "published": "2026-12-29T00:08:40+00:00",
-    "age_hours": 6.1,
+    "age_hours": 7.6,
     "score": 0,
     "rank": 2
    },
@@ -1192,7 +1270,7 @@
     "tier": "facts",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1268/live/8bb72370-0332-11f2-8a55-734c9608dc39.jpg",
     "published": "2026-12-29T00:02:30+00:00",
-    "age_hours": 6.2,
+    "age_hours": 7.7,
     "score": 0,
     "rank": 2
    }
@@ -1202,32 +1280,32 @@
   {
    "text": "The attack on Cuba was very popular within the United States, especially among the Hispanic Community. Emmanuel Macron, soon to be the former President of France, which has absolutely nothing to do with Cuba, and never will, was against the strike. Why would…",
    "link": "https://www.trumpstruth.org/statuses/44111",
-   "age_hours": 11.9
+   "age_hours": 13.4
   },
   {
    "text": "Press Conference at Mar-a-Lago, on CUBA, at 9:30! Thank you! President DJT",
    "link": "https://www.trumpstruth.org/statuses/44109",
-   "age_hours": 16.8
+   "age_hours": 18.3
   },
   {
    "text": "A STATEMENT FROM THE PRESIDENT OF THE UNITED STATES At my direction, the United States Military and the United States Southern Command have launched a precision strike against Cuba to eliminate its offensive drone and missile program, which program is…",
    "link": "https://www.trumpstruth.org/statuses/44108",
-   "age_hours": 23.1
+   "age_hours": 24.6
   },
   {
    "text": "Trump Scores Legal Victory Against New York Times, Judge Allows Key Defamation Claims to Proceed: newsmax.com/newsfront/trump-ny times-defamation/2026/11/19/id/1276942/",
    "link": "https://www.trumpstruth.org/statuses/44097",
-   "age_hours": 24.7
+   "age_hours": 26.2
   },
   {
    "text": "White House: Trump Economy 'Roaring, Soaring' as Holiday Sales Break Records: newsmax.com/finance/streettalk /white-house-donald-trump-economy/2026/11/30/id/1277931/",
    "link": "https://www.trumpstruth.org/statuses/44095",
-   "age_hours": 24.7
+   "age_hours": 26.2
   },
   {
    "text": "Trump Hits 17 Major Accomplishments in 2026: newsmax.com/newsfront/donald-t rump-congress-economy/2026/12/25/id/1280734/",
    "link": "https://www.trumpstruth.org/statuses/44096",
-   "age_hours": 24.7
+   "age_hours": 26.2
   }
  ],
  "live": {
