@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T08:43:51.284687+00:00",
+ "updated": "2026-12-31T09:39:53.357346+00:00",
  "sections": {
   "uk": [
    {
@@ -11,7 +11,7 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/69052380/origin.jpg",
     "published": "2026-12-31T08:15:08+00:00",
-    "age_hours": 0.5,
+    "age_hours": 1.4,
     "score": 10,
     "rank": 13
    },
@@ -24,7 +24,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-31T03:06:00+00:00",
-    "age_hours": 5.6,
+    "age_hours": 6.6,
     "score": 6,
     "rank": 8
    },
@@ -37,33 +37,20 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/69051993/origin.jpg",
     "published": "2026-12-31T01:56:58+00:00",
-    "age_hours": 6.8,
+    "age_hours": 7.7,
     "score": 6,
     "rank": 8
    },
    {
-    "title": "Deputy head teacher charged as part of international drug trafficking probe",
+    "title": "Deputy headteacher charged as part of international drug trafficking probe",
     "link": "https://www.gbnews.com/news/liverpool-teacher-charged-international-drug-trafficking-probe",
-    "summary": "A former deputy head teacher from Liverpool has appeared in court facing charges linked to an international drug trafficking investigation. Danielle Fox, 40, previously taught at Faith Primary Academy in Everton, where she was known for supporting pupils with…",
+    "summary": "A former deputy headteacher from Liverpool has appeared in court facing charges linked to an international drug trafficking investigation. Danielle Fox, 40, previously taught at Faith Primary Academy in Everton, where she was known for supporting pupils with…",
     "source": "GB News",
     "section": "uk",
     "tier": "main",
     "image": "https://assets.rbl.ms/69052404/origin.png",
     "published": "2026-12-31T08:19:40+00:00",
-    "age_hours": 0.4,
-    "score": 4,
-    "rank": 7
-   },
-   {
-    "title": "Illegal crossings are down... but do NOT be fooled into thinking the Channel migrant crisis is over",
-    "link": "https://www.gbnews.com/news/migrant-crossing-channel-not-over",
-    "summary": "The significant reduction in the number of illegal boat crossings in the English Channel has already been seized on by Andy Burnham's Government as evidence its efforts to tackle the crisis are finally paying dividends. But anyone who has followed the…",
-    "source": "GB News",
-    "section": "uk",
-    "tier": "main",
-    "image": "https://assets.rbl.ms/69047518/origin.jpg",
-    "published": "2026-12-31T06:00:04+00:00",
-    "age_hours": 2.7,
+    "age_hours": 1.3,
     "score": 4,
     "rank": 7
    },
@@ -76,7 +63,7 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/69051405/origin.png",
     "published": "2026-12-30T22:21:40+00:00",
-    "age_hours": 10.4,
+    "age_hours": 11.3,
     "score": 6,
     "rank": 7
    },
@@ -89,7 +76,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-30T22:00:00+00:00",
-    "age_hours": 10.7,
+    "age_hours": 11.7,
     "score": 6,
     "rank": 7
    },
@@ -102,9 +89,22 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-30T10:00:00+00:00",
-    "age_hours": 22.7,
+    "age_hours": 23.7,
     "score": 7,
     "rank": 7
+   },
+   {
+    "title": "Illegal crossings are down... but do NOT be fooled into thinking the Channel migrant crisis is over",
+    "link": "https://www.gbnews.com/news/migrant-crossing-channel-not-over",
+    "summary": "The significant reduction in the number of illegal boat crossings in the English Channel has already been seized on by Andy Burnham's Government as evidence its efforts to tackle the crisis are finally paying dividends. But anyone who has followed the…",
+    "source": "GB News",
+    "section": "uk",
+    "tier": "main",
+    "image": "https://assets.rbl.ms/69047518/origin.jpg",
+    "published": "2026-12-31T06:00:04+00:00",
+    "age_hours": 3.7,
+    "score": 4,
+    "rank": 6
    },
    {
     "title": "'I never expected this' Maggie Oliver speaks to GB News after being awarded OBE in New Year's Honours list",
@@ -115,7 +115,7 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/69052219/origin.png",
     "published": "2026-12-31T05:29:07+00:00",
-    "age_hours": 3.2,
+    "age_hours": 4.2,
     "score": 4,
     "rank": 6
    },
@@ -128,7 +128,7 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/69051034/origin.jpg",
     "published": "2026-12-30T22:30:04+00:00",
-    "age_hours": 10.2,
+    "age_hours": 11.2,
     "score": 5,
     "rank": 6
    },
@@ -141,7 +141,7 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/69048982/origin.png",
     "published": "2026-12-30T15:30:04+00:00",
-    "age_hours": 17.2,
+    "age_hours": 18.2,
     "score": 6,
     "rank": 6
    },
@@ -154,7 +154,7 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/69047752/origin.png",
     "published": "2026-12-30T11:09:19+00:00",
-    "age_hours": 21.6,
+    "age_hours": 22.5,
     "score": 6,
     "rank": 6
    },
@@ -167,21 +167,21 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-30T10:00:00+00:00",
-    "age_hours": 22.7,
+    "age_hours": 23.7,
     "score": 6,
     "rank": 6
    },
    {
-    "title": "Lost Great Church of Jesus larger than the White House uncovered after 1,000 years buried beneath desert",
-    "link": "https://www.gbnews.com/science/lost-great-church-of-jesus-uncovered-sudan",
-    "summary": "A cathedral more expansive than the White House has emerged from the Sudanese desert, having remained hidden underground for a millennium. Archaeologists working at an ancient settlement found the structure, and it may be the largest medieval church in the…",
+    "title": "Reform demands Andy Burnham stops foreign takeover of UK aerospace giant amid national security fears",
+    "link": "https://www.gbnews.com/politics/reform-andy-burnham-foreign-takeover-british-aerospace-giant-national-security",
+    "summary": "Andy Burnham has been urged to block a foreign takeover of the British aerospace giant behind the Spitfire to safeguard national security. Concerns have mounted over a potential sale of GKN Aerospace owner Melrose Industries amid a wave of overseas…",
     "source": "GB News",
     "section": "uk",
     "tier": "main",
-    "image": "https://assets.rbl.ms/69050490/origin.webp",
-    "published": "2026-12-30T18:20:42+00:00",
-    "age_hours": 14.4,
-    "score": 4,
+    "image": "https://assets.rbl.ms/69052497/origin.png",
+    "published": "2026-12-31T09:28:07+00:00",
+    "age_hours": 0.2,
+    "score": 2,
     "rank": 5
    }
   ],
@@ -195,7 +195,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-30T20:14:00+00:00",
-    "age_hours": 12.5,
+    "age_hours": 13.4,
     "score": 10,
     "rank": 11
    },
@@ -208,7 +208,7 @@
     "tier": "main",
     "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F153011770.jpg?quality%3D90%26strip%3Dall",
     "published": "2026-12-30T12:49:24-05:00",
-    "age_hours": 14.9,
+    "age_hours": 15.8,
     "score": 9,
     "rank": 10
    },
@@ -221,7 +221,7 @@
     "tier": "main",
     "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F153368038.jpg?quality%3D90%26strip%3Dall",
     "published": "2026-12-31T02:17:09-05:00",
-    "age_hours": 1.4,
+    "age_hours": 2.4,
     "score": 6,
     "rank": 9
    },
@@ -234,7 +234,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/09/1200/675/trump-immigration_.png?ve=1&tl=1",
     "published": "2026-12-30T19:11:42-05:00",
-    "age_hours": 8.5,
+    "age_hours": 9.5,
     "score": 8,
     "rank": 9
    },
@@ -247,7 +247,7 @@
     "tier": "main",
     "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2FTrump-Lincoln-mem.jpg?quality%3D90%26strip%3Dall",
     "published": "2026-12-30T16:31:03-05:00",
-    "age_hours": 11.2,
+    "age_hours": 12.1,
     "score": 8,
     "rank": 9
    },
@@ -260,33 +260,20 @@
     "tier": "main",
     "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F153355512.jpg?quality%3D90%26strip%3Dall",
     "published": "2026-12-30T22:39:47-05:00",
-    "age_hours": 5.1,
+    "age_hours": 6.0,
     "score": 6,
     "rank": 8
    },
    {
-    "title": "Trump holds Cabinet meeting at Mar-a-Lago weighing Iran strike",
-    "link": "https://nypost.com/2026/12/30/us-news/trump-holds-cabinet-meeting-at-mar-a-lago-weighing-iran-strike/",
-    "summary": "President Donald Trump held a Cabinet-level meeting with his national security team at Mar-a-Lago in Palm Beach, Florida, Wednesday evening to discuss a possible military strike on Iran.",
+    "title": "Moderate Dems Torres, Suozzi blast DSA for glorifying Cuban regime after Trump attack",
+    "link": "https://nypost.com/2026/12/30/us-news/moderate-dems-torres-suozzi-blast-dsa-for-glorifying-cuban-regime-after-trump-attack/",
+    "summary": "\"Cuba is an example for countries in the Global South that sovereign development is possible, and that society can be organized with economic justice instead of exploitation underpinning it,\" the DSA said.",
     "source": "NY Post",
     "section": "us",
     "tier": "main",
-    "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F153352639.jpg?quality%3D90%26strip%3Dall",
-    "published": "2026-12-30T20:24:43-05:00",
-    "age_hours": 7.3,
-    "score": 6,
-    "rank": 8
-   },
-   {
-    "title": "Trump speaks with Putin as Russia and Ukraine begin massive New Year prisoner swap",
-    "link": "https://www.foxnews.com/politics/trump-speaks-putin-russia-ukraine-massive-new-year-prisoner-swap",
-    "summary": "Donald Trump says Vladimir Putin wants peace as Russia and Ukraine begin a 1,404-prisoner exchange timed to the 48-hour New Year's ceasefire.",
-    "source": "Fox News",
-    "section": "us",
-    "tier": "main",
-    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/trump-putin-handshake.jpg?ve=1&tl=1",
-    "published": "2026-12-30T12:30:37-05:00",
-    "age_hours": 15.2,
+    "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F153345626.jpg?quality%3D90%26strip%3Dall",
+    "published": "2026-12-30T18:28:58-05:00",
+    "age_hours": 10.2,
     "score": 7,
     "rank": 8
    },
@@ -299,9 +286,22 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/trump-cuba-presser.jpg?ve=1&tl=1",
     "published": "2026-12-30T08:00:42-05:00",
-    "age_hours": 19.7,
+    "age_hours": 20.7,
     "score": 8,
     "rank": 8
+   },
+   {
+    "title": "Massachusetts lawmakers advance bill to shield records days before transparency mandate takes effect",
+    "link": "https://www.foxnews.com/politics/massachusetts-lawmakers-advance-bill-shield-records-days-transparency-mandate-takes-effect",
+    "summary": "Massachusetts lawmakers advanced a bill carving the Legislature out of the public records law, preempting the ballot measure 86% of voters backed.",
+    "source": "Fox News",
+    "section": "us",
+    "tier": "main",
+    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/massachusetts-state-house-public-records-bill.jpg?ve=1&tl=1",
+    "published": "2026-12-31T02:54:49-05:00",
+    "age_hours": 1.8,
+    "score": 4,
+    "rank": 7
    },
    {
     "title": "EXCLUSIVE: ICE Deports More Than 10,000 Gangbangers In Trump’s Second Term",
@@ -312,7 +312,7 @@
     "tier": "main",
     "image": "https://dw-wp-production.imgix.net/2026/12/GettyImages-2206717288.jpg",
     "published": "2026-12-30T19:05:05+00:00",
-    "age_hours": 13.6,
+    "age_hours": 14.6,
     "score": 6,
     "rank": 7
    },
@@ -325,7 +325,7 @@
     "tier": "main",
     "image": "https://dw-wp-production.imgix.net/2026/12/GettyImages-2286190116.jpg",
     "published": "2026-12-30T18:30:37+00:00",
-    "age_hours": 14.2,
+    "age_hours": 15.2,
     "score": 6,
     "rank": 7
    },
@@ -338,7 +338,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-30T18:07:00+00:00",
-    "age_hours": 14.6,
+    "age_hours": 15.5,
     "score": 6,
     "rank": 7
    },
@@ -351,22 +351,22 @@
     "tier": "main",
     "image": "https://dw-wp-production.imgix.net/2026/12/GettyImages-2312014003.jpg",
     "published": "2026-12-29T11:51:27+00:00",
-    "age_hours": 44.9,
+    "age_hours": 45.8,
     "score": 9,
     "rank": 7
    },
    {
-    "title": "Trump’s Cuba attack leaves Taiwan vulnerable to China",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQktGMV9zQVE4UUNUcmltVG9VMHdZUnJxbDh3VTlFX25uejQwaXd6TlN1cHJEbzJ6Zk5uVTBFdkRORmF5ZEwtZEF6d1BTTk4xUEY5NmJINDVfQklxdURxVERMYXYwWUdoUlZVY2N4LXl5al82Zk1NbXU0SGNjX1RCcDd2dFVRNUpsUERneFgwbTBZb3kzSUlieWhDLW5yTDBISGxmVXlMcW43Zw?oc=5",
+    "title": "Trump has ‘strong feeling’ Putin wants to end war, hours after Russian strikes",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRm80aUFlWVMwQTNqNWhSZUxpYjJkRXFYZFVFckFCUE0tUXkwVzN0Z1lxMk5Pc0JxblpwazVvRUU2b1BELUZGVmVxMFF2R0RTU05KZTVBdE5XY0NDb2V3bjlCUy1VRXRwcENuZnhqbmZVZ0RQX2tEcXExZW9iVDRVNG5WTlhQVDRNLTZRejRoV1c5Z0NPWHdWTk9wWl9Iakxzb1dJSWNLNDVkTC1W?oc=5",
     "summary": "",
     "source": "The Telegraph",
     "section": "us",
     "tier": "main",
     "image": "",
-    "published": "2026-12-30T06:00:00+00:00",
-    "age_hours": 26.7,
-    "score": 7,
-    "rank": 5
+    "published": "2026-12-30T16:33:00+00:00",
+    "age_hours": 17.1,
+    "score": 6,
+    "rank": 6
    }
   ],
   "world": [
@@ -379,7 +379,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/1200/675/pope-leo-plane-lima.jpg?ve=1&tl=1",
     "published": "2026-12-30T16:33:28-05:00",
-    "age_hours": 11.2,
+    "age_hours": 12.1,
     "score": 9,
     "rank": 10
    },
@@ -392,9 +392,9 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/marco-rubio-speaking-cuba-presser.jpg?ve=1&tl=1",
     "published": "2026-12-30T20:26:12-05:00",
-    "age_hours": 7.3,
+    "age_hours": 8.2,
     "score": 6,
-    "rank": 8
+    "rank": 7
    },
    {
     "title": "Trump convenes national security meeting at Mar-a-Lago to weigh Iran move",
@@ -405,7 +405,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/08/931/523/df4be4f0-rubio-trump-august-2026.jpg?ve=1&tl=1",
     "published": "2026-12-30T18:45:09-05:00",
-    "age_hours": 9.0,
+    "age_hours": 9.9,
     "score": 6,
     "rank": 7
    },
@@ -418,7 +418,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/cuba-with-headphones.jpg?ve=1&tl=1",
     "published": "2026-12-30T17:21:33-05:00",
-    "age_hours": 10.4,
+    "age_hours": 11.3,
     "score": 6,
     "rank": 7
    },
@@ -431,7 +431,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/08/1200/675/kim-jong-un-sinuiju-greenhouse-farm.jpg?ve=1&tl=1",
     "published": "2026-12-30T11:04:25-05:00",
-    "age_hours": 16.7,
+    "age_hours": 17.6,
     "score": 6,
     "rank": 6
    },
@@ -444,22 +444,9 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/cuba-miguel-diaz-canel-havana.jpg?ve=1&tl=1",
     "published": "2026-12-30T06:00:38-05:00",
-    "age_hours": 21.7,
+    "age_hours": 22.7,
     "score": 6,
     "rank": 6
-   },
-   {
-    "title": "Treasury Secretary Scott Bessent says US worked with Thailand to strand IRGC-linked travelers",
-    "link": "https://www.foxnews.com/world/treasury-secretary-scott-bessent-us-worked-thailand-strand-irgc-linked-travelers",
-    "summary": "Treasury Secretary Scott Bessent posted video of Iranian travelers clashing at a Thai airport, saying the U.S. stranded IRGC members and families.",
-    "source": "Fox News",
-    "section": "world",
-    "tier": "main",
-    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/bessent-phuket-airport-irgc-travelers-stranded.jpg?ve=1&tl=1",
-    "published": "2026-12-31T01:25:10-05:00",
-    "age_hours": 2.3,
-    "score": 2,
-    "rank": 5
    },
    {
     "title": "Christians found beheaded in Mozambique after jihadists raid pre-Christmas church service",
@@ -470,20 +457,20 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/mozambique-church.jpg?ve=1&tl=1",
     "published": "2026-12-29T20:15:20-05:00",
-    "age_hours": 31.5,
+    "age_hours": 32.4,
     "score": 7,
     "rank": 5
    },
    {
-    "title": "Dramatic video shows military plane slamming into buildings near Ecuador airport",
-    "link": "https://www.foxnews.com/world/dramatic-video-shows-military-plane-slamming-buildings-near-ecuador-airport",
-    "summary": "Ecuador's Ministry of National Defense confirmed the Beechcraft King Air 350i crash in Cuenca Wednesday, the second crash there in under three months.",
+    "title": "Treasury Secretary Scott Bessent says US worked with Thailand to strand IRGC-linked travelers",
+    "link": "https://www.foxnews.com/world/treasury-secretary-scott-bessent-us-worked-thailand-strand-irgc-linked-travelers",
+    "summary": "Treasury Secretary Scott Bessent posted video of Iranian travelers clashing at a Thai airport, saying the U.S. stranded IRGC members and families.",
     "source": "Fox News",
     "section": "world",
     "tier": "main",
-    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/ecuador-military-plane-crash-firefighters-cuenca.jpg?ve=1&tl=1",
-    "published": "2026-12-30T20:25:04-05:00",
-    "age_hours": 7.3,
+    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/bessent-phuket-airport-irgc-travelers-stranded.jpg?ve=1&tl=1",
+    "published": "2026-12-31T01:25:10-05:00",
+    "age_hours": 3.2,
     "score": 2,
     "rank": 4
    },
@@ -496,7 +483,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/01/931/523/miguel-diaz-canel-cuba-president-july-2025.jpg?ve=1&tl=1",
     "published": "2026-12-29T15:33:17-05:00",
-    "age_hours": 36.2,
+    "age_hours": 37.1,
     "score": 6,
     "rank": 4
    },
@@ -509,7 +496,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/03/1200/675/trump-shield-of-the-americas-2.jpg?ve=1&tl=1",
     "published": "2026-12-29T15:03:37-05:00",
-    "age_hours": 36.7,
+    "age_hours": 37.6,
     "score": 6,
     "rank": 4
    },
@@ -522,9 +509,22 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/07/1200/675/cuba-flag-capitol.jpg?ve=1&tl=1",
     "published": "2026-12-29T06:54:34-05:00",
-    "age_hours": 44.8,
+    "age_hours": 45.8,
     "score": 6,
     "rank": 4
+   },
+   {
+    "title": "Dramatic video shows military plane slamming into buildings near Ecuador airport",
+    "link": "https://www.foxnews.com/world/dramatic-video-shows-military-plane-slamming-buildings-near-ecuador-airport",
+    "summary": "Ecuador's Ministry of National Defense confirmed the Beechcraft King Air 350i crash in Cuenca Wednesday, the second crash there in under three months.",
+    "source": "Fox News",
+    "section": "world",
+    "tier": "main",
+    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/ecuador-military-plane-crash-firefighters-cuenca.jpg?ve=1&tl=1",
+    "published": "2026-12-30T20:25:04-05:00",
+    "age_hours": 8.2,
+    "score": 2,
+    "rank": 3
    },
    {
     "title": "NATO ally reveals how it stops Russian hackers cold, warns US not to wait for an attack",
@@ -535,7 +535,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/latvian-russian-border-signs-lidumnieki.jpg?ve=1&tl=1",
     "published": "2026-12-30T16:05:45-05:00",
-    "age_hours": 11.6,
+    "age_hours": 12.6,
     "score": 2,
     "rank": 3
    },
@@ -548,7 +548,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/ukraine-prisoners-december.jpg?ve=1&tl=1",
     "published": "2026-12-29T07:50:34-05:00",
-    "age_hours": 43.9,
+    "age_hours": 44.8,
     "score": 3,
     "rank": 1
    }
@@ -563,22 +563,9 @@
     "tier": "main",
     "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273283_w_550_324_637_238.jpg?v=20261230141244",
     "published": "2026-12-30T13:53:06-05:00",
-    "age_hours": 13.8,
+    "age_hours": 14.8,
     "score": 9,
     "rank": 10
-   },
-   {
-    "title": "Ere Another Year Begins, Believe in Jesus - New Year Devotional - December 31",
-    "link": "https://www.christianity.com/devotionals/todays-devotionals/ere-another-year-begins-believe-in-jesus-new-year-devotional-december-31.html",
-    "summary": "You know the way of salvation; you read it in the Bible, you hear it from the pulpit, it is explained to you by friends, and yet you neglect it.",
-    "source": "Christianity.com",
-    "section": "faith",
-    "tier": "main",
-    "image": "https://media.swncdn.com/via/6629-ian-schneider-paykyb-8er8-unsplash.jpg",
-    "published": "2026-12-31T01:05:00-05:00",
-    "age_hours": 2.6,
-    "score": 5,
-    "rank": 8
    },
    {
     "title": "Baptist pastor resigns after he says members cursed at him, family for his preaching on role of women",
@@ -589,9 +576,22 @@
     "tier": "main",
     "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273287_w_550_345.jpg?v=20261231000612",
     "published": "2026-12-31T00:04:49-05:00",
-    "age_hours": 3.7,
+    "age_hours": 4.6,
     "score": 6,
     "rank": 8
+   },
+   {
+    "title": "Ere Another Year Begins, Believe in Jesus - New Year Devotional - December 31",
+    "link": "https://www.christianity.com/devotionals/todays-devotionals/ere-another-year-begins-believe-in-jesus-new-year-devotional-december-31.html",
+    "summary": "You know the way of salvation; you read it in the Bible, you hear it from the pulpit, it is explained to you by friends, and yet you neglect it.",
+    "source": "Christianity.com",
+    "section": "faith",
+    "tier": "main",
+    "image": "https://media.swncdn.com/via/6629-ian-schneider-paykyb-8er8-unsplash.jpg",
+    "published": "2026-12-31T01:05:00-05:00",
+    "age_hours": 3.6,
+    "score": 5,
+    "rank": 7
    },
    {
     "title": "August Burns Red singer says Christians give him the most hate for sharing his faith",
@@ -602,9 +602,9 @@
     "tier": "main",
     "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273279_w_550_319_521_175.jpg?v=20261230115741",
     "published": "2026-12-30T11:56:00-05:00",
-    "age_hours": 15.8,
+    "age_hours": 16.7,
     "score": 7,
-    "rank": 8
+    "rank": 7
    },
    {
     "title": "Archbishop of Canterbury Sarah Mullally stokes outrage for remarks about Mozambique martyrs",
@@ -615,20 +615,7 @@
     "tier": "main",
     "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273288_w_550_369_658_336.jpg?v=20261230170953",
     "published": "2026-12-30T16:55:00-05:00",
-    "age_hours": 10.8,
-    "score": 5,
-    "rank": 6
-   },
-   {
-    "title": "Abuse charges dropped against Christian author Heather Thompson Day, husband Seth",
-    "link": "https://www.christianpost.com/news/charges-dropped-against-christian-author-heather-thompson-day.html",
-    "summary": "Timothy M. Good, the district attorney for Johnson County in Texas, has declined to prosecute controversial child and sexual abuse charges that led to the arrest of prominent Christian author Heather Thompson Day and her husband Seth Day in September.",
-    "source": "Christian Post",
-    "section": "faith",
-    "tier": "main",
-    "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273281_w_550_324.jpg?v=20261230123541",
-    "published": "2026-12-30T12:30:41-05:00",
-    "age_hours": 15.2,
+    "age_hours": 11.7,
     "score": 5,
     "rank": 6
    },
@@ -641,7 +628,7 @@
     "tier": "main",
     "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273278_w_550_301.jpg?v=20261230162425",
     "published": "2026-12-30T09:39:00-05:00",
-    "age_hours": 18.1,
+    "age_hours": 19.0,
     "score": 6,
     "rank": 6
    },
@@ -654,8 +641,21 @@
     "tier": "main",
     "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273286_w_550_309.jpg?v=20261230161354",
     "published": "2026-12-30T16:13:00-05:00",
-    "age_hours": 11.5,
+    "age_hours": 12.4,
     "score": 4,
+    "rank": 5
+   },
+   {
+    "title": "Abuse charges dropped against Christian author Heather Thompson Day, husband Seth",
+    "link": "https://www.christianpost.com/news/charges-dropped-against-christian-author-heather-thompson-day.html",
+    "summary": "Timothy M. Good, the district attorney for Johnson County in Texas, has declined to prosecute controversial child and sexual abuse charges that led to the arrest of prominent Christian author Heather Thompson Day and her husband Seth Day in September.",
+    "source": "Christian Post",
+    "section": "faith",
+    "tier": "main",
+    "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273281_w_550_324.jpg?v=20261230123541",
+    "published": "2026-12-30T12:30:41-05:00",
+    "age_hours": 16.2,
+    "score": 5,
     "rank": 5
    },
    {
@@ -667,7 +667,7 @@
     "tier": "main",
     "image": "https://i.swncdn.com/media/950w/via/23026-gettyimages-846727488.jpg",
     "published": "2026-12-30T11:01:00-05:00",
-    "age_hours": 16.7,
+    "age_hours": 17.6,
     "score": 5,
     "rank": 5
    },
@@ -680,7 +680,7 @@
     "tier": "main",
     "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273280_w_550_367.jpg?v=20261230102454",
     "published": "2026-12-30T10:24:00-05:00",
-    "age_hours": 17.3,
+    "age_hours": 18.3,
     "score": 5,
     "rank": 5
    },
@@ -729,7 +729,7 @@
     "tier": "main",
     "image": "https://i.swncdn.com/media/950w/via/images/2025/12/16/44597/44597-gettyimages-1409127699_source_file.jpg",
     "published": "2026-12-29T11:44:00-05:00",
-    "age_hours": 40.0,
+    "age_hours": 40.9,
     "score": 5,
     "rank": 3
    }
@@ -744,7 +744,7 @@
     "tier": "main",
     "image": "https://i2.ytimg.com/vi/mEA-HWNCWPE/hqdefault.jpg",
     "published": "2026-12-31T08:00:37+00:00",
-    "age_hours": 0.7,
+    "age_hours": 1.7,
     "score": 9,
     "rank": 9
    },
@@ -757,35 +757,35 @@
     "tier": "main",
     "image": "https://i1.ytimg.com/vi/POTI1Zf-Pfk/hqdefault.jpg",
     "published": "2026-12-31T07:08:10+00:00",
-    "age_hours": 1.6,
+    "age_hours": 2.5,
     "score": 2,
     "rank": 2
    },
    {
-    "title": "'TOTAL MORONS' Alex Armstrong slams 'lefties' protesting against US strikes on Cuba",
-    "link": "https://www.youtube.com/watch?v=Y752ugm2oCo",
-    "summary": "GB News presenter Alex Armstrong slams protesters in Glasgow defending the Cuban regime after America launched strikes on the country #cuba #USA #america #trump #geopolitics #war For more content go to https://www.gbnews.com or download the GB News app…",
+    "title": "REVEALED: TikTok craze police are clamping down on",
+    "link": "https://www.youtube.com/watch?v=SgAfh9gbLwE",
+    "summary": "Reform's Robert Jenrick joins Alex Armstrong to talk about the migrant crisis after his Telegraph column and explains what new TikTok craze 'mogging' is and why police are trying to clampdown on it #tiktok #mogging #migration #UKpolitics #migrants #GBNews…",
     "source": "GB News",
     "section": "video",
     "tier": "main",
-    "image": "https://i2.ytimg.com/vi/Y752ugm2oCo/hqdefault.jpg",
-    "published": "2026-12-31T05:45:07+00:00",
-    "age_hours": 3.0,
-    "score": 6,
-    "rank": 6
+    "image": "https://i4.ytimg.com/vi/SgAfh9gbLwE/hqdefault.jpg",
+    "published": "2026-12-30T23:30:29+00:00",
+    "age_hours": 10.2,
+    "score": 2,
+    "rank": 2
    },
    {
-    "title": "Alex Armstrong reacts to Robert Jenrick's call to force out millions of migrants | GB News",
-    "link": "https://www.youtube.com/shorts/IJRM2V75R9c",
-    "summary": "'Iran and Pakistan sent home about 2.8 million Afghans in 2025, 1.2 million of them deported from Iran. If they can do it, why the hell can’t we?' Alex Armstrong reacts to Reform UK's Robert Jenrick as he calls for millions of immigrants who came to Britain…",
+    "title": "'I'm TERRIFIED for Britain': The shocking truth about our fraying social fabric | GB News",
+    "link": "https://www.youtube.com/watch?v=KysaQdiMXYI",
+    "summary": "Martin Daubney examines the fraying social fabric in Britain and the impact of mass migration on our local communities. Public services are vanishing as pubs and libraries close their doors, leading to a noticeable decline in community cohesion. Martin breaks…",
     "source": "GB News",
     "section": "video",
     "tier": "main",
-    "image": "https://i2.ytimg.com/vi/IJRM2V75R9c/hqdefault.jpg",
-    "published": "2026-12-30T22:00:08+00:00",
-    "age_hours": 10.7,
-    "score": 6,
-    "rank": 6
+    "image": "https://i4.ytimg.com/vi/KysaQdiMXYI/hqdefault.jpg",
+    "published": "2026-12-30T22:30:30+00:00",
+    "age_hours": 11.2,
+    "score": 2,
+    "rank": 2
    },
    {
     "title": "What is a wagwan.",
@@ -796,7 +796,7 @@
     "tier": "main",
     "image": "https://i4.ytimg.com/vi/ktfHwaS065g/hqdefault.jpg",
     "published": "2026-12-30T13:58:59+00:00",
-    "age_hours": 18.7,
+    "age_hours": 19.7,
     "score": 2,
     "rank": 2
    },
@@ -809,7 +809,7 @@
     "tier": "main",
     "image": "https://i3.ytimg.com/vi/jKhlpd1PlGY/hqdefault.jpg",
     "published": "2026-12-30T11:02:38+00:00",
-    "age_hours": 21.7,
+    "age_hours": 22.6,
     "score": 9,
     "rank": 9
    },
@@ -822,7 +822,7 @@
     "tier": "main",
     "image": "https://i3.ytimg.com/vi/RDIvw-VW6bM/hqdefault.jpg",
     "published": "2026-12-30T01:46:23+00:00",
-    "age_hours": 31.0,
+    "age_hours": 31.9,
     "score": 6,
     "rank": 6
    },
@@ -835,7 +835,7 @@
     "tier": "main",
     "image": "https://i2.ytimg.com/vi/i5P4T2bgXwI/hqdefault.jpg",
     "published": "2026-12-29T23:16:05+00:00",
-    "age_hours": 33.5,
+    "age_hours": 34.4,
     "score": 6,
     "rank": 6
    },
@@ -848,7 +848,7 @@
     "tier": "main",
     "image": "https://i3.ytimg.com/vi/ZZtPrsEp89Q/hqdefault.jpg",
     "published": "2026-12-29T20:43:25+00:00",
-    "age_hours": 36.0,
+    "age_hours": 36.9,
     "score": 2,
     "rank": 2
    },
@@ -861,7 +861,7 @@
     "tier": "main",
     "image": "https://i1.ytimg.com/vi/0k4YAnpbeT4/hqdefault.jpg",
     "published": "2026-12-29T16:57:17+00:00",
-    "age_hours": 39.8,
+    "age_hours": 40.7,
     "score": 9,
     "rank": 9
    },
@@ -874,7 +874,7 @@
     "tier": "main",
     "image": "https://i4.ytimg.com/vi/_SlvB-Z4UvY/hqdefault.jpg",
     "published": "2026-12-29T15:37:21+00:00",
-    "age_hours": 41.1,
+    "age_hours": 42.0,
     "score": 6,
     "rank": 6
    },
@@ -887,7 +887,7 @@
     "tier": "main",
     "image": "https://i1.ytimg.com/vi/h9O3mXn8AVk/hqdefault.jpg",
     "published": "2026-12-28T23:11:04+00:00",
-    "age_hours": 57.5,
+    "age_hours": 58.5,
     "score": 2,
     "rank": 2
    },
@@ -900,7 +900,7 @@
     "tier": "main",
     "image": "https://i3.ytimg.com/vi/rEvyo9KjH7A/hqdefault.jpg",
     "published": "2026-12-28T19:44:59+00:00",
-    "age_hours": 61.0,
+    "age_hours": 61.9,
     "score": 8,
     "rank": 8
    },
@@ -913,7 +913,7 @@
     "tier": "main",
     "image": "https://i1.ytimg.com/vi/pxmR1vPfjes/hqdefault.jpg",
     "published": "2026-12-28T01:36:03+00:00",
-    "age_hours": 79.1,
+    "age_hours": 80.1,
     "score": 2,
     "rank": 2
    },
@@ -926,7 +926,7 @@
     "tier": "main",
     "image": "https://i2.ytimg.com/vi/ax-WBMWoQPw/hqdefault.jpg",
     "published": "2026-12-27T18:11:39+00:00",
-    "age_hours": 86.5,
+    "age_hours": 87.5,
     "score": 6,
     "rank": 6
    },
@@ -939,7 +939,7 @@
     "tier": "main",
     "image": "https://i2.ytimg.com/vi/e5mH-Xbi2pg/hqdefault.jpg",
     "published": "2026-12-26T22:36:20+00:00",
-    "age_hours": 106.1,
+    "age_hours": 107.1,
     "score": 3,
     "rank": 3
    },
@@ -952,7 +952,7 @@
     "tier": "main",
     "image": "https://i2.ytimg.com/vi/yy6urCMfeBg/hqdefault.jpg",
     "published": "2026-12-26T16:21:58+00:00",
-    "age_hours": 112.4,
+    "age_hours": 113.3,
     "score": 12,
     "rank": 12
    },
@@ -965,7 +965,7 @@
     "tier": "main",
     "image": "https://i4.ytimg.com/vi/ShHAwTUj9a8/hqdefault.jpg",
     "published": "2026-12-24T19:55:20+00:00",
-    "age_hours": 156.8,
+    "age_hours": 157.7,
     "score": 3,
     "rank": 3
    },
@@ -978,7 +978,7 @@
     "tier": "main",
     "image": "https://i2.ytimg.com/vi/EYJXnuEPY30/hqdefault.jpg",
     "published": "2026-12-24T11:00:38+00:00",
-    "age_hours": 165.7,
+    "age_hours": 166.7,
     "score": 9,
     "rank": 9
    },
@@ -991,7 +991,7 @@
     "tier": "main",
     "image": "https://i3.ytimg.com/vi/2kWoiE3_qZs/hqdefault.jpg",
     "published": "2026-12-23T11:40:23+00:00",
-    "age_hours": 189.1,
+    "age_hours": 190.0,
     "score": 7,
     "rank": 7
    },
@@ -1004,7 +1004,7 @@
     "tier": "main",
     "image": "https://i2.ytimg.com/vi/ukO_m925uDc/hqdefault.jpg",
     "published": "2026-12-22T23:10:27+00:00",
-    "age_hours": 201.6,
+    "age_hours": 202.5,
     "score": 6,
     "rank": 6
    },
@@ -1017,7 +1017,7 @@
     "tier": "main",
     "image": "https://i2.ytimg.com/vi/UHxjEKi4iBc/hqdefault.jpg",
     "published": "2026-12-21T23:00:15+00:00",
-    "age_hours": 225.7,
+    "age_hours": 226.7,
     "score": 7,
     "rank": 7
    },
@@ -1030,7 +1030,7 @@
     "tier": "main",
     "image": "https://i2.ytimg.com/vi/9H7CTbUsrAQ/hqdefault.jpg",
     "published": "2026-12-21T20:39:52+00:00",
-    "age_hours": 228.1,
+    "age_hours": 229.0,
     "score": 6,
     "rank": 6
    },
@@ -1043,48 +1043,22 @@
     "tier": "main",
     "image": "https://i4.ytimg.com/vi/7foYvCN28E8/hqdefault.jpg",
     "published": "2026-12-17T16:32:48+00:00",
-    "age_hours": 328.2,
+    "age_hours": 329.1,
     "score": 6,
     "rank": 6
    }
   ],
   "tommy": [
    {
-    "title": "US calls on Americans to consider leaving Cuba",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbXZvb1JxaFp1bUQ0WnFMU2dUX1dWRzgtdEdROVd4UGxHejZidmVkMzNZLUs5b1RlXzVXS0o1Vy1zelRKSjItdkltWjRWeS14T1VkejRpQzItU0FKTW43Y2J6Yk9CUjkxaVRINXM3VnF4S240aVhwTjZUZmtubkJHSTBhd0c?oc=5",
-    "summary": "",
-    "source": "The Daily Tribunal",
-    "section": "tommy",
-    "tier": "main",
-    "image": "",
-    "published": "2026-12-31T08:23:15+00:00",
-    "age_hours": 0.3,
-    "score": 2,
-    "rank": 2
-   },
-   {
-    "title": "Pakistan’s security forces kill 4,813 terrorists in 2026 operations",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSUVNSXRMeEZpZ1FxcmdUWFBma2FQUnIya0tRNXk4Qi1CSVlJb05OSHhSVUg5TXV5UXpxV2w0bS1lTFdvY0xjdW5KeWM4b3JhQ0p5NVcxSGlTQWNvaUdHdEdPSlY4Z0s1QVU5eW0wcG8yanhUT1JGbnZoLVVRb0d4TzJYQ3Z2emkyMGJ6QldEbm9Felg1SEd0TnZOX3JlZw?oc=5",
-    "summary": "",
-    "source": "The Daily Tribunal",
-    "section": "tommy",
-    "tier": "main",
-    "image": "",
-    "published": "2026-12-31T07:42:46+00:00",
-    "age_hours": 1.0,
-    "score": 2,
-    "rank": 2
-   },
-   {
     "title": "Tommy Robinson protest among Oxford's biggest breaking news incidents in 2026",
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVWg1UHdSdHMyOXdoSHlMTlZWYlRYb2hMNUtKZDVNcDVzcFRINURkaFhCeXFDempOSkRlbHRHMjdEdDFLQWdxWl9MSHNBekhoTlotZV9WNDJ6TjhNTXk3TWFZSEcydjFJMGhsYktnQ0NhMG9iYkJ3UjRNa1lxVWh4NEcwZ0pyTDd0NWpac2lLNzRqd0xrYmJ6M2d1OGxLZU5Q?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeThiRjgwc3J5amVxODhMSHpKX3pvM25qcURtcEZ6OUpDWXIxSFlydEppS2FkTy1MeVc5RENDSWpSYURmbUZFMjl5T2E2Vk5CS3JzOUtoT3hndExXOXA3ck1uSVNLX1VpTkpvUUtMRVdYeGZkRGdvR0h0WHZfclhaSU12akhMOFNUWUl4LU5uWWpVYzRCYUt3?oc=5",
     "summary": "",
-    "source": "This Is Oxfordshire",
+    "source": "Oxford Mail",
     "section": "tommy",
     "tier": "main",
     "image": "",
     "published": "2026-12-31T05:00:00+00:00",
-    "age_hours": 3.7,
+    "age_hours": 4.7,
     "score": 2,
     "rank": 2
    },
@@ -1097,7 +1071,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-31T00:54:48+00:00",
-    "age_hours": 7.8,
+    "age_hours": 8.8,
     "score": 6,
     "rank": 6
    },
@@ -1110,7 +1084,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-31T00:01:00+00:00",
-    "age_hours": 8.7,
+    "age_hours": 9.6,
     "score": 2,
     "rank": 2
    },
@@ -1123,7 +1097,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-30T21:05:14+00:00",
-    "age_hours": 11.6,
+    "age_hours": 12.6,
     "score": 2,
     "rank": 2
    },
@@ -1136,7 +1110,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-30T17:51:00+00:00",
-    "age_hours": 14.9,
+    "age_hours": 15.8,
     "score": 2,
     "rank": 2
    },
@@ -1149,7 +1123,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-30T10:25:17+00:00",
-    "age_hours": 22.3,
+    "age_hours": 23.2,
     "score": 2,
     "rank": 2
    },
@@ -1162,7 +1136,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-30T08:00:00+00:00",
-    "age_hours": 24.7,
+    "age_hours": 25.7,
     "score": 2,
     "rank": 2
    },
@@ -1175,7 +1149,33 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-30T08:00:00+00:00",
-    "age_hours": 24.7,
+    "age_hours": 25.7,
+    "score": 2,
+    "rank": 2
+   },
+   {
+    "title": "Mum of murdered Scottish schoolboy slams rise in sex beasts 'hiding' behind false identities",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRW9tY052UkZIUEpyR1hQUTE5dlBHWkVzUjdMcnBzR2xTS3BRREoxMmFEcTVmeFBNbTlFOUZBSTZMUE02U19jczhiaGNKT29BeG1pUl9tWXl0R1pDSENrTkMtSWdMbm5KSnhuc0RMX3p5bk50Yzd0MjZ3OVVtSFVJUTJacEcxdHVOaGFZX3RwVEtmNVFwOGfSAZsBQVVfeXFMTWs3RFllVzNLSXEyeFRKc2FjeE1MRndBem1uc0VZQmRNVXdLZ0NjOUp4RGhZM0xrcFgyekxjcjRJVm9Mdll4RHh1SW8tc3Brc0ZyQ3J2b2NDek5GaUhZVGJjR094ZUQ1Tm8tbWhtZEkzSVpzMW9jMmROZExqZUR4dWJkRm9Kcmo0SHd5bzNfYU9RM0U0dEZ0c19NSjg?oc=5",
+    "summary": "",
+    "source": "Daily Record",
+    "section": "tommy",
+    "tier": "main",
+    "image": "",
+    "published": "2026-12-30T04:39:08+00:00",
+    "age_hours": 29.0,
+    "score": 2,
+    "rank": 2
+   },
+   {
+    "title": "Tommy Robinson found guilty of harassing two journalists",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOM0NFYktJU1otQWNEVUVGS3pJVTdPYlBjYjlOTGtoQ01aNkxFUW03NGFnVi1sUWIzX0Y5d1U4RzJETWtBVmRPSXNNb1RIemVSei1aeDhCODZXZ1k4N3JGMnMyaHd0clJ5T3Z4SDY0VDB2d2cxYV9qY0ZQa1lld1FfenZadzNOR193OXNXMkdoTkdOZFhiUGV3?oc=5",
+    "summary": "",
+    "source": "Herald.Wales",
+    "section": "tommy",
+    "tier": "main",
+    "image": "",
+    "published": "2026-12-29T21:38:32+00:00",
+    "age_hours": 36.0,
     "score": 2,
     "rank": 2
    },
@@ -1188,7 +1188,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-29T06:56:14+00:00",
-    "age_hours": 49.8,
+    "age_hours": 50.7,
     "score": 3,
     "rank": 3
    },
@@ -1201,7 +1201,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-28T09:34:56+00:00",
-    "age_hours": 71.1,
+    "age_hours": 72.1,
     "score": 5,
     "rank": 5
    },
@@ -1214,7 +1214,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-28T00:33:56+00:00",
-    "age_hours": 80.2,
+    "age_hours": 81.1,
     "score": 5,
     "rank": 5
    },
@@ -1227,12 +1227,51 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-25T05:06:54+00:00",
-    "age_hours": 147.6,
+    "age_hours": 148.5,
     "score": 5,
     "rank": 5
    }
   ],
   "wars": [
+   {
+    "title": "Oil prices spike after reports Trump considering new strikes on Iran",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRlVBTDZfUmlRdjZoNk1KajYzYURlTE55NUdpc0pSWUhTb0VBZnRRN0NiU0JJTGhKUnloNlBPeVF6N0p1X2RCb0hxdy1FcDRlWGt5Nkc1QjF0Z0VQc2RhNV9pUEpieXAzWThySkVNOS1pZ0tCdW9mZWhfMm1OemxoWG9IaTdHTkFldGMycmk4V3F5WUhPU0RYYjdyd2oxSWlZYzVHVU9BMWRneWo3NjY1OE93UdIBuAFBVV95cUxPeW1qOHdQVGtrQjZwbGZMd2dEYm1GRGl1V292OTdRbzZsWmI5SnJGUHBTV0FacmtHdGRxeGNudTFydWtkOGpsT1dud2ZwNUFOR20wdnp3U1pIQ09KOTI5VFNNMklKMXRIaDlXd3lFWmNiR0JpbG8tSUxpR0xvNHRFVUNOdGVIRG5EQkdGb0I5Vlc5ektNUzFhVFJuNlp4RFc5OVgwMXZheHkxR3dlMVRQS3pla2RkNXBk?oc=5",
+    "summary": "",
+    "source": "Al Jazeera",
+    "section": "wars",
+    "tier": "main",
+    "image": "",
+    "published": "2026-12-31T08:58:38+00:00",
+    "age_hours": 0.7,
+    "score": 6,
+    "rank": 6
+   },
+   {
+    "title": "Araghchi says Iran ready for war as Trump weighs renewed strikes",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRjdHdWxmOVZUcHdkOFM4cWRTRkdMblBpaUVMUGgyZVV2LURtVENPQWU0Rjg3dk51R1RGcTh0MThvM1NmTGhCa0VtN1dKMG8xdHRiWVZ5SV9zNzhUQld4U2ZjdGpGaVhDQjY2dFdnTENxY3RVQ0UzQTQ0V0hpazR0Q08wa3JsdGI4aVc4UDNOdVEteXA1SjZ5Vi1FYzg0VWJCSENGajdJOTI2QXRrekNtYUt2OTJCWms4WEE?oc=5",
+    "summary": "",
+    "source": "Rudaw",
+    "section": "wars",
+    "tier": "main",
+    "image": "",
+    "published": "2026-12-31T08:55:57+00:00",
+    "age_hours": 0.7,
+    "score": 6,
+    "rank": 6
+   },
+   {
+    "title": "Oil prices jump on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBSRGg3TklYaXdsWU51U0lkMTlkTWlOdWNZejNsWVdpcExjWGgtMEFNY0tfRlJlcENTTm9CWWpndGZkNXFVVk9oeU1zNXpBbTVnRkJraHVZODhRYWFWZGZnSF9WdFRQc3ByZV9QVW1qUVY3REhL0gF6QVVfeXFMT0RrckJKcS1ycGE3eGx4NnpTeDVlSlVOSUY4czJIaFh1R0VxZVdINnFVS0FmcWt2UXBQalVXTG5LYkhTRFVzbUhuRm1hMEhrRlZuSEw0LXFfNmlfZzRxSS1xREdrbTVTbzZZeGFBNUo4bUd0SDJ3bS0zUWc?oc=5",
+    "summary": "",
+    "source": "CNBC",
+    "section": "wars",
+    "tier": "main",
+    "image": "",
+    "published": "2026-12-31T08:40:01+00:00",
+    "age_hours": 1.0,
+    "score": 6,
+    "rank": 6
+   },
    {
     "title": "US Bonds Drop as Oil Jumps on Report Trump May Strike Iran Again",
     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZHpJMmZ5V3JwSURPb3EzaEhYa0xsck0xeE5IbUdlTUJ4eUgyZEZQTmVjeTh4YlZSU09pcUMyQVQwRm4yWGE5bHJDb3VsajBONF9lN2V0alRMaFBGbVlwS25zNm1MU2Jud0JQNU1GaXVHY2JiY09FS3NndnNTQnZZeWVxRE9VX29oTG9YWnkwMG1MOHcyWjMyd1B2X2h5THpKQ1dVZkQtZ05FRHVHYXByZ2tKazY0dw?oc=5",
@@ -1242,7 +1281,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-31T07:50:00+00:00",
-    "age_hours": 0.9,
+    "age_hours": 1.8,
     "score": 6,
     "rank": 6
    },
@@ -1255,7 +1294,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-31T07:00:00+00:00",
-    "age_hours": 1.7,
+    "age_hours": 2.7,
     "score": 6,
     "rank": 6
    },
@@ -1268,7 +1307,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-31T06:45:00+00:00",
-    "age_hours": 2.0,
+    "age_hours": 2.9,
     "score": 6,
     "rank": 6
    },
@@ -1281,20 +1320,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-31T05:42:59+00:00",
-    "age_hours": 3.0,
-    "score": 6,
-    "rank": 6
-   },
-   {
-    "title": "‘51 years’ of US-Iran tension: why Trump’s timeline has shifted",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWUlaa3Fuem9tYmFjVGpPdjdMeHpoSWwxbGV2NVYzOHJvS0FCV0xsdHF1Y0hhRjV6WnhaelZNV05LaWpMcjN4VGJtUE5fTWllV3VROXlXVERZcmpXdTY3TXFzQ1N5cDl3TDNyUEhtZk9pZEpfZEN4bFVzVF9VQktZSVF3c28?oc=5",
-    "summary": "",
-    "source": "The Guardian",
-    "section": "wars",
-    "tier": "main",
-    "image": "",
-    "published": "2026-12-31T05:02:00+00:00",
-    "age_hours": 3.7,
+    "age_hours": 3.9,
     "score": 6,
     "rank": 6
    },
@@ -1307,35 +1333,9 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-31T04:31:36+00:00",
-    "age_hours": 4.2,
+    "age_hours": 5.1,
     "score": 7,
     "rank": 7
-   },
-   {
-    "title": "Trump meets with national security team to weigh fresh strikes on Iran",
-    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE42elpQOWlHY0UtY1hIMVhhRUtDdTZOS28tZVFlT0NFeHBSdUUxZW5ZSkdmZ25IUmZPWERDcklQS1dLNjZjek44cm9RRTdMZ0lmdGR6c3RmRUJNblpOVWlWQ29WYUFob0hPbW1JdE04QVVPUXhXVl9HaEZOTVhrWnc?oc=5",
-    "summary": "",
-    "source": "Axios",
-    "section": "wars",
-    "tier": "main",
-    "image": "",
-    "published": "2026-12-31T03:38:21+00:00",
-    "age_hours": 5.1,
-    "score": 6,
-    "rank": 6
-   },
-   {
-    "title": "Trump Weighs New Round of Major Strikes Against Iran",
-    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5manBFTmdFQXo4V1h0Q3IzZF9rVmZ6TUVIZTl3MDgyV0lsWnFWS0dHRC1RVHBxT196MjVRXzc2NGR3N0pISFFKSGhfRzJoWHJKaWpfV3F5blV2X0tBTndMQ2xKa0tQS3d1THRDWnUyTVFsbmptMVNSeEt3?oc=5",
-    "summary": "",
-    "source": "The New York Times",
-    "section": "wars",
-    "tier": "main",
-    "image": "",
-    "published": "2026-12-31T03:13:00+00:00",
-    "age_hours": 5.5,
-    "score": 6,
-    "rank": 6
    },
    {
     "title": "Trump says he has a 'strong feeling' Putin wants to end war as Russia and Ukraine swap prisoners",
@@ -1346,7 +1346,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-30T22:07:38+00:00",
-    "age_hours": 10.6,
+    "age_hours": 11.5,
     "score": 7,
     "rank": 7
    },
@@ -1359,7 +1359,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-30T21:28:16+00:00",
-    "age_hours": 11.3,
+    "age_hours": 12.2,
     "score": 7,
     "rank": 7
    },
@@ -1372,7 +1372,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-30T19:36:00+00:00",
-    "age_hours": 13.1,
+    "age_hours": 14.1,
     "score": 7,
     "rank": 7
    },
@@ -1385,7 +1385,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-30T18:55:12+00:00",
-    "age_hours": 13.8,
+    "age_hours": 14.7,
     "score": 7,
     "rank": 7
    },
@@ -1398,7 +1398,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-30T15:16:00+00:00",
-    "age_hours": 17.5,
+    "age_hours": 18.4,
     "score": 7,
     "rank": 7
    },
@@ -1411,14 +1411,40 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-30T14:21:59+00:00",
-    "age_hours": 18.4,
+    "age_hours": 19.3,
     "score": 7,
     "rank": 7
    }
   ],
   "also": [
    {
-    "title": "Exhausted Cubans want lives to improve but question whether US strikes will help",
+    "title": "Dozens feared dead after avalanche buries Kashmir village",
+    "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+    "summary": "Rescue teams are trying to reach the area and the death toll has not yet been confirmed.",
+    "source": "BBC News",
+    "section": "world",
+    "tier": "facts",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c89f/live/504ecea0-04f4-11f2-b114-f7f97bf34b2c.jpg",
+    "published": "2026-12-31T09:34:08+00:00",
+    "age_hours": 0.1,
+    "score": 0,
+    "rank": 3
+   },
+   {
+    "title": "Reform says it would sell Channel 4 to help fund stripped back BBC",
+    "link": "https://www.bbc.co.uk/news/articles/cm788e8ppjjxo?at_medium=RSS&at_campaign=rss",
+    "summary": "Nigel Farage's party wants to abolish the licence fee and stop government plans to charge every household an annual £150.",
+    "source": "BBC News",
+    "section": "uk",
+    "tier": "facts",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ea1e/live/304cac60-0451-11f2-b858-7d969661e661.jpg",
+    "published": "2026-12-31T08:54:54+00:00",
+    "age_hours": 0.7,
+    "score": 4,
+    "rank": 7
+   },
+   {
+    "title": "Cubans tell BBC in Havana they want want lives to improve but question whether US strikes will help",
     "link": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
     "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
     "source": "BBC News",
@@ -1426,7 +1452,7 @@
     "tier": "facts",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d5da/live/3dc6fd60-04f0-11f2-b114-f7f97bf34b2c.jpg",
     "published": "2026-12-31T08:35:33+00:00",
-    "age_hours": 0.1,
+    "age_hours": 1.1,
     "score": 0,
     "rank": 3
    },
@@ -1439,7 +1465,7 @@
     "tier": "facts",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7572/live/28a70310-0452-11f2-b858-7d969661e661.jpg",
     "published": "2026-12-31T08:27:19+00:00",
-    "age_hours": 0.3,
+    "age_hours": 1.2,
     "score": 0,
     "rank": 3
    },
@@ -1452,9 +1478,35 @@
     "tier": "facts",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/99bf/live/746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg",
     "published": "2026-12-31T07:20:23+00:00",
-    "age_hours": 1.4,
+    "age_hours": 2.3,
     "score": 4,
     "rank": 7
+   },
+   {
+    "title": "Former Liberia vice-president ordered back to prison over drug charges",
+    "link": "https://www.bbc.co.uk/news/articles/crpddzjznj4yo?at_medium=RSS&at_campaign=rss",
+    "summary": "Liberia has intensified its crackdown on cocaine trafficking following major drug seizures in 2026",
+    "source": "BBC News",
+    "section": "world",
+    "tier": "facts",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4c91/live/811c7d20-04e0-11f2-8a76-153b45d63ab9.png",
+    "published": "2026-12-31T06:48:52+00:00",
+    "age_hours": 2.9,
+    "score": 0,
+    "rank": 3
+   },
+   {
+    "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+    "link": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+    "summary": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
+    "source": "BBC News",
+    "section": "world",
+    "tier": "facts",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fa00/live/deace920-04cc-11f2-9537-e3c511590280.jpg",
+    "published": "2026-12-31T06:32:41+00:00",
+    "age_hours": 3.1,
+    "score": 0,
+    "rank": 2
    },
    {
     "title": "Iran media broadcasts video that depicts Trump's assassination",
@@ -1465,61 +1517,9 @@
     "tier": "facts",
     "image": "https://e3.365dm.com/26/12/1920x1080/skynews-president-donald-trump_7431809.jpg?20261213043851",
     "published": "2026-12-31T04:41:00+00:00",
-    "age_hours": 4.0,
+    "age_hours": 5.0,
     "score": 4,
     "rank": 6
-   },
-   {
-    "title": "Microsoft boss reveals his 15 AI predictions for next year",
-    "link": "https://news.sky.com/story/critical-infrastructure-will-be-attacked-in-2027-microsoft-ai-exec-warns-13628808",
-    "summary": "Artificial intelligence will cause a \"major loss of control incident\" next year, Microsoft's AI chief has warned - and has described the rapid development in the technology as \"the greatest challenge our species has ever faced\".",
-    "source": "Sky News",
-    "section": "world",
-    "tier": "facts",
-    "image": "https://e3.365dm.com/24/01/1920x1080/skynews-hacker-cyberattack_6439404.jpg?20240131153309",
-    "published": "2026-12-31T03:14:00+00:00",
-    "age_hours": 5.5,
-    "score": 0,
-    "rank": 2
-   },
-   {
-    "title": "California's Rose Parade postponed for first time ever over relentless storm",
-    "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-    "summary": "It is the first time the popular New Year's Day parade with flower-covered floats has been halted due to weather in its 137-year history.",
-    "source": "BBC News",
-    "section": "world",
-    "tier": "facts",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1434/live/41ffaa00-046c-11f2-bf77-69cfcc2b6d8b.jpg",
-    "published": "2026-12-31T02:19:56+00:00",
-    "age_hours": 6.4,
-    "score": 2,
-    "rank": 4
-   },
-   {
-    "title": "New Year ceasefire between Russia and Ukraine takes effect",
-    "link": "https://news.sky.com/story/new-year-ceasefire-between-russia-and-ukraine-takes-effect-after-two-sides-exchange-prisoners-of-war-13628815",
-    "summary": "A planned New Year ceasefire between Russia and Ukraine has come into effect - after the two countries exchanged prisoners of war this week.",
-    "source": "Sky News",
-    "section": "world",
-    "tier": "facts",
-    "image": "https://e3.365dm.com/26/12/1920x1080/skynews-ukraine-russia_7444896.jpg?20261231033743",
-    "published": "2026-12-31T02:02:00+00:00",
-    "age_hours": 6.7,
-    "score": 1,
-    "rank": 3
-   },
-   {
-    "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
-    "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
-    "summary": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
-    "source": "BBC News",
-    "section": "world",
-    "tier": "facts",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7815/live/30af5240-04b3-11f2-af48-c1c84cdebe09.jpg",
-    "published": "2026-12-31T01:52:39+00:00",
-    "age_hours": 6.9,
-    "score": 0,
-    "rank": 2
    }
   ]
  },
@@ -1527,32 +1527,32 @@
   {
    "text": "@ Schoenlaw facebook.com/share/r/1JN5kSQg1 z/?mibextid=wwXIfr Reposted Schoenlaw facebook.com/share/r/1JN5kSQg1 z/?mibextid=wwXIfr",
    "link": "https://www.trumpstruth.org/statuses/44129",
-   "age_hours": 5.8
+   "age_hours": 6.8
   },
   {
    "text": "I just spoke to President Vladimir Putin concerning the War with Russia and Ukraine. He has just released 1,000 prisoners, and will additionally be doing a prisoner swap of 1,404 prisoners, 702 on each side. I am happy to report that this will all be done,…",
    "link": "https://www.trumpstruth.org/statuses/44126",
-   "age_hours": 18.9
+   "age_hours": 19.8
   },
   {
    "text": "Iran is desperate to make a Deal, which will be legendary for the United States and, indeed, the World, but they’re holding out based on the Democrats’ constantly threatening the Republican Party with all forms of retribution and scorn. This tremendous sign…",
    "link": "https://www.trumpstruth.org/statuses/44117",
-   "age_hours": 42.3
+   "age_hours": 43.2
   },
   {
    "text": "The final 1,400 Prisoners of War covered by the Agreement my Team negotiated in Abu Dhabi between Russia and Ukraine (700 from each side) will be exchanged and released in Belarus on December 30th and 31st, and are expected to be HOME in time for the New…",
    "link": "https://www.trumpstruth.org/statuses/44116",
-   "age_hours": 42.4
+   "age_hours": 43.3
   },
   {
    "text": "The attack on Cuba was very popular within the United States, especially among the Hispanic Community. Emmanuel Macron, soon to be the former President of France, which has absolutely nothing to do with Cuba, and never will, was against the strike. Why would…",
    "link": "https://www.trumpstruth.org/statuses/44111",
-   "age_hours": 62.3
+   "age_hours": 63.3
   },
   {
    "text": "Press Conference at Mar-a-Lago, on CUBA, at 9:30! Thank you! President DJT",
    "link": "https://www.trumpstruth.org/statuses/44109",
-   "age_hours": 67.2
+   "age_hours": 68.2
   }
  ],
  "live": {
