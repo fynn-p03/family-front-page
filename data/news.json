@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T02:40:57.634825+00:00",
+ "updated": "2027-01-01T03:43:51.495231+00:00",
  "sections": {
   "uk": [
    {
@@ -11,9 +11,9 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/69054921/origin.png",
     "published": "2027-01-01T00:01:04+00:00",
-    "age_hours": 2.7,
+    "age_hours": 3.7,
     "score": 10,
-    "rank": 13
+    "rank": 12
    },
    {
     "title": "Nigel Farage plans to sell off Channel 4 to fund BBC in bid to scrap TV licence if he becomes Prime Minister",
@@ -24,7 +24,7 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/69052380/origin.jpg",
     "published": "2026-12-31T08:15:08+00:00",
-    "age_hours": 18.4,
+    "age_hours": 19.5,
     "score": 10,
     "rank": 10
    },
@@ -37,20 +37,7 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/69052669/origin.png",
     "published": "2027-01-01T00:01:04+00:00",
-    "age_hours": 2.7,
-    "score": 6,
-    "rank": 9
-   },
-   {
-    "title": "Donald Trump undermined by CIA as agency REJECTS President's justification for Cuba missile strikes",
-    "link": "https://www.gbnews.com/news/us/donald-trump-cuba-bombing-cia-report-leaked",
-    "summary": "Donald Trump’s claims about Cuba’s drone and missile programme, his justification for launching airstrikes on Havana, have been undermined by a leaked CIA report. Top spooks concluded the Caribbean communist regime’s drones were incapable of reaching the…",
-    "source": "GB News",
-    "section": "uk",
-    "tier": "main",
-    "image": "https://assets.rbl.ms/69055056/origin.png",
-    "published": "2026-12-31T19:46:24+00:00",
-    "age_hours": 6.9,
+    "age_hours": 3.7,
     "score": 6,
     "rank": 8
    },
@@ -63,9 +50,22 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/65324499/origin.jpg",
     "published": "2026-12-31T13:07:41+00:00",
-    "age_hours": 13.6,
+    "age_hours": 14.6,
     "score": 7,
     "rank": 8
+   },
+   {
+    "title": "Donald Trump undermined by CIA as agency REJECTS President's justification for Cuba missile strikes",
+    "link": "https://www.gbnews.com/news/us/donald-trump-cuba-bombing-cia-report-leaked",
+    "summary": "Donald Trump’s claims about Cuba’s drone and missile programme, his justification for launching airstrikes on Havana, have been undermined by a leaked CIA report. Top spooks concluded the Caribbean communist regime’s drones were incapable of reaching the…",
+    "source": "GB News",
+    "section": "uk",
+    "tier": "main",
+    "image": "https://assets.rbl.ms/69055056/origin.png",
+    "published": "2026-12-31T19:46:24+00:00",
+    "age_hours": 8.0,
+    "score": 6,
+    "rank": 7
    },
    {
     "title": "Madeleine McCann suspect convinces court he has 'amnesia' ahead of potential 'abduction and murder trial'",
@@ -76,7 +76,7 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/69052691/origin.png",
     "published": "2026-12-31T11:57:22+00:00",
-    "age_hours": 14.7,
+    "age_hours": 15.8,
     "score": 5,
     "rank": 6
    },
@@ -89,7 +89,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-30T09:14:00+00:00",
-    "age_hours": 41.4,
+    "age_hours": 42.5,
     "score": 8,
     "rank": 6
    },
@@ -102,20 +102,7 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/69056056/origin.jpg",
     "published": "2027-01-01T01:42:45+00:00",
-    "age_hours": 1.0,
-    "score": 2,
-    "rank": 5
-   },
-   {
-    "title": "Kemi Badenoch shares New Year's resolution and reveals why she's 'optimistic about Britain'",
-    "link": "https://www.gbnews.com/politics/kemi-badenoch-new-years-message",
-    "summary": "Kemi Badenoch has shared her New Year's resolution and revealed why she is still optimistic about Britain's future in a message to the nation. The Tory leader, who goes into 2027 with the Conservatives second in the opinion polls, recorded her message in a…",
-    "source": "GB News",
-    "section": "uk",
-    "tier": "main",
-    "image": "https://assets.rbl.ms/69054451/origin.png",
-    "published": "2027-01-01T00:01:04+00:00",
-    "age_hours": 2.7,
+    "age_hours": 2.0,
     "score": 2,
     "rank": 5
    },
@@ -128,7 +115,7 @@
     "tier": "main",
     "image": "https://www.gbnews.com/media-library/image.png?id=69054861&width=980",
     "published": "2026-12-31T16:29:59+00:00",
-    "age_hours": 10.2,
+    "age_hours": 11.2,
     "score": 4,
     "rank": 5
    },
@@ -141,7 +128,7 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/69054353/origin.jpg",
     "published": "2026-12-31T14:44:13+00:00",
-    "age_hours": 11.9,
+    "age_hours": 13.0,
     "score": 4,
     "rank": 5
    },
@@ -154,9 +141,22 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-30T10:00:00+00:00",
-    "age_hours": 40.7,
+    "age_hours": 41.7,
     "score": 7,
     "rank": 5
+   },
+   {
+    "title": "Kemi Badenoch shares New Year's resolution and reveals why she's 'optimistic about Britain'",
+    "link": "https://www.gbnews.com/politics/kemi-badenoch-new-years-message",
+    "summary": "Kemi Badenoch has shared her New Year's resolution and revealed why she is still optimistic about Britain's future in a message to the nation. The Tory leader, who goes into 2027 with the Conservatives second in the opinion polls, recorded her message in a…",
+    "source": "GB News",
+    "section": "uk",
+    "tier": "main",
+    "image": "https://assets.rbl.ms/69054451/origin.png",
+    "published": "2027-01-01T00:01:04+00:00",
+    "age_hours": 3.7,
+    "score": 2,
+    "rank": 4
    },
    {
     "title": "Conservationists hail wildcats breeding in English countryside for first time since 19th century",
@@ -167,7 +167,7 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/69055999/origin.jpg",
     "published": "2026-12-31T23:31:58+00:00",
-    "age_hours": 3.1,
+    "age_hours": 4.2,
     "score": 2,
     "rank": 4
    },
@@ -180,12 +180,25 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-30T22:00:00+00:00",
-    "age_hours": 28.7,
+    "age_hours": 29.7,
     "score": 6,
     "rank": 4
    }
   ],
   "us": [
+   {
+    "title": "Justice John Roberts warns against threats to judges after attacks from Trump and Democrats",
+    "link": "https://nypost.com/2026/12/31/us-news/justice-john-roberts-warns-against-threats-to-judges-after-attacks-from-trump-and-democrats/",
+    "summary": "\"Even the most passionate belief in a given policy or result does not justify intimidation clothed in verbal threats,\" Roberts, 71, wrote in his annual report on the federal judiciary.",
+    "source": "NY Post",
+    "section": "us",
+    "tier": "main",
+    "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F153415384.jpg?quality%3D90%26strip%3Dall",
+    "published": "2026-12-31T22:27:13-05:00",
+    "age_hours": 0.3,
+    "score": 7,
+    "rank": 10
+   },
    {
     "title": "California Gov Gavin Newsom opts state into Trump's federal scholarship tax credit program",
     "link": "https://www.foxnews.com/politics/california-gov-gavin-newsom-opts-state-trump-federal-scholarship-tax-credit-program",
@@ -195,20 +208,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/08/1200/675/newsom-tired.png?ve=1&tl=1",
     "published": "2026-12-31T20:50:40-05:00",
-    "age_hours": 0.8,
-    "score": 7,
-    "rank": 10
-   },
-   {
-    "title": "Trump turns sights on Cuba's communist allies in America, invoking decades-old Cold War law",
-    "link": "https://www.foxnews.com/politics/trump-turns-sights-cuba-communist-allies-america-invoking-decades-old-cold-war-law",
-    "summary": "President Donald Trump directed the Justice Department to investigate suspected allies of Havana under the Cold War-era Communist Control Act of 1954.",
-    "source": "Fox News",
-    "section": "us",
-    "tier": "main",
-    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/trump-cuba-presser.jpg?ve=1&tl=1",
-    "published": "2026-12-31T19:28:50-05:00",
-    "age_hours": 2.2,
+    "age_hours": 1.9,
     "score": 7,
     "rank": 10
    },
@@ -219,10 +219,23 @@
     "source": "NY Post",
     "section": "us",
     "tier": "main",
-    "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F153384599.jpg?quality%3D90%26strip%3Dall",
+    "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Ftrump-dc-golf-course-gets-ok.jpg?quality%3D90%26strip%3Dall%261798754601",
     "published": "2026-12-31T21:24:44-05:00",
-    "age_hours": 0.3,
+    "age_hours": 1.3,
     "score": 6,
+    "rank": 9
+   },
+   {
+    "title": "Trump turns sights on Cuba's communist allies in America, invoking decades-old Cold War law",
+    "link": "https://www.foxnews.com/politics/trump-turns-sights-cuba-communist-allies-america-invoking-decades-old-cold-war-law",
+    "summary": "President Donald Trump directed the Justice Department to investigate suspected allies of Havana under the Cold War-era Communist Control Act of 1954.",
+    "source": "Fox News",
+    "section": "us",
+    "tier": "main",
+    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/trump-cuba-presser.jpg?ve=1&tl=1",
+    "published": "2026-12-31T19:28:50-05:00",
+    "age_hours": 3.3,
+    "score": 7,
     "rank": 9
    },
    {
@@ -234,9 +247,9 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/01/931/523/donald-trump-mar-a-lago-news-conference-2026-fox-news.jpg?ve=1&tl=1",
     "published": "2026-12-31T19:22:20-05:00",
-    "age_hours": 2.3,
+    "age_hours": 3.4,
     "score": 6,
-    "rank": 9
+    "rank": 8
    },
    {
     "title": "Trump signs sweeping aviation safety reforms after DC midair crash killed 67, exposed failures",
@@ -247,7 +260,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/dc-plane-crash-potomac-river-us-capitol.png?ve=1&tl=1",
     "published": "2026-12-31T18:20:55-05:00",
-    "age_hours": 3.3,
+    "age_hours": 4.4,
     "score": 6,
     "rank": 8
    },
@@ -260,7 +273,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-31T21:30:00+00:00",
-    "age_hours": 5.2,
+    "age_hours": 6.2,
     "score": 6,
     "rank": 8
    },
@@ -273,7 +286,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/lee-zeldin-pic.jpg?ve=1&tl=1",
     "published": "2026-12-31T16:28:10-05:00",
-    "age_hours": 5.2,
+    "age_hours": 6.3,
     "score": 6,
     "rank": 8
    },
@@ -286,20 +299,7 @@
     "tier": "main",
     "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Flee-zeldin-un-comp.jpg?quality%3D90%26strip%3Dall",
     "published": "2026-12-31T16:22:46-05:00",
-    "age_hours": 5.3,
-    "score": 6,
-    "rank": 8
-   },
-   {
-    "title": "Trump officially ends bank transfers to Somalia over fraud concerns: ‘Turning off the hose’",
-    "link": "https://nypost.com/2026/12/31/us-news/trump-officially-ends-bank-transfers-to-somalia-over-fraud-concerns-turning-off-the-hose/",
-    "summary": "Trump argued that theft of the public purse by Somali migrants could benefit Islamic terror groups, including Al Qaeda-affiliated al-Shabaab.",
-    "source": "NY Post",
-    "section": "us",
-    "tier": "main",
-    "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fnewspress-collage-jg56qdcm9-1798742408407.jpg?quality%3D90%26strip%3Dall%261798724421",
-    "published": "2026-12-31T14:10:06-05:00",
-    "age_hours": 7.5,
+    "age_hours": 6.4,
     "score": 6,
     "rank": 8
    },
@@ -312,7 +312,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-30T20:14:00+00:00",
-    "age_hours": 30.4,
+    "age_hours": 31.5,
     "score": 10,
     "rank": 8
    },
@@ -325,7 +325,7 @@
     "tier": "main",
     "image": "https://dw-wp-production.imgix.net/2025/05/Lee-Zeldin.jpg",
     "published": "2026-12-31T16:53:20+00:00",
-    "age_hours": 9.8,
+    "age_hours": 10.8,
     "score": 6,
     "rank": 7
    },
@@ -338,7 +338,7 @@
     "tier": "main",
     "image": "https://dw-wp-production.imgix.net/2021/12/E5A36BE6-230F-4D04-BF30-F7FF99CDBFED-scaled-e1639166467112.jpeg",
     "published": "2026-12-31T14:00:47+00:00",
-    "age_hours": 12.7,
+    "age_hours": 13.7,
     "score": 6,
     "rank": 7
    },
@@ -351,7 +351,7 @@
     "tier": "main",
     "image": "https://dw-wp-production.imgix.net/2026/03/GettyImages-545012993.jpg",
     "published": "2026-12-31T12:30:27+00:00",
-    "age_hours": 14.2,
+    "age_hours": 15.2,
     "score": 6,
     "rank": 7
    },
@@ -364,7 +364,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-31T09:52:00+00:00",
-    "age_hours": 16.8,
+    "age_hours": 17.9,
     "score": 6,
     "rank": 6
    }
@@ -379,9 +379,9 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/02/931/523/donald-trump-ali-khamenei-1.jpg?ve=1&tl=1",
     "published": "2026-12-31T19:13:50-05:00",
-    "age_hours": 2.5,
+    "age_hours": 3.5,
     "score": 6,
-    "rank": 9
+    "rank": 8
    },
    {
     "title": "Iran declares it's 'ready for war' as Trump reportedly weighs renewed military strikes",
@@ -392,7 +392,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/09/1200/675/iran-tehran-rally.jpg?ve=1&tl=1",
     "published": "2026-12-31T11:00:50-05:00",
-    "age_hours": 10.7,
+    "age_hours": 11.7,
     "score": 6,
     "rank": 7
    },
@@ -405,7 +405,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/1200/675/pope-leo-plane-lima.jpg?ve=1&tl=1",
     "published": "2026-12-30T16:33:28-05:00",
-    "age_hours": 29.1,
+    "age_hours": 30.2,
     "score": 9,
     "rank": 7
    },
@@ -418,7 +418,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/havana-cuba-flag.jpg?ve=1&tl=1",
     "published": "2026-12-31T05:03:00-05:00",
-    "age_hours": 16.6,
+    "age_hours": 17.7,
     "score": 6,
     "rank": 6
    },
@@ -431,7 +431,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/cuba-miguel-diaz-canel-havana.jpg?ve=1&tl=1",
     "published": "2026-12-31T16:30:52-05:00",
-    "age_hours": 5.2,
+    "age_hours": 6.2,
     "score": 2,
     "rank": 4
    },
@@ -444,20 +444,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/07/931/523/dublin-pro-palestinian-presser.jpg?ve=1&tl=1",
     "published": "2026-12-31T09:36:57-05:00",
-    "age_hours": 12.1,
-    "score": 3,
-    "rank": 4
-   },
-   {
-    "title": "Peacekeeping mission ends on New Year’s Eve with terrorists still armed half a century later",
-    "link": "https://www.foxnews.com/world/peacekeeping-mission-ends-new-years-eve-terrorists-still-armed-half-century-later",
-    "summary": "Israel's military opposes any United Nations successor force in southern Lebanon, saying decades of international intervention failed to disarm Hezbollah.",
-    "source": "Fox News",
-    "section": "world",
-    "tier": "main",
-    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/08/1200/675/unifil-soldier-rubble.jpg?ve=1&tl=1",
-    "published": "2026-12-31T06:00:35-05:00",
-    "age_hours": 15.7,
+    "age_hours": 13.1,
     "score": 3,
     "rank": 4
    },
@@ -470,7 +457,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/marco-rubio-speaking-cuba-presser.jpg?ve=1&tl=1",
     "published": "2026-12-30T20:26:12-05:00",
-    "age_hours": 25.2,
+    "age_hours": 26.3,
     "score": 6,
     "rank": 4
    },
@@ -483,7 +470,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/08/931/523/df4be4f0-rubio-trump-august-2026.jpg?ve=1&tl=1",
     "published": "2026-12-30T18:45:09-05:00",
-    "age_hours": 26.9,
+    "age_hours": 28.0,
     "score": 6,
     "rank": 4
    },
@@ -496,7 +483,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/cuba-with-headphones.jpg?ve=1&tl=1",
     "published": "2026-12-30T17:21:33-05:00",
-    "age_hours": 28.3,
+    "age_hours": 29.4,
     "score": 6,
     "rank": 4
    },
@@ -509,7 +496,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/08/1200/675/kim-jong-un-sinuiju-greenhouse-farm.jpg?ve=1&tl=1",
     "published": "2026-12-30T11:04:25-05:00",
-    "age_hours": 34.6,
+    "age_hours": 35.7,
     "score": 6,
     "rank": 4
    },
@@ -522,7 +509,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/cuba-miguel-diaz-canel-havana.jpg?ve=1&tl=1",
     "published": "2026-12-30T06:00:38-05:00",
-    "age_hours": 39.7,
+    "age_hours": 40.7,
     "score": 6,
     "rank": 4
    },
@@ -535,8 +522,21 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/satan-2-missile-putin.jpg?ve=1&tl=1",
     "published": "2026-12-31T12:11:56-05:00",
-    "age_hours": 9.5,
+    "age_hours": 10.5,
     "score": 2,
+    "rank": 3
+   },
+   {
+    "title": "Peacekeeping mission ends on New Year’s Eve with terrorists still armed half a century later",
+    "link": "https://www.foxnews.com/world/peacekeeping-mission-ends-new-years-eve-terrorists-still-armed-half-century-later",
+    "summary": "Israel's military opposes any United Nations successor force in southern Lebanon, saying decades of international intervention failed to disarm Hezbollah.",
+    "source": "Fox News",
+    "section": "world",
+    "tier": "main",
+    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/08/1200/675/unifil-soldier-rubble.jpg?ve=1&tl=1",
+    "published": "2026-12-31T06:00:35-05:00",
+    "age_hours": 16.7,
+    "score": 3,
     "rank": 3
    },
    {
@@ -548,7 +548,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/bessent-phuket-airport-irgc-travelers-stranded.jpg?ve=1&tl=1",
     "published": "2026-12-31T01:25:10-05:00",
-    "age_hours": 20.3,
+    "age_hours": 21.3,
     "score": 2,
     "rank": 2
    }
@@ -563,7 +563,7 @@
     "tier": "main",
     "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273299_w_550_367_301_180.jpg?v=20261231164336",
     "published": "2026-12-31T16:43:00-05:00",
-    "age_hours": 5.0,
+    "age_hours": 6.0,
     "score": 7,
     "rank": 9
    },
@@ -576,9 +576,9 @@
     "tier": "main",
     "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273295_w_550_367_530_243.jpg?v=20261231164936",
     "published": "2026-12-31T13:52:00-05:00",
-    "age_hours": 7.8,
+    "age_hours": 8.9,
     "score": 7,
-    "rank": 9
+    "rank": 8
    },
    {
     "title": "Fate of 14 Chinese Christians unclear after pre-Christmas police sweep, watchdog warns",
@@ -589,22 +589,9 @@
     "tier": "main",
     "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273294_w_550_365_561_268.jpg?v=20261231112510",
     "published": "2026-12-31T11:24:00-05:00",
-    "age_hours": 10.3,
+    "age_hours": 11.3,
     "score": 7,
     "rank": 8
-   },
-   {
-    "title": "Cuba detains Christian communicator for crime 'against state security'",
-    "link": "https://www.christianpost.com/news/cuba-detains-christian-communicator-david-espinosa.html",
-    "summary": "Police authorities in Cuba went to the home of Christian communicator David Espinosa (also known as David Siloetano) Monday and took him into custody without offering any legal explanation.",
-    "source": "Christian Post",
-    "section": "faith",
-    "tier": "main",
-    "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273298_w_550_366_303_237.jpg?v=20261231142904",
-    "published": "2026-12-31T14:25:00-05:00",
-    "age_hours": 7.3,
-    "score": 5,
-    "rank": 7
    },
    {
     "title": "Pastor transforming closed Planned Parenthood into a church and outreach center: 'The redemption story'",
@@ -615,7 +602,7 @@
     "tier": "main",
     "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/30/273097_w_550_309_565_259.jpg?v=20261231120505",
     "published": "2026-12-31T12:04:00-05:00",
-    "age_hours": 9.6,
+    "age_hours": 10.7,
     "score": 6,
     "rank": 7
    },
@@ -628,7 +615,7 @@
     "tier": "main",
     "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273289_w_550_343_529_420.jpg?v=20261231090525",
     "published": "2026-12-31T09:02:00-05:00",
-    "age_hours": 12.6,
+    "age_hours": 13.7,
     "score": 6,
     "rank": 7
    },
@@ -641,7 +628,7 @@
     "tier": "main",
     "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273283_w_550_324_637_238.jpg?v=20261230141244",
     "published": "2026-12-30T13:53:06-05:00",
-    "age_hours": 31.8,
+    "age_hours": 32.8,
     "score": 9,
     "rank": 7
    },
@@ -654,8 +641,21 @@
     "tier": "main",
     "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/33/273300_w_550_332.jpg?v=20261231155410",
     "published": "2026-12-31T15:53:00-05:00",
-    "age_hours": 5.8,
+    "age_hours": 6.8,
     "score": 4,
+    "rank": 6
+   },
+   {
+    "title": "Cuba detains Christian communicator for crime 'against state security'",
+    "link": "https://www.christianpost.com/news/cuba-detains-christian-communicator-david-espinosa.html",
+    "summary": "Police authorities in Cuba went to the home of Christian communicator David Espinosa (also known as David Siloetano) Monday and took him into custody without offering any legal explanation.",
+    "source": "Christian Post",
+    "section": "faith",
+    "tier": "main",
+    "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273298_w_550_366_303_237.jpg?v=20261231142904",
+    "published": "2026-12-31T14:25:00-05:00",
+    "age_hours": 8.3,
+    "score": 5,
     "rank": 6
    },
    {
@@ -667,7 +667,7 @@
     "tier": "main",
     "image": "https://i.swncdn.com/media/950w/via/images/cms-admin/2026/10/22/61444/61444-cwh-image-thumbnail-1200-x-627-px-6_source_file.png",
     "published": "2026-12-31T10:26:00-05:00",
-    "age_hours": 11.2,
+    "age_hours": 12.3,
     "score": 4,
     "rank": 5
    },
@@ -680,7 +680,7 @@
     "tier": "main",
     "image": "https://media.swncdn.com/via/6629-ian-schneider-paykyb-8er8-unsplash.jpg",
     "published": "2026-12-31T01:05:00-05:00",
-    "age_hours": 20.6,
+    "age_hours": 21.6,
     "score": 5,
     "rank": 5
    },
@@ -729,233 +729,12 @@
     "tier": "main",
     "image": "https://i.swncdn.com/media/950w/via/17072-istockgetty-images-plusshironosov.jpg",
     "published": "2026-12-31T10:25:00-05:00",
-    "age_hours": 11.3,
+    "age_hours": 12.3,
     "score": 2,
     "rank": 3
    }
   ],
   "video": [
-   {
-    "title": "Nigel Farage unveils Reform UK's plans to SCRAP the BBC licence fee and sell off Channel 4",
-    "link": "https://www.youtube.com/watch?v=sTVzOXcvJ0M",
-    "summary": "Nigel Farage unveils Reform UK's proposals to abolish the BBC licence fee, slash the broadcaster's annual budget from £6 billion to £600 million and privatise Channel 4. Farage hits out at Andy Burnham's proposed £150 household charge, describing it as a…",
-    "source": "Reform UK",
-    "section": "video",
-    "tier": "main",
-    "image": "https://i4.ytimg.com/vi/sTVzOXcvJ0M/hqdefault.jpg",
-    "published": "2026-12-31T19:00:12+00:00",
-    "age_hours": 7.7,
-    "score": 10,
-    "rank": 10
-   },
-   {
-    "title": "I Tried to Enroll Little Joey at a Minnesota Daycare",
-    "link": "https://www.youtube.com/shorts/3bf7_1-_IXE",
-    "summary": "Become a channel member for $5/month and get exclusive access: https://www.youtube.com/channel/UC2Uioh1tYQkNuHLSBpzdfCg/join If you enjoyed please like and subscribe to see future videos! I will be responding to comments down below. https://x.com/nickshirleyy…",
-    "source": "Nick Shirley",
-    "section": "video",
-    "tier": "main",
-    "image": "https://i4.ytimg.com/vi/3bf7_1-_IXE/hqdefault.jpg",
-    "published": "2026-12-31T19:00:20+00:00",
-    "age_hours": 7.7,
-    "score": 2,
-    "rank": 2
-   },
-   {
-    "title": "Reform MP: Mass migration has “completely destroyed” the Britain I grew up inAlternative headlines",
-    "link": "https://www.youtube.com/watch?v=5UpBHTNK5fw",
-    "summary": "Reform UK's Treasury spokesman Robert Jenrick warns that Britain risks losing its culture, heritage and national identity unless radical action is taken on mass immigration. Jenrick sets out Reform UK's approach to deporting illegal migrants, tightening…",
-    "source": "Reform UK",
-    "section": "video",
-    "tier": "main",
-    "image": "https://i2.ytimg.com/vi/5UpBHTNK5fw/hqdefault.jpg",
-    "published": "2026-12-31T17:00:13+00:00",
-    "age_hours": 9.7,
-    "score": 9,
-    "rank": 9
-   },
-   {
-    "title": "He Showed Me a Gun Outside a Minnesota Daycare",
-    "link": "https://www.youtube.com/shorts/E06Y4Gxpksk",
-    "summary": "Become a channel member for $5/month and get exclusive access: https://www.youtube.com/channel/UC2Uioh1tYQkNuHLSBpzdfCg/join If you enjoyed please like and subscribe to see future videos! I will be responding to comments down below. https://x.com/nickshirleyy…",
-    "source": "Nick Shirley",
-    "section": "video",
-    "tier": "main",
-    "image": "https://i2.ytimg.com/vi/E06Y4Gxpksk/hqdefault.jpg",
-    "published": "2026-12-31T14:00:23+00:00",
-    "age_hours": 12.7,
-    "score": 2,
-    "rank": 2
-   },
-   {
-    "title": "2026 Year in Review",
-    "link": "https://www.youtube.com/watch?v=9a-pyUII-Xs",
-    "summary": "More accomplished in ONE YEAR than most presidents do in FOUR. Trade deals. Lower taxes. Safer streets. Historic victories. America is stronger, safer, wealthier, & greater than ever. In 2027, President Trump will continue leading America to NEW HEIGHTS. 🇺🇸",
-    "source": "The White House",
-    "section": "video",
-    "tier": "main",
-    "image": "https://i2.ytimg.com/vi/9a-pyUII-Xs/hqdefault.jpg",
-    "published": "2026-12-31T13:49:23+00:00",
-    "age_hours": 12.9,
-    "score": 9,
-    "rank": 9
-   },
-   {
-    "title": "Reform will SCRAP Burnham‘s BBC Tax.",
-    "link": "https://www.youtube.com/watch?v=N6TQVi3quys",
-    "summary": "Burnham is making everyone pay his extortionate £150 BBC tax. Reform will scrap it forever.",
-    "source": "Nigel Farage",
-    "section": "video",
-    "tier": "main",
-    "image": "https://i3.ytimg.com/vi/N6TQVi3quys/hqdefault.jpg",
-    "published": "2026-12-31T11:28:51+00:00",
-    "age_hours": 15.2,
-    "score": 3,
-    "rank": 3
-   },
-   {
-    "title": "What is a wagwan.",
-    "link": "https://www.youtube.com/shorts/ktfHwaS065g",
-    "summary": "",
-    "source": "Nigel Farage",
-    "section": "video",
-    "tier": "main",
-    "image": "https://i4.ytimg.com/vi/ktfHwaS065g/hqdefault.jpg",
-    "published": "2026-12-30T13:58:59+00:00",
-    "age_hours": 36.7,
-    "score": 2,
-    "rank": 2
-   },
-   {
-    "title": "Reform UK warning: British culture at risk unless millions of migrants leave",
-    "link": "https://www.youtube.com/watch?v=jKhlpd1PlGY",
-    "summary": "Reform UK's Zia Yusuf responds to Robert Jenrick's warning that British culture and values risk disappearing unless millions of migrants leave the country. Yusuf sets out Reform UK's plans to abolish indefinite leave to remain, revoke certain asylum grants…",
-    "source": "Reform UK",
-    "section": "video",
-    "tier": "main",
-    "image": "https://i3.ytimg.com/vi/jKhlpd1PlGY/hqdefault.jpg",
-    "published": "2026-12-30T11:02:38+00:00",
-    "age_hours": 39.6,
-    "score": 9,
-    "rank": 9
-   },
-   {
-    "title": "President Trump Participates in a Meeting with Leaders of the Shield of the Americas",
-    "link": "https://www.youtube.com/watch?v=RDIvw-VW6bM",
-    "summary": "Palm Beach, FL",
-    "source": "The White House",
-    "section": "video",
-    "tier": "main",
-    "image": "https://i3.ytimg.com/vi/RDIvw-VW6bM/hqdefault.jpg",
-    "published": "2026-12-30T01:46:23+00:00",
-    "age_hours": 48.9,
-    "score": 6,
-    "rank": 6
-   },
-   {
-    "title": "President Trump Signs the Historic Take Care of America’s Veterans Act Into Law",
-    "link": "https://www.youtube.com/watch?v=i5P4T2bgXwI",
-    "summary": "America’s veterans put everything on the line for our country. President Trump is doing the same for them with the historic Take Care of America’s Veterans Act. 🇺🇸 Veterans, families, and service groups are saying THANK YOU!",
-    "source": "The White House",
-    "section": "video",
-    "tier": "main",
-    "image": "https://i2.ytimg.com/vi/i5P4T2bgXwI/hqdefault.jpg",
-    "published": "2026-12-29T23:16:05+00:00",
-    "age_hours": 51.4,
-    "score": 6,
-    "rank": 6
-   },
-   {
-    "title": "I Returned to Minnesota to Expose ALL The Fraudsters",
-    "link": "https://www.youtube.com/watch?v=ZZtPrsEp89Q",
-    "summary": "END THE FRAUD. It is never too late get a Learing Center hoodie ;) https://shop.antifraudclub.com Become a channel member for $5/month and I will be doing a livestream this week answering any of your questions! Join here…",
-    "source": "Nick Shirley",
-    "section": "video",
-    "tier": "main",
-    "image": "https://i3.ytimg.com/vi/ZZtPrsEp89Q/hqdefault.jpg",
-    "published": "2026-12-29T20:43:25+00:00",
-    "age_hours": 54.0,
-    "score": 2,
-    "rank": 2
-   },
-   {
-    "title": "ELIMINATING A DIRECT THREAT TO THE AMERICAN HOMELAND",
-    "link": "https://www.youtube.com/watch?v=_SlvB-Z4UvY",
-    "summary": "Cuba’s offensive drone capabilities, positioned just 90 miles from American shores, represented a serious threat to U.S. national security. President Trump will NOT allow hostile foreign powers to threaten American lives or security. If you didn’t know, now…",
-    "source": "The White House",
-    "section": "video",
-    "tier": "main",
-    "image": "https://i4.ytimg.com/vi/_SlvB-Z4UvY/hqdefault.jpg",
-    "published": "2026-12-29T15:37:21+00:00",
-    "age_hours": 59.1,
-    "score": 6,
-    "rank": 6
-   },
-   {
-    "title": "Trump Just Bombed Cuba... This Is The Real Cuba",
-    "link": "https://www.youtube.com/watch?v=rEvyo9KjH7A",
-    "summary": "Prior to the strikes in Cuba today, in May, 2026 I went to Cuba to see and document the realities of Cuba and ask people about life in communism. Little did I know I’d be followed by Cuban spies the entire trip and have a 2-star communist general waiting for…",
-    "source": "Nick Shirley",
-    "section": "video",
-    "tier": "main",
-    "image": "https://i3.ytimg.com/vi/rEvyo9KjH7A/hqdefault.jpg",
-    "published": "2026-12-28T19:44:59+00:00",
-    "age_hours": 78.9,
-    "score": 8,
-    "rank": 8
-   },
-   {
-    "title": "Farage at Boxing Day Hunt.",
-    "link": "https://www.youtube.com/watch?v=ax-WBMWoQPw",
-    "summary": "It was an honour to take part in this year’s Boxing Day trail hunt. It is a proud tradition with no harm done to any animals whatsoever. Yet Labour still want to wipe it out. Only Reform is standing up for rural communities.",
-    "source": "Nigel Farage",
-    "section": "video",
-    "tier": "main",
-    "image": "https://i2.ytimg.com/vi/ax-WBMWoQPw/hqdefault.jpg",
-    "published": "2026-12-27T18:11:39+00:00",
-    "age_hours": 104.5,
-    "score": 6,
-    "rank": 6
-   },
-   {
-    "title": "Violent Anti-Government Clashes In Israel - IDF Kills Hezbollah Army Leader | BREAKING",
-    "link": "https://www.youtube.com/watch?v=e5mH-Xbi2pg",
-    "summary": "🔴 Use promo code CHRISTMAS to get 50% off Tousi TV+ Annual Memberships: https://tousitvplus.tv/annual-plan ⭐ Explore Tousi Capital: https://tousicapital.com X: @TousiTVOfficial Instagram: @TousiTV TikTok: @TousiTVOfficial",
-    "source": "Tousi TV",
-    "section": "video",
-    "tier": "main",
-    "image": "https://i2.ytimg.com/vi/e5mH-Xbi2pg/hqdefault.jpg",
-    "published": "2026-12-26T22:36:20+00:00",
-    "age_hours": 124.1,
-    "score": 3,
-    "rank": 3
-   },
-   {
-    "title": "Zia Yusuf warns the government is treating migrant \"invaders\" more generously than its own people",
-    "link": "https://www.youtube.com/watch?v=yy6urCMfeBg",
-    "summary": "Reform UK Home Affairs Spokesman Zia Yusuf slams the 'Uniparty' over its record on illegal migration after the Conservative Party issued new analysis revealing £31 million is being spent on asylum accommodation over the 12 days of Christmas. He also…",
-    "source": "Reform UK",
-    "section": "video",
-    "tier": "main",
-    "image": "https://i2.ytimg.com/vi/yy6urCMfeBg/hqdefault.jpg",
-    "published": "2026-12-26T16:21:58+00:00",
-    "age_hours": 130.3,
-    "score": 12,
-    "rank": 12
-   },
-   {
-    "title": "IRGC Admit Defeat In Iran - Israel Launch Strikes On Hezbollah | BREAKING",
-    "link": "https://www.youtube.com/watch?v=ShHAwTUj9a8",
-    "summary": "🔴 Use promo code CHRISTMAS to get 50% off Tousi TV+ Annual Memberships: https://tousitvplus.tv/annual-plan ⭐ Explore Tousi Capital: https://tousicapital.com X: @TousiTVOfficial Instagram: @TousiTV TikTok: @TousiTVOfficial",
-    "source": "Tousi TV",
-    "section": "video",
-    "tier": "main",
-    "image": "https://i4.ytimg.com/vi/ShHAwTUj9a8/hqdefault.jpg",
-    "published": "2026-12-24T19:55:20+00:00",
-    "age_hours": 174.8,
-    "score": 3,
-    "rank": 3
-   },
    {
     "title": "DULCE DU LECHE BROWNIES from Brethren Kitchen",
     "link": "https://www.youtube.com/shorts/5AqcDhgYqb8",
@@ -965,22 +744,9 @@
     "tier": "main",
     "image": "https://i2.ytimg.com/vi/5AqcDhgYqb8/hqdefault.jpg",
     "published": "2026-12-24T02:36:16+00:00",
-    "age_hours": 192.1,
+    "age_hours": 193.1,
     "score": 2,
     "rank": 2
-   },
-   {
-    "title": "U.S. Strikes IRGC Ships As Trump Plans 'Iran War' With Eisenkot | LIVE Coverage",
-    "link": "https://www.youtube.com/watch?v=ukO_m925uDc",
-    "summary": "🔴 Become a member of Tousi TV+ at https://tousi.tv ⭐ Explore Tousi Capital: https://tousicapital.com X: @TousiTVOfficial Instagram: @TousiTV TikTok: @TousiTVOfficial",
-    "source": "Tousi TV",
-    "section": "video",
-    "tier": "main",
-    "image": "https://i2.ytimg.com/vi/ukO_m925uDc/hqdefault.jpg",
-    "published": "2026-12-22T23:10:27+00:00",
-    "age_hours": 219.5,
-    "score": 6,
-    "rank": 6
    },
    {
     "title": "A Time of Division - Dan",
@@ -991,35 +757,9 @@
     "tier": "main",
     "image": "https://i2.ytimg.com/vi/UHxjEKi4iBc/hqdefault.jpg",
     "published": "2026-12-21T23:00:15+00:00",
-    "age_hours": 243.7,
+    "age_hours": 244.7,
     "score": 7,
     "rank": 7
-   },
-   {
-    "title": "Trump Assassinates IRGC Leaders As Regime In Iran Prepares Retaliation | BREAKING",
-    "link": "https://www.youtube.com/watch?v=9H7CTbUsrAQ",
-    "summary": "🔴 Become a member of Tousi TV+ at https://tousi.tv ⭐ Explore Tousi Capital: https://tousicapital.com X: @TousiTVOfficial Instagram: @TousiTV TikTok: @TousiTVOfficial",
-    "source": "Tousi TV",
-    "section": "video",
-    "tier": "main",
-    "image": "https://i2.ytimg.com/vi/9H7CTbUsrAQ/hqdefault.jpg",
-    "published": "2026-12-21T20:39:52+00:00",
-    "age_hours": 246.0,
-    "score": 6,
-    "rank": 6
-   },
-   {
-    "title": "I can’t help it!",
-    "link": "https://www.youtube.com/shorts/S0waDrpEltI",
-    "summary": "",
-    "source": "Nigel Farage",
-    "section": "video",
-    "tier": "main",
-    "image": "https://i4.ytimg.com/vi/S0waDrpEltI/hqdefault.jpg",
-    "published": "2026-12-21T12:57:42+00:00",
-    "age_hours": 253.7,
-    "score": 2,
-    "rank": 2
    }
   ],
   "tommy": [
@@ -1032,20 +772,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-31T21:49:37+00:00",
-    "age_hours": 4.9,
-    "score": 2,
-    "rank": 2
-   },
-   {
-    "title": "Betty Hartley Obituary (1935-2026) | Lyons, GA",
-    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9kS1dRVF9ub1Zwc3lHbjJrWVNkQnJCZ1BSMkp0aEFSZExobGxQQ1NKcnpUclppSDNNOXNMMnVqZzZ3N1JINlVsdElSQjhpTmFUZVIyZG43VHNxZFFyMXVVSjNwVm9LaVpSUXVIck4tWUQ4blNodW51UWZR?oc=5",
-    "summary": "",
-    "source": "Echovita",
-    "section": "tommy",
-    "tier": "main",
-    "image": "",
-    "published": "2026-12-31T20:25:58+00:00",
-    "age_hours": 6.2,
+    "age_hours": 5.9,
     "score": 2,
     "rank": 2
    },
@@ -1058,7 +785,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-31T20:15:00+00:00",
-    "age_hours": 6.4,
+    "age_hours": 7.5,
     "score": 2,
     "rank": 2
    },
@@ -1071,7 +798,20 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-31T14:46:44+00:00",
-    "age_hours": 11.9,
+    "age_hours": 13.0,
+    "score": 2,
+    "rank": 2
+   },
+   {
+    "title": "‘Shocking’ level of anti-Jewish and anti-Muslim offences in 2026, new data shows",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNLTBtYWNLSndRaXpVNlJFUEtHODNGZHlWYXFzSU5nbF9xSTNDSWQ0YVNBRVU1TVp1dHl4UzB0dW9xdk5zb0Q0aU5sWm90NDJuLUxLMGtLOHFvTVdFZXNRb21HRmxpVWx2UHAzYjdXRGxCVDFIZ0UzTVI5NnI3aHMxeUh2VjhtLV8zMWpzWDZKMW9jdG9MN2tfbEtWdms5aXBOUVViWlVUT29DSVRxNG1IWi1vZTc?oc=5",
+    "summary": "",
+    "source": "London Evening Standard",
+    "section": "tommy",
+    "tier": "main",
+    "image": "",
+    "published": "2026-12-31T09:49:07+00:00",
+    "age_hours": 17.9,
     "score": 2,
     "rank": 2
    },
@@ -1084,7 +824,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-31T07:42:46+00:00",
-    "age_hours": 19.0,
+    "age_hours": 20.0,
     "score": 2,
     "rank": 2
    },
@@ -1097,7 +837,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-31T05:00:00+00:00",
-    "age_hours": 21.7,
+    "age_hours": 22.7,
     "score": 2,
     "rank": 2
    },
@@ -1110,33 +850,20 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-31T00:54:48+00:00",
-    "age_hours": 25.8,
+    "age_hours": 26.8,
     "score": 6,
     "rank": 6
    },
    {
-    "title": "‘Shocking’ level of anti-Jewish and anti-Muslim offences in 2026, new data shows",
-    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNbVJPZGJySzg2OHZwMXJVcWpoRXRjbFU1WTFOZThiNjVDYmNxdmdGS01OOGdWQVB5dktJbERKTmkwcmdpZ1NkVVk2Z2UxSGJqeWxEbzZOTFVYU0U3NnRzc2tQZkZfMFFIbWpVdnpUelpkM0U4emhKZEprSE5wVk9yNTRKX3VSVVpoQlcycXRzWTBqZVR0YV9ONGszdnRGZWwxa01Tc0FtQXhScEhOUnBtUTVPd0xoZXBTWkZzNnJjcGE5TmpSQlZPclM1ZW9hVGZJbHJN?oc=5",
+    "title": "Shocking Study Reveals Who Is Really Behind The UK’s Rape Crisis",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5hV1JxTHFkSmhEWG9KVndJTUdLT0g3NWtUUU40N253azVyMkZaSk1FTFppdEtCRUVhQWMwVFROZnZUblhkZHRhN2hLdHZaTzZxcWxBbzA0UDM0MFVRMFg4Vm9wS1k3YTI4TGVUR0hTdk1DWURwTkZXRy1HZTFQZw?oc=5",
     "summary": "",
-    "source": "Belfast Telegraph",
+    "source": "The Daily Caller",
     "section": "tommy",
     "tier": "main",
     "image": "",
-    "published": "2026-12-31T00:01:00+00:00",
-    "age_hours": 26.7,
-    "score": 2,
-    "rank": 2
-   },
-   {
-    "title": "What time are the New Year's Eve fireworks in Newcastle?",
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSTkxYzNjT1FPYmVyM0V2enBBVGR6eGVZakdLbW1JY1c5dWtVYVNVYURiaHdWMHVjRzZvUlQ1Z1lRZEwxZW93Mi1QWGpVQjdZb2J2bjFhNzdpSFFPa1FLRGZTS2lnMkFoSEprSWNRVFFDa3N6ZHdiam16eFk5ZzYyamRBUkR2ZDk5ajZLTjkyYmfSAZYBQVVfeXFMTkMwcUdDR3Ewczl5UDMyd0FmSWR4dmw0NzdJNFVFN3ZaSF9ad09FUW11Skl2YTJwbUVOYzdablNna3lNTDBQaGx0WnR4MHJJYjg3UElRU0IxOE9YU1JCcy1WQnFGcGtVTjdTTV9jREpxNi1UOW1xUWpwMVByNVVoLThic0dpYU53QmNnM1VkV3JLdnZpWlpR?oc=5",
-    "summary": "",
-    "source": "Chronicle Live",
-    "section": "tommy",
-    "tier": "main",
-    "image": "",
-    "published": "2026-12-30T14:12:00+00:00",
-    "age_hours": 36.5,
+    "published": "2026-12-30T17:51:00+00:00",
+    "age_hours": 33.9,
     "score": 2,
     "rank": 2
    },
@@ -1149,7 +876,20 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-30T10:25:17+00:00",
-    "age_hours": 40.3,
+    "age_hours": 41.3,
+    "score": 2,
+    "rank": 2
+   },
+   {
+    "title": "How ‘insidious’ nostalgia networks hook UK social media users into disinformation and conspiracy theories",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZzdKbFpHZDlSbzloUUczd3VLSnZzeGVYRkFJN2tUZXBudFpkcklyVy1SR2xhSVEyNEFqS1NYeEVDQ2pFcEhhNld3SEpSNTg3RWdFZENHemJNZFkwQ1BfVGFPNkk0ODlreHRyb1FQbU5SVmVraWRRUzNhZkw4UkRYMDFRUkdpLVRaTlk2U2ZkMF9nQWRIS0p0WUZiU0YtQnpiZV9QbjU2UmZTRGtOa2M5VlVLZ3p0VVVTTDluZzRpajNGR3p3?oc=5",
+    "summary": "",
+    "source": "The Guardian",
+    "section": "tommy",
+    "tier": "main",
+    "image": "",
+    "published": "2026-12-30T08:00:00+00:00",
+    "age_hours": 43.7,
     "score": 2,
     "rank": 2
    },
@@ -1162,7 +902,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-29T06:56:14+00:00",
-    "age_hours": 67.7,
+    "age_hours": 68.8,
     "score": 3,
     "rank": 3
    },
@@ -1175,7 +915,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-28T09:34:56+00:00",
-    "age_hours": 89.1,
+    "age_hours": 90.1,
     "score": 5,
     "rank": 5
    },
@@ -1188,7 +928,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-28T00:33:56+00:00",
-    "age_hours": 98.1,
+    "age_hours": 99.2,
     "score": 5,
     "rank": 5
    },
@@ -1201,24 +941,63 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-25T05:06:54+00:00",
-    "age_hours": 165.6,
+    "age_hours": 166.6,
     "score": 5,
     "rank": 5
    }
   ],
   "wars": [
    {
-    "title": "Ukraine war briefing: Russia made almost no battlefield advances in 2026, analysis shows",
-    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxONTFCbFhoX2tzeWxXRGJFODlGLVB5dzJMSlhFQnB4NHV3dmdMdHB4T1h2VkNLUmV4MWladVBXM0J5cTBkZkpNNGg4Qm1oN2tiMS05WkEzT0NpbDhJYVhoVHZrMG5VSnZ0eDBrQmNpSU84OHJGY3Z1NC1oS09UQjBQSUtXaGRSWDRzUUVNX28zSHliNVFoRnloeFh2NnZLSktCWENxQUFid2hOS2EzdWFoNGdvLU1rOVFGenlsbXVtOXVQWGRMWW9PR25n?oc=5",
+    "title": "Trump says ‘nothing imminent’ planned on Iran, Tehran warns ‘ready for war’",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPd3htcVFMQ2o4R2lDRlFhUHVjOExYd1Uzell0VEpXTFpvZV9zWTRXVTVzVDA0NXFxR2E1dVpDemFhQWNyZE5XRHdGZ2QxdjF3SFhta0NwUTg2TzZDY1kzQlFWZlN6QVF6cTVPQVc5eDdla2E0bU1SMUladXVTSVBfclM1Z3ZwOG9LYU1WTUY4UHIyM0lHLUZLSUctOVB6UFZiTzI2U1JWeGhyTzRxZ2dzOHRhSdIBuAFBVV95cUxPVWJjZXhBTF9ORXhMQlVJVHk3aHhfVGN0WE13T1ZQWVd0RE5hMDlmM2ljU20zd1Z5VlZqTmg0S1h0T3VwY0ZDYjRGZXBGT1BvLWpwT3NXNVdrblZJOF9zcEVkaWp3S24yY0JJUVZEQ1llQWdLeTFlUUtSdHZ5ZUtkT3VLWDNGSGFMOTgzS1pleWVYMi1GU0E5bTRFTG1xWDViR2h0RC1QeFlzTlczeVlRTlA3dzdUOXBh?oc=5",
     "summary": "",
-    "source": "The Guardian",
+    "source": "Al Jazeera",
     "section": "wars",
     "tier": "main",
     "image": "",
-    "published": "2027-01-01T01:13:00+00:00",
-    "age_hours": 1.5,
-    "score": 5,
-    "rank": 5
+    "published": "2027-01-01T03:32:56+00:00",
+    "age_hours": 0.2,
+    "score": 6,
+    "rank": 6
+   },
+   {
+    "title": "Iran ready for war as Trump weighs fresh strikes",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdTF5RGl4Z3g2bU5OdWFJNHVxTkdybU1tWVppdlRwX25lTE11dGpoYU9ZU1lfOEJwSmdKeFFTSGxNWEFyOU1kSThjb2cxSnU3VnQ4MTFLYTRVM25Sc1NIZjlTT1FFRzg3ME8yaWZHZ0hwZWpTQ1M5bjh5SERSeGlOb1VWQ3pQSW1WSmc?oc=5",
+    "summary": "",
+    "source": "Dawn",
+    "section": "wars",
+    "tier": "main",
+    "image": "",
+    "published": "2027-01-01T02:18:10+00:00",
+    "age_hours": 1.4,
+    "score": 6,
+    "rank": 6
+   },
+   {
+    "title": "'Do not threaten us': Iran warns it's ready for return to war as Trump said to mull resuming strikes",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1nX21hLWVWT0o5VTNiYUsxa19DT2ZkX2VJMDBsSThrcmYtRk1GbmN2VThzNEN5YXh5VU5lTUhJLTE3RURGZzYzQkI1NUJvamZlVzZpQnBtblZ2TGphU2Z3S3h5ampwMGkwT1Z0TzZ2cw?oc=5",
+    "summary": "",
+    "source": "CBC",
+    "section": "wars",
+    "tier": "main",
+    "image": "",
+    "published": "2026-12-31T23:41:04+00:00",
+    "age_hours": 4.0,
+    "score": 6,
+    "rank": 6
+   },
+   {
+    "title": "Trump blows a gasket over Tucker Carlson’s ‘war porn’ claims",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbXFTMDVNY1lINzJaMDgxbDVHQ2EyeG1qRUVBbUhOVnVvRkthLTNpWGU5UnlLYVJneW5GQ3RPQ3dNd3NmMmF0VGFCRmxQeUNnUmRLdFhBV1U2OWJja09QR1hVLXFtd0N2a0N6eDB4NlFQZExPYWhIczQ1OERsY25UZWNXOFhlZU1IYVF3a0hRMm1vczFtLWh1MlN4T1B0UHpzVWxZbVZPV2VCRlVQUDVqV3oxQWVKSGZ2?oc=5",
+    "summary": "",
+    "source": "The Independent",
+    "section": "wars",
+    "tier": "main",
+    "image": "",
+    "published": "2026-12-31T21:15:00+00:00",
+    "age_hours": 6.5,
+    "score": 6,
+    "rank": 6
    },
    {
     "title": "Ukraine's Zelensky urges US pressure on Russia as Trump threatens more funding cuts",
@@ -1229,35 +1008,74 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-31T20:38:28+00:00",
-    "age_hours": 6.0,
+    "age_hours": 7.1,
     "score": 7,
     "rank": 7
    },
    {
-    "title": "Could the war in Sudan spread beyond its borders? | Inside Story",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBKTXlxd1VhMUFCMHlUM3pJWHJMUHE1NVZ2MHpBUVA3THBGbC11N2J1LTRiVWhQQ01UR1NvZXk3X3JhQTgtclJkbUJWU3hWdkVVak9WRWdmZ2dQa2p3UE1feWhzNk1EbjDSAVxBVV95cUxOc2ZCT2hCT3ZGY3ROaVItV2VaNm0tdXhTMTRReDF5RWdseVJMVkh6NXN6aXRTcjJuQzk0OURRTVlIck1UckNvNzJ2c1Z6VUM2WUlVbzdJR0RCd2E4MA?oc=5",
+    "title": "It all depends on Trump: Israel braces for more Iran war, but US deployments show no imminent offensive",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE54WXpoZkEwa1JTQXAtTkJMSG1uMkd3WEhOcmdTSnQwbGZoYjJlVFVJZWdWZ0VmQjVsSm5yOHhfWF9DUXpQWUNGX2Fpd0RRNE83NlFBZUg2bw?oc=5",
     "summary": "",
-    "source": "Modern Ghana",
+    "source": "Ynetnews",
     "section": "wars",
     "tier": "main",
     "image": "",
-    "published": "2026-12-31T20:10:00+00:00",
-    "age_hours": 6.5,
-    "score": 4,
-    "rank": 4
+    "published": "2026-12-31T20:18:14+00:00",
+    "age_hours": 7.4,
+    "score": 7,
+    "rank": 7
    },
    {
-    "title": "Ethiopia says Sudan shelling killed scores of civilians in border town",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObmZpYV9SdDNjNVJ3d0c5MjdtSDJ4cm9ZRV9IXzRCQm0tZ2Uxd2lpYlUwN0hVS1ZvUXNDLTYxcDRoU3ZFTHhYbU5sbDZmejdkeWViU1hxUWpYWS1kbF9XaE82LVRFTHNRQkVuWHdMak5TUThFS0pIVTZDUU52a0ltS0wyVjJWa051MTFLS2thdVh0V3c2TkFWS0hVV2NJRzUzSFpsMg?oc=5",
+    "title": "‘51 years’ of US-Iran tension: why Trump’s timeline has shifted",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWUlaa3Fuem9tYmFjVGpPdjdMeHpoSWwxbGV2NVYzOHJvS0FCV0xsdHF1Y0hhRjV6WnhaelZNV05LaWpMcjN4VGJtUE5fTWllV3VROXlXVERZcmpXdTY3TXFzQ1N5cDl3TDNyUEhtZk9pZEpfZEN4bFVzVF9VQktZSVF3c28?oc=5",
     "summary": "",
-    "source": "CNBC Africa",
+    "source": "The Guardian",
     "section": "wars",
     "tier": "main",
     "image": "",
-    "published": "2026-12-31T19:59:00+00:00",
-    "age_hours": 6.7,
-    "score": 4,
-    "rank": 4
+    "published": "2026-12-31T20:14:00+00:00",
+    "age_hours": 7.5,
+    "score": 6,
+    "rank": 6
+   },
+   {
+    "title": "Oil surges 7% as Trump weighs resuming Iran strikes",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkF0elRIakw4V0NmeFFla2VLbmR5REJwSEl5RTVkem9jTDZvRUxRMUJaczZwNlE5TWhFUUFoNXpKam1hczNZQTlpS1JLWmg2NGgyU1JIcXUwRjJMeWNxTUN0bU5ld09UcERENTFmanNiRGM2TVljcTZCZ0cwUER3Y3h1SWFyOXRlYmlZclRxQUlSZC1jZks1NEJDQmU3dGdTNXBFb29ORUdaVmpjZGQxNDFKSQ?oc=5",
+    "summary": "",
+    "source": "Reuters",
+    "section": "wars",
+    "tier": "main",
+    "image": "",
+    "published": "2026-12-31T20:03:15+00:00",
+    "age_hours": 7.7,
+    "score": 6,
+    "rank": 6
+   },
+   {
+    "title": "Iran War Day 307: Trump Weighs Renewed Strikes on Iran",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNN3Bublh0RHZTWGZ0c1NZVTFnc3JlQzhHYW9DLUNndGw2WDl1akZhUGNxWV9GSjFTY2JPTGlXZ3p2N043LTIxemk3cTFnV0lRMW1VVDlHQ2dZYlp4RUJNZmJjU1dyQ2puU0NYT3lKSVBUUTZfVWYyRXVPR3haYllJS0pUbDFFYWdGZHNYY2xwa0xCdnpoU1hLRWp3?oc=5",
+    "summary": "",
+    "source": "The American Conservative",
+    "section": "wars",
+    "tier": "main",
+    "image": "",
+    "published": "2026-12-31T19:53:00+00:00",
+    "age_hours": 7.8,
+    "score": 6,
+    "rank": 6
+   },
+   {
+    "title": "Will Donald Trump Resume the Iran War?",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNY2tGbjBnRnM2d0Y2UUtqN1JfN3pzNG82aV85THFadGpQMmxsTHhDSDNYcFQ2ZFExX3ZFd3RYNzdLVWpsc1dTMEIxQ0FmV3g5a0doS3FQSTMzNDVSQW5kOFMwMGZrQmxtVGNJUlZXV21JRWE2VVppM0tJU25ad29aU21CTkFqekZmTzQ0WkNCVWhlZWs?oc=5",
+    "summary": "",
+    "source": "The National Interest",
+    "section": "wars",
+    "tier": "main",
+    "image": "",
+    "published": "2026-12-31T19:45:08+00:00",
+    "age_hours": 8.0,
+    "score": 6,
+    "rank": 6
    },
    {
     "title": "In rare move, Trump administration continues TPS legal status for Ukraine",
@@ -1268,48 +1086,22 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-31T19:28:21+00:00",
-    "age_hours": 7.2,
+    "age_hours": 8.3,
     "score": 7,
     "rank": 7
    },
    {
-    "title": "Could the war in Sudan spread beyond its borders?",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeVl4cktWckh0RkRFUHFhYkNial9lTlFoaE54N0lBWTVrS1Vfa1czVHRiMzdwWjlKb3ZnUTdFNXBackpVdWVDNGlOakUwa0FzcTFSRUpNUjBPQlpGbzYtZWVTUUxLc3BMVDgxVGhRcVZDaV9rS3JNSHlfNjR3d3dwRHUtcHJyT2FEOWNqcTg0eERwMjdmVVhfMVB5Zlk4R0lkdVoxWFhFc9IBrAFBVV95cUxPWXozMzN3TGtkTXFjTU5RODE4cjR5QlVjX2FCRmJSTXUwQmhRaWJsbEQ1b1p5SmdlY3lRRlV1d2tXQlBEdmJCVGZINGZMQTNpYkZoLV9nbF8wZVZmLTFkUUd6SzZQd2o4T19mRnJQQW9hZjlLVUtyc2ZXdWtrRFVpbDd2UEpncFNMbzNCV2NiQTU1b2oxNjZYeVJVQU9sb0UtQ0o1Ym9mX000T0E0?oc=5",
+    "title": "Deadly attacks, deadlocked talks, a defiant regime: Why Trump is considering new strikes on Iran",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE91S2h5dXJuREgtZGdyNWV5emQySUxZaEhNTUhfNmE4RkItUFlNcGd1U0hqNTRBT1VHTnlUTlNiSV9vd3A5Q3g1Y25lV1Z5bTNUR1BRNGtFcVo2dFJjWnBYRjNpS2FkZ2lnMkJmRVFVek5UeWYxMkFmcUwzbw?oc=5",
     "summary": "",
-    "source": "Al Jazeera",
+    "source": "CNN",
     "section": "wars",
     "tier": "main",
     "image": "",
-    "published": "2026-12-31T19:25:19+00:00",
-    "age_hours": 7.3,
-    "score": 4,
-    "rank": 4
-   },
-   {
-    "title": "Zelensky Has News for Trump’s Negotiators",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNG5BTFF6VG5IQnB1OVgxTEJuaGdfR0tIcTI1bmZPZGZyZldBOVU3LVhNVFZaLTVtOEtVb20tNFBYaGphTkViMnFUQzNDMFJpcE0yX0c1SmxjNko1c0ljMzgwbkhPRENKTzBSb2RQX1pVc1NCVzFSWEg5clNUaVFtQTRLRjd6VHRvTlNoZURINmpJWmQzaG42YS1HWlgxUQ?oc=5",
-    "summary": "",
-    "source": "The Atlantic",
-    "section": "wars",
-    "tier": "main",
-    "image": "",
-    "published": "2026-12-31T19:00:37+00:00",
-    "age_hours": 7.7,
+    "published": "2026-12-31T19:21:37+00:00",
+    "age_hours": 8.4,
     "score": 6,
     "rank": 6
-   },
-   {
-    "title": "Sudan denies Ethiopian charge of killing civilians by shelling border town",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdlpvSmE1ZWJFRW1faXV2Rm9kZWF5d2tBS1FVX181OXNVbmt5OXY2RnZ1dlZ6VmQtRndvSzgxRzJUcm9xN3ZqSmx6Z1YxeGtqNkRyUjIyMXVhbG1iUEFRYU80dGRHaGMzLVRXaFVuVDAyWGNoVURWamExMG9YMTZpeUtjZ2MwS1luT2RmbHZXdmE4WjhfcUdSNjZnVTg1NVBULVdVQ1dNdmwyX25BR01PS3NEcw?oc=5",
-    "summary": "",
-    "source": "Reuters",
-    "section": "wars",
-    "tier": "main",
-    "image": "",
-    "published": "2026-12-31T17:08:59+00:00",
-    "age_hours": 9.5,
-    "score": 4,
-    "rank": 4
    },
    {
     "title": "What We're Watching: Trump weighs new strikes on Iran, Fighting escalates along Sudan-Ethiopia border, & More",
@@ -1320,77 +1112,38 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-31T16:28:26+00:00",
-    "age_hours": 10.2,
+    "age_hours": 11.3,
     "score": 8,
     "rank": 8
    },
    {
-    "title": "Xi urges Taiwanese to back unification while Trump's Taiwan comments add uncertainty to U.S. policy",
-    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5DZEFWTUx6eXQ0U28zYlpfdm93YkRBcFZPOGFGVWg2ZEljV25tQTFnZHRCa2NqdHJ1ZURGR3dHQ3FwUGpsWGVuVVU2YjZqTWhrTnNSaUNkLWNxUVRBYk96NWxiRXVCMmlSM3phajIyQ3c3RjdtUjlralVpaE4?oc=5",
+    "title": "‘This is in Trump’s hands’: Israel on alert, poised to join US strikes on Iran",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWFVNOXhNb19NdXB4TFNic1BmZWM0VmhyYmRLc2dtMXp0VWk4bE1kRWdEWU9kUGtPTVhKRGhKYUJGZ0ZwSGZ6blV2SWF3UU5FX3ZHNjBsdEZQMFp6b2N6VC1adE9hTlJxWDZZRWs4b01faEN5Q01PY215OWR6NVM5Vnc2dlN4ZERPeWJTTWJJLXFCOXlzaUFFYmdON3lKUlk?oc=5",
     "summary": "",
-    "source": "Latin Times",
+    "source": "Al-Monitor",
     "section": "wars",
     "tier": "main",
     "image": "",
-    "published": "2026-12-31T15:56:55+00:00",
-    "age_hours": 10.7,
-    "score": 6,
-    "rank": 6
-   },
-   {
-    "title": "Trump’s repeated Taiwan assertions stoke concerns over US defence: analysts",
-    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQYm43QnFhOWVvcTVPdTVJZkFkdGs2S3lFY3FsZVp3dlhlQUxMdV9sN3p5YVBqc1dmYzItWVFMRnI5QWVMTkxIX3ZLaGhYejVlN0JlS3JLS01EeUdDM2tZNWx1ejYyUW5kbnJ6Uzg4VlUtVEp0SU5taDNONjZKRDlWMVhEaTB1SmhYbURwS2ZTWThjSFFhOE9GeTZLMFNYVTVOUXp3YzVkOE5zTFZTTG5TZVhtNV9UTlljX3I0TVlsNThsZmNsZUJaNWhIc0FYTVVuWXpJS9IB1AFBVV95cUxNX0t3NkZydUE1SW0wQ3lzcktxV2tJU0h2QTB3aXpXdkp1T1BQeGNNMWx0dk9QRUxwamg5RTdBVDZtd0p1SGV0M2JKNktJd0RLbmU1MW9iVGtaY2ZMLTBrQlBzVEI3ckpIUkc4Qm1pQU1Zcm1Sem1lTXkyeTFjcnk1ZDRGSVp3V1dfOGxOOXZ2ZXVpc2pGWFY3YkZpQVhDWWJPRmpGeTE1UFQ0NTE5S09tdmI1azYxYzJCTlNDMG9sTHhmbFhVZWhzTlllVVhTSUlDaTJkcA?oc=5",
-    "summary": "",
-    "source": "South China Morning Post",
-    "section": "wars",
-    "tier": "main",
-    "image": "",
-    "published": "2026-12-31T11:31:53+00:00",
-    "age_hours": 15.2,
-    "score": 6,
-    "rank": 6
-   },
-   {
-    "title": "‘There’s nothing we can do’: Trump on Chinese attack on Taiwan",
-    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNXhLX3h2YnpBcm4yT1MzRzRnRlBPa00xX3dvNHdtSmRrcEhDWjFQQ20xUC15bzJMY2FIcjY3eEQyQXRfT2pySnJTMm04bzdrVzJSelZIc0JmMS1sUDR4amdSeXFKdjN1amRVRUFid2tyRDFKczRzWWVoQ1lBd3I2S1BUUGJhZ09TTTRiS3RDMFJpRURvaXF0cWhUanJ5cU5EWFpsT01PZ0wzOUw0Q2pxNnNRaHlGalphZWo1MDg3amcteHNOYlRBNnpyZUYzQdIB0wFBVV95cUxQNnRqN2RDWkxFeDQ4bFlpbnR2Q25ZT3VvTkVwSWZWdVF3SmpRa0xyX09KY2g2Vl9GS3BjZGloWGZXZm55SWRqWWpaX0Y5c2xCWGd2bXJ5Y2NTM2cyT3dMY1p3ck1SWllkYjRyVkU5R01QcU1rN2xNYTJmZmZxdGVRRk1ndWpST1d3a25wTUljbFBRc2VzbTJoUTNyUk9oOVhmeHlnYm9tdFo4R3Y3d3h2QWRkcThqa3QzRnpaVVRrYVpiV3NzRk9zRVg3YXdkakVZSzBV?oc=5",
-    "summary": "",
-    "source": "Firstpost",
-    "section": "wars",
-    "tier": "main",
-    "image": "",
-    "published": "2026-12-31T11:09:27+00:00",
-    "age_hours": 15.5,
-    "score": 6,
-    "rank": 6
-   },
-   {
-    "title": "Trump’s Taiwan comments muddy diplomatic waters",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNnlVSGxvMEY0X2ttWXBSYVk4Vzdia1d1VDZaTlBGWVNxa3ZMOXM1aEZuMFM3NlF4TjhaaFlhNzFFaWdFakdVbjVGZlJYZGtiY2FNOENhV1hUZDRoaEJ1Umg5cFRHU0FKcGlOV0tuMUFwbXp1UkFsQVdkLWFab0dlRF9jUmNhVGplRXJvSVNtSVN4dw?oc=5",
-    "summary": "",
-    "source": "Bangkok Post",
-    "section": "wars",
-    "tier": "main",
-    "image": "",
-    "published": "2026-12-31T06:45:00+00:00",
-    "age_hours": 19.9,
-    "score": 6,
-    "rank": 6
-   },
-   {
-    "title": "Xi Has Reason to Wait on Taiwan After Trump Invasion Warning",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQlY4ZHg1WTZTbXJGaFVVa29hWWhPSW9LLXV2SWt1eXpIeEdRU3Rma01MVUNDRFBIeGd2LVFsY2VYSExvS1JSYXZ2ajFoazc2U2VqUUVYTDdOcm93Nld0cVdfbkZfY0ltR0FUcFVSRWlZQ3dESXZXUXFlVnY2YXJJd0lzenFpZGsxOUFWamtGaW9pNjZuWFVNRWZtSXVNOTBPU2pCMC1sY1dER29QeWZCeGxUcW0?oc=5",
-    "summary": "",
-    "source": "Bloomberg.com",
-    "section": "wars",
-    "tier": "main",
-    "image": "",
-    "published": "2026-12-30T23:20:40+00:00",
-    "age_hours": 27.3,
-    "score": 6,
-    "rank": 6
+    "published": "2026-12-31T15:00:21+00:00",
+    "age_hours": 12.7,
+    "score": 7,
+    "rank": 7
    }
   ],
   "also": [
+   {
+    "title": "California's Rose Parade postponed for first time ever over relentless storm",
+    "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+    "summary": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
+    "source": "BBC News",
+    "section": "world",
+    "tier": "facts",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1434/live/41ffaa00-046c-11f2-bf77-69cfcc2b6d8b.jpg",
+    "published": "2027-01-01T02:43:08+00:00",
+    "age_hours": 1.0,
+    "score": 0,
+    "rank": 3
+   },
    {
     "title": "At least 60 dead after avalanche buries Kashmir village",
     "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
@@ -1400,7 +1153,7 @@
     "tier": "facts",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3035/live/1e112a10-0584-11f2-aa76-ddabb8e2293b.jpg",
     "published": "2027-01-01T01:43:18+00:00",
-    "age_hours": 1.0,
+    "age_hours": 2.0,
     "score": 0,
     "rank": 3
    },
@@ -1413,7 +1166,7 @@
     "tier": "facts",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2568/live/69dc1ab0-057d-11f2-bd70-b5ca13a48d89.jpg",
     "published": "2027-01-01T01:08:55+00:00",
-    "age_hours": 1.5,
+    "age_hours": 2.6,
     "score": 0,
     "rank": 3
    },
@@ -1426,9 +1179,9 @@
     "tier": "facts",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f29c/live/c94afea0-0440-11f2-b462-6bbda1ac84cb.jpg",
     "published": "2027-01-01T00:38:44+00:00",
-    "age_hours": 2.0,
+    "age_hours": 3.1,
     "score": 0,
-    "rank": 3
+    "rank": 2
    },
    {
     "title": "Trump raises US auto tariffs on Canada in trade war escalation",
@@ -1439,9 +1192,9 @@
     "tier": "facts",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg",
     "published": "2026-12-31T23:49:15+00:00",
-    "age_hours": 2.9,
+    "age_hours": 3.9,
     "score": 5,
-    "rank": 8
+    "rank": 7
    },
    {
     "title": "Trump says US working to get stranded Americans out of Cuba",
@@ -1452,7 +1205,7 @@
     "tier": "facts",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ad9a/live/dbf4e3e0-0562-11f2-a92c-210c80b6c0cc.jpg",
     "published": "2026-12-31T21:46:27+00:00",
-    "age_hours": 4.9,
+    "age_hours": 6.0,
     "score": 5,
     "rank": 7
    },
@@ -1465,22 +1218,9 @@
     "tier": "facts",
     "image": "https://e3.365dm.com/26/12/1920x1080/skynews-cuba-trumo-trump_7444164.jpg?20261231225638",
     "published": "2026-12-31T21:22:00+00:00",
-    "age_hours": 5.3,
+    "age_hours": 6.4,
     "score": 4,
     "rank": 6
-   },
-   {
-    "title": "'The toughest year for Cubans' - BBC reports from Havana",
-    "link": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
-    "summary": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
-    "source": "BBC News",
-    "section": "world",
-    "tier": "facts",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a102/live/a490ff10-055d-11f2-83aa-1be806eb3ef7.jpg",
-    "published": "2026-12-31T21:09:02+00:00",
-    "age_hours": 5.5,
-    "score": 0,
-    "rank": 2
    },
    {
     "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
@@ -1491,7 +1231,7 @@
     "tier": "facts",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a0da/live/427797e0-0516-11f2-83aa-1be806eb3ef7.jpg",
     "published": "2026-12-31T21:12:28+00:00",
-    "age_hours": 5.5,
+    "age_hours": 6.5,
     "score": 0,
     "rank": 2
    }
@@ -1501,32 +1241,32 @@
   {
    "text": "Today I proudly signed an Order implementing the Communist Control Act, Bipartisan Legislation enacted under President Eisenhower, to prevent extremist or seditious organizations operating inside the United States, including those of foreign origin, from…",
    "link": "https://www.trumpstruth.org/statuses/44137",
-   "age_hours": 2.9
+   "age_hours": 3.9
   },
   {
    "text": "I am pleased to announce that Lee Zeldin, in addition to his role as EPA Administrator, where he is doing a fantastic job, will be the Acting United States Ambassador to the United Nations, effective immediately. He will not only advocate for Peace and…",
    "link": "https://www.trumpstruth.org/statuses/44136",
-   "age_hours": 5.6
+   "age_hours": 6.6
   },
   {
    "text": "The story about me receiving “graphic war pornography” of people and soldiers being vaporized, as though I enjoy it, is FAKE NEWS! Not only don’t I receive it, if I did, I would be repulsed. These are all made up stories by people that want to remain…",
    "link": "https://www.trumpstruth.org/statuses/44134",
-   "age_hours": 7.4
+   "age_hours": 8.4
   },
   {
    "text": "The United States is winning like never before! President DONALD J. TRUMP",
    "link": "https://www.trumpstruth.org/statuses/44135",
-   "age_hours": 7.4
+   "age_hours": 8.4
   },
   {
    "text": "@ Schoenlaw facebook.com/share/r/1JN5kSQg1 z/?mibextid=wwXIfr Reposted Schoenlaw facebook.com/share/r/1JN5kSQg1 z/?mibextid=wwXIfr",
    "link": "https://www.trumpstruth.org/statuses/44129",
-   "age_hours": 23.8
+   "age_hours": 24.8
   },
   {
    "text": "I just spoke to President Vladimir Putin concerning the War with Russia and Ukraine. He has just released 1,000 prisoners, and will additionally be doing a prisoner swap of 1,404 prisoners, 702 on each side. I am happy to report that this will all be done,…",
    "link": "https://www.trumpstruth.org/statuses/44126",
-   "age_hours": 36.9
+   "age_hours": 37.9
   }
  ],
  "live": {
