@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T06:07:24.967005+00:00",
+ "updated": "2027-01-02T07:27:42.448903+00:00",
  "sections": {
   "uk": [
    {
@@ -11,7 +11,7 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/69060813/origin.png",
     "published": "2027-01-01T19:29:24+00:00",
-    "age_hours": 10.6,
+    "age_hours": 12.0,
     "score": 10,
     "rank": 11
    },
@@ -24,22 +24,9 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/69059956/origin.png",
     "published": "2027-01-01T14:08:07+00:00",
-    "age_hours": 16.0,
+    "age_hours": 17.3,
     "score": 10,
     "rank": 10
-   },
-   {
-    "title": "Iran LIVE: Donald Trump says Iran strikes are 'going to go on a long time' as US drops 'mother of ​all bombs' on IRGC",
-    "link": "https://www.gbnews.com/news/iran-war-donald-trump-israel-us-andy-burnham-tehran",
-    "summary": "President Donald Trump said the strikes against Iran were going to go on \"a long time\" as Andy Burnham pleaded with the White House to stop the offensive. The US and Israel have launched fresh air strikes against Iran, with the President claiming he had a…",
-    "source": "GB News",
-    "section": "uk",
-    "tier": "main",
-    "image": "https://assets.rbl.ms/69061352/origin.png",
-    "published": "2027-01-01T23:19:57+00:00",
-    "age_hours": 6.8,
-    "score": 7,
-    "rank": 9
    },
    {
     "title": "Britain pulls staff out of Tehran amid fears of fresh Trump strikes",
@@ -50,21 +37,21 @@
     "tier": "main",
     "image": "",
     "published": "2027-01-01T23:56:00+00:00",
-    "age_hours": 6.2,
+    "age_hours": 7.5,
     "score": 6,
     "rank": 8
    },
    {
-    "title": "US troops on standby for SECOND round of attacks against Cuba as White House targets Middle East",
-    "link": "https://www.gbnews.com/news/us/cuba-news-us-troops-on-standby-for-second-round-of-attacks-as-white-house-targets-middle-east",
-    "summary": "The United States is preparing for a second round of strikes on Cuba just as Donald Trump prepares to \"punish\" Iran. The White House has not yet officially announced a new military offensive against the communist regime. But according to the Wall Street…",
+    "title": "Iran LIVE: Donald Trump says Iran strikes are 'going to go on a long time' as US drops 'mother of ​all bombs' on IRGC",
+    "link": "https://www.gbnews.com/news/iran-war-donald-trump-israel-us-andy-burnham-tehran",
+    "summary": "President Donald Trump said the strikes against Iran were going to go on \"a long time\" as Andy Burnham pleaded with the White House to stop the offensive. The US and Israel have launched fresh air strikes against Iran, with the President claiming he had a…",
     "source": "GB News",
     "section": "uk",
     "tier": "main",
-    "image": "https://assets.rbl.ms/69061101/origin.jpg",
-    "published": "2027-01-01T22:40:07+00:00",
-    "age_hours": 7.5,
-    "score": 6,
+    "image": "https://assets.rbl.ms/69061352/origin.png",
+    "published": "2027-01-01T23:19:57+00:00",
+    "age_hours": 8.1,
+    "score": 7,
     "rank": 8
    },
    {
@@ -76,7 +63,7 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/69061113/origin.png",
     "published": "2027-01-01T21:49:51+00:00",
-    "age_hours": 8.3,
+    "age_hours": 9.6,
     "score": 7,
     "rank": 8
    },
@@ -89,7 +76,7 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/69054921/origin.png",
     "published": "2027-01-01T00:01:04+00:00",
-    "age_hours": 30.1,
+    "age_hours": 31.4,
     "score": 10,
     "rank": 8
    },
@@ -102,9 +89,22 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/69052380/origin.jpg",
     "published": "2026-12-31T08:15:08+00:00",
-    "age_hours": 45.9,
+    "age_hours": 47.2,
     "score": 10,
     "rank": 8
+   },
+   {
+    "title": "US troops on standby for SECOND round of attacks against Cuba as White House targets Middle East",
+    "link": "https://www.gbnews.com/news/us/cuba-news-us-troops-on-standby-for-second-round-of-attacks-as-white-house-targets-middle-east",
+    "summary": "The United States is preparing for a second round of strikes on Cuba just as Donald Trump prepares to \"punish\" Iran. The White House has not yet officially announced a new military offensive against the communist regime. But according to the Wall Street…",
+    "source": "GB News",
+    "section": "uk",
+    "tier": "main",
+    "image": "https://assets.rbl.ms/69061101/origin.jpg",
+    "published": "2027-01-01T22:40:07+00:00",
+    "age_hours": 8.8,
+    "score": 6,
+    "rank": 7
    },
    {
     "title": "Nigel Farage married in secret New Year’s wedding",
@@ -115,7 +115,7 @@
     "tier": "main",
     "image": "",
     "published": "2027-01-01T18:06:00+00:00",
-    "age_hours": 12.0,
+    "age_hours": 13.4,
     "score": 6,
     "rank": 7
    },
@@ -128,7 +128,7 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/69060709/origin.png",
     "published": "2027-01-01T17:49:11+00:00",
-    "age_hours": 12.3,
+    "age_hours": 13.6,
     "score": 6,
     "rank": 7
    },
@@ -141,9 +141,9 @@
     "tier": "main",
     "image": "",
     "published": "2027-01-01T14:29:00+00:00",
-    "age_hours": 15.6,
+    "age_hours": 17.0,
     "score": 6,
-    "rank": 7
+    "rank": 6
    },
    {
     "title": "Robert Jenrick fires back at John Healey after Chancellor tells GB News: 'Reform UK talks Britain down!'",
@@ -154,7 +154,7 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/69059803/origin.png",
     "published": "2027-01-01T14:02:04+00:00",
-    "age_hours": 16.1,
+    "age_hours": 17.4,
     "score": 6,
     "rank": 6
    },
@@ -167,7 +167,7 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/69056516/origin.png",
     "published": "2027-01-01T12:00:29+00:00",
-    "age_hours": 18.1,
+    "age_hours": 19.5,
     "score": 6,
     "rank": 6
    },
@@ -180,7 +180,7 @@
     "tier": "main",
     "image": "https://assets.rbl.ms/69056434/origin.jpg",
     "published": "2027-01-01T10:34:00+00:00",
-    "age_hours": 19.6,
+    "age_hours": 20.9,
     "score": 6,
     "rank": 6
    }
@@ -195,48 +195,9 @@
     "tier": "main",
     "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fvance-rubio-tpusa-2.jpg?quality%3D90%26strip%3Dall",
     "published": "2027-01-01T10:52:48-05:00",
-    "age_hours": 14.2,
+    "age_hours": 15.6,
     "score": 12,
     "rank": 13
-   },
-   {
-    "title": "Sick of Iran’s ‘brazen conduct’, Trump comes for Khamenei in the dead of night",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbW9KT2I1THRjMjJOdTBLUjBVak82bU1GSVM3T1JlME8yT3paandhRVRpUkR6OVJaS3ZnVWR5amExajlMWmtUTXg0STNsS1poM0tOWHpXTzJtYnp0TVBVSFdXdDZSa3l1VU8zQjQ4YV9kQWJaM1NYZjFtQnBRVzIxS0NSSDJITmZ1TS1ZY0s2aDNkMW5lSnhzUVoydFVkVlhyXzRqbkpndw?oc=5",
-    "summary": "",
-    "source": "The Telegraph",
-    "section": "us",
-    "tier": "main",
-    "image": "",
-    "published": "2027-01-02T05:17:00+00:00",
-    "age_hours": 0.8,
-    "score": 6,
-    "rank": 9
-   },
-   {
-    "title": "Trump says there’s a ‘50-50, maybe 70-30’ chance Khamenei is dead",
-    "link": "https://nypost.com/2027/01/01/world-news/trump-says-theres-a-50-50-maybe-70-30-chance-khamenei-is-dead/",
-    "summary": "President Trump said there is a 50-50 to 70-30 chance Iran's Supreme Leader Mojtaba Khamenei was killed in recent U.S. military strikes.",
-    "source": "NY Post",
-    "section": "us",
-    "tier": "main",
-    "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2027%2F01%2Fnewspress-collage-acixqif5k-1798862360234.jpg?quality%3D90%26strip%3Dall%261798844379",
-    "published": "2027-01-01T23:02:33-05:00",
-    "age_hours": 2.1,
-    "score": 6,
-    "rank": 9
-   },
-   {
-    "title": "'Mother of all bombs’ unleashed on Iran as Trump warns conflict is far from over",
-    "link": "https://www.foxnews.com/politics/mother-all-bombs-unleashed-iran-trump-warns-conflict-far-over",
-    "summary": "Donald Trump says the Iran campaign is \"not finished by a long shot\" as the U.S. drops the MOAB, the \"mother of all bombs,\" in a dramatic escalation.",
-    "source": "Fox News",
-    "section": "us",
-    "tier": "main",
-    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2027/01/1200/675/MOAB-1970.jpg?ve=1&tl=1",
-    "published": "2027-01-01T22:29:27-05:00",
-    "age_hours": 2.6,
-    "score": 6,
-    "rank": 9
    },
    {
     "title": "Trump confirms US strikes on Iran, warns regime’s energy infrastructure could be ‘obliterated’",
@@ -247,7 +208,7 @@
     "tier": "main",
     "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2027%2F01%2FComp_-10.jpg?quality%3D90%26strip%3Dall",
     "published": "2027-01-01T18:34:21-05:00",
-    "age_hours": 6.6,
+    "age_hours": 7.9,
     "score": 7,
     "rank": 9
    },
@@ -260,9 +221,35 @@
     "tier": "main",
     "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2027%2F01%2Fnewspress-collage-8ce7w6qjl-1798824033532.jpg?quality%3D90%26strip%3Dall%261798806042",
     "published": "2027-01-01T13:33:14-05:00",
-    "age_hours": 11.6,
+    "age_hours": 12.9,
     "score": 8,
     "rank": 9
+   },
+   {
+    "title": "Trump says there’s a ‘50-50, maybe 70-30’ chance Khamenei is dead",
+    "link": "https://nypost.com/2027/01/01/world-news/trump-says-theres-a-50-50-maybe-70-30-chance-khamenei-is-dead/",
+    "summary": "President Trump said there is a 50-50 to 70-30 chance Iran's Supreme Leader Mojtaba Khamenei was killed in recent U.S. military strikes.",
+    "source": "NY Post",
+    "section": "us",
+    "tier": "main",
+    "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2027%2F01%2Fnewspress-collage-acixqif5k-1798862360234.jpg?quality%3D90%26strip%3Dall%261798844379",
+    "published": "2027-01-01T23:02:33-05:00",
+    "age_hours": 3.4,
+    "score": 6,
+    "rank": 8
+   },
+   {
+    "title": "'Mother of all bombs’ unleashed on Iran as Trump warns conflict is far from over",
+    "link": "https://www.foxnews.com/politics/mother-all-bombs-unleashed-iran-trump-warns-conflict-far-over",
+    "summary": "Donald Trump says the Iran campaign is \"not finished by a long shot\" as the U.S. drops the MOAB, the \"mother of all bombs,\" in a dramatic escalation.",
+    "source": "Fox News",
+    "section": "us",
+    "tier": "main",
+    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2027/01/1200/675/MOAB-1970.jpg?ve=1&tl=1",
+    "published": "2027-01-01T22:29:27-05:00",
+    "age_hours": 4.0,
+    "score": 6,
+    "rank": 8
    },
    {
     "title": "‘Worrisome’ intelligence on Iran’s alleged fentanyl weapons plans preceded Trump’s new strikes",
@@ -273,7 +260,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/trump-eisenkot-mar-a-lago.jpg?ve=1&tl=1",
     "published": "2027-01-01T20:26:32-05:00",
-    "age_hours": 4.7,
+    "age_hours": 6.0,
     "score": 6,
     "rank": 8
    },
@@ -286,20 +273,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/Hakeem-Jeffries-Donald-Trump-1.jpg?ve=1&tl=1",
     "published": "2027-01-01T19:23:08-05:00",
-    "age_hours": 5.7,
-    "score": 6,
-    "rank": 8
-   },
-   {
-    "title": "Iran issues vehement threat to US as Trump renews strikes: ‘Unprecedented global economic crisis’",
-    "link": "https://nypost.com/2027/01/01/us-news/iran-issues-vehement-threat-to-us-as-trump-renews-strikes/",
-    "summary": "Mohsen Rezaei, secretary of Iran’s Supreme National Security Council, warned that Tehran would unleash a new level of offensive power “unlike anything it has experienced before.”",
-    "source": "NY Post",
-    "section": "us",
-    "tier": "main",
-    "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2027%2F01%2F153473381.jpg?quality%3D90%26strip%3Dall",
-    "published": "2027-01-01T18:19:23-05:00",
-    "age_hours": 6.8,
+    "age_hours": 7.1,
     "score": 6,
     "rank": 8
    },
@@ -312,7 +286,7 @@
     "tier": "main",
     "image": "https://dw-wp-production.imgix.net/2026/06/GettyImages-2277845510.jpg",
     "published": "2027-01-01T19:48:44+00:00",
-    "age_hours": 10.3,
+    "age_hours": 11.6,
     "score": 7,
     "rank": 8
    },
@@ -325,20 +299,33 @@
     "tier": "main",
     "image": "https://dw-wp-production.imgix.net/2026/12/GettyImages-2264013096.jpg",
     "published": "2027-01-01T17:16:47+00:00",
-    "age_hours": 12.8,
+    "age_hours": 14.2,
     "score": 7,
     "rank": 8
    },
    {
-    "title": "Carney hits back after Trump reignites trade war",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbkYyYjdRX1gwQlZ1RlpoTUhPUUZhdTB0NTM2VDBmMGZDMTN4UDZuSTdvbk9FbGhDbjVXVnBfeGI5OTYxb3hRX2JUdDYwaThJbjdNM00wX3NtU091Q2tIWHpnLVYwaHNFLTZsc0F1M1oxLWtGMUFETWZ1WGg4WXBBcXdkVTRCWnNicXVtRUtCVmR2aUlPSXpYVnV4UUEyZXRGSHJVa2xPdHo?oc=5",
-    "summary": "",
-    "source": "The Telegraph",
+    "title": "Iran issues vehement threat to US as Trump renews strikes: ‘Unprecedented global economic crisis’",
+    "link": "https://nypost.com/2027/01/01/us-news/iran-issues-vehement-threat-to-us-as-trump-renews-strikes/",
+    "summary": "Mohsen Rezaei, secretary of Iran’s Supreme National Security Council, warned that Tehran would unleash a new level of offensive power “unlike anything it has experienced before.”",
+    "source": "NY Post",
     "section": "us",
     "tier": "main",
-    "image": "",
-    "published": "2027-01-01T15:34:00+00:00",
-    "age_hours": 14.6,
+    "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2027%2F01%2F153473381.jpg?quality%3D90%26strip%3Dall",
+    "published": "2027-01-01T18:19:23-05:00",
+    "age_hours": 8.1,
+    "score": 6,
+    "rank": 7
+   },
+   {
+    "title": "Trump gets Iran strikes in under the wire as Democrats try to rein in his war powers",
+    "link": "https://nypost.com/2027/01/01/us-news/trump-gets-iran-strikes-in-under-the-wire-as-democrats-try-to-rein-in-his-war-powers/",
+    "summary": "Incoming House Speaker Hakeem Jeffries (D-NY) has pledged to hold a vote on ending the 10-month-old conflict within his first 100 hours wielding the gavel.",
+    "source": "NY Post",
+    "section": "us",
+    "tier": "main",
+    "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2027%2F01%2Fnewspress-collage-7vndqdr1q-1798844742112.jpg?quality%3D90%26strip%3Dall%261798826752",
+    "published": "2027-01-01T17:56:29-05:00",
+    "age_hours": 8.5,
     "score": 6,
     "rank": 7
    },
@@ -351,7 +338,7 @@
     "tier": "main",
     "image": "",
     "published": "2027-01-01T11:22:00+00:00",
-    "age_hours": 18.8,
+    "age_hours": 20.1,
     "score": 6,
     "rank": 6
    },
@@ -364,25 +351,25 @@
     "tier": "main",
     "image": "https://dw-wp-production.imgix.net/2027/01/GettyImages-1244797724.jpg",
     "published": "2027-01-01T10:27:16+00:00",
-    "age_hours": 19.7,
+    "age_hours": 21.0,
+    "score": 6,
+    "rank": 6
+   },
+   {
+    "title": "Why fresh Iran strikes could ruin Trump’s Hormuz ‘victory’",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQY3lhb3ZYUTZFc1VMam5EcUttUGxjY2h6dkk4cWhPNl9DY1BnTXZZUmIyc0tRWkF1eDdobE5OWm1ZaVAwMGRZVmQyU01FRnJwZVFIWEZjcVJjNVlNblo0Wk01U2RsanpZUlJMU014blo3ckFVbmJ4QVFJVHBhNnhmdnFiVGRHRUMzSFowZWNXS0NsLWxBa1JiZXpQSDVFNWNlcTBqTFNR?oc=5",
+    "summary": "",
+    "source": "The Telegraph",
+    "section": "us",
+    "tier": "main",
+    "image": "",
+    "published": "2027-01-01T09:00:00+00:00",
+    "age_hours": 22.5,
     "score": 6,
     "rank": 6
    }
   ],
   "world": [
-   {
-    "title": "US launches new strikes against Iran after Trump-Eisenkot talks, escalating pressure on Tehran",
-    "link": "https://www.foxnews.com/world/us-launches-new-strikes-against-iran-after-trump-eisenkot-talks-escalating-pressure-tehran",
-    "summary": "Donald Trump ordered new strikes on Iran days after hosting Israeli Prime Minister Gadi Eisenkot, who warned chemical weapons use would exact a price.",
-    "source": "Fox News",
-    "section": "world",
-    "tier": "main",
-    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/04/931/523/us-strait-of-hormuz.jpg?ve=1&tl=1",
-    "published": "2027-01-01T17:59:50-05:00",
-    "age_hours": 7.1,
-    "score": 7,
-    "rank": 9
-   },
    {
     "title": "ASRA NOMANI: Pro-Cuba protest groups pivot to Iran nine minutes after word of new air strikes",
     "link": "https://www.foxnews.com/world/asra-nomani-pro-cuba-protest-groups-pivot-iran-nine-minutes-after-word-new-air-strikes",
@@ -392,20 +379,33 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2027/01/1200/675/iran-strikes-israel-01.jpg?ve=1&tl=1",
     "published": "2027-01-01T21:54:48-05:00",
-    "age_hours": 3.2,
+    "age_hours": 4.5,
     "score": 6,
     "rank": 8
    },
    {
-    "title": "Key Khamenei adviser Saeed Jalili killed in 'surgical targeting' amid US-Israeli strikes",
-    "link": "https://www.foxnews.com/world/key-khamenei-adviser-saeed-jalili-killed-surgical-targeting-amid-us-israeli-strikes",
-    "summary": "Saeed Jalili, Iran's former chief nuclear negotiator, died alongside his wife and son in a U.S.-Israeli strike on Tehran, state media confirmed Saturday.",
+    "title": "US launches new strikes against Iran after Trump-Eisenkot talks, escalating pressure on Tehran",
+    "link": "https://www.foxnews.com/world/us-launches-new-strikes-against-iran-after-trump-eisenkot-talks-escalating-pressure-tehran",
+    "summary": "Donald Trump ordered new strikes on Iran days after hosting Israeli Prime Minister Gadi Eisenkot, who warned chemical weapons use would exact a price.",
     "source": "Fox News",
     "section": "world",
     "tier": "main",
-    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/04/1200/675/Jalili-Iran.jpeg?ve=1&tl=1",
-    "published": "2027-01-01T23:16:13-05:00",
-    "age_hours": 1.9,
+    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/04/931/523/us-strait-of-hormuz.jpg?ve=1&tl=1",
+    "published": "2027-01-01T17:59:50-05:00",
+    "age_hours": 8.5,
+    "score": 7,
+    "rank": 8
+   },
+   {
+    "title": "Israel braces for prolonged Iran war but rules out regime change as military objective",
+    "link": "https://www.foxnews.com/world/israel-braces-prolonged-iran-war-rules-out-regime-change-military-objective",
+    "summary": "Israel says regime change in the Islamic Republic is not a military objective as the U.S.-Israeli campaign targets Iran's military and new nuclear sites.",
+    "source": "Fox News",
+    "section": "world",
+    "tier": "main",
+    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/Gadi-Eisenkot-cabinet.png.jpeg?ve=1&tl=1",
+    "published": "2027-01-02T12:01:14-05:00",
+    "age_hours": -9.6,
     "score": 3,
     "rank": 6
    },
@@ -418,7 +418,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/10/1200/675/pope-leo-return-after-surgery.jpg?ve=1&tl=1",
     "published": "2027-01-01T11:31:01-05:00",
-    "age_hours": 13.6,
+    "age_hours": 14.9,
     "score": 5,
     "rank": 6
    },
@@ -431,9 +431,22 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/janez-jansa-slovenia-pm.jpg?ve=1&tl=1",
     "published": "2027-01-01T06:30:10-05:00",
-    "age_hours": 18.6,
+    "age_hours": 20.0,
     "score": 6,
     "rank": 6
+   },
+   {
+    "title": "Key Khamenei adviser Saeed Jalili killed in 'surgical targeting' amid US-Israeli strikes",
+    "link": "https://www.foxnews.com/world/key-khamenei-adviser-saeed-jalili-killed-surgical-targeting-amid-us-israeli-strikes",
+    "summary": "Saeed Jalili, Iran's former chief nuclear negotiator, died alongside his wife and son in a U.S.-Israeli strike on Tehran, state media confirmed Saturday.",
+    "source": "Fox News",
+    "section": "world",
+    "tier": "main",
+    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/04/1200/675/Jalili-Iran.jpeg?ve=1&tl=1",
+    "published": "2027-01-01T23:16:13-05:00",
+    "age_hours": 3.2,
+    "score": 3,
+    "rank": 5
    },
    {
     "title": "Iran unleashes ballistic missile waves under Khamenei war plan: 'We decide when it ends, not you’",
@@ -444,7 +457,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/06/1200/675/iran-missiles-strike-israel.jpg?ve=1&tl=1",
     "published": "2027-01-01T22:00:56-05:00",
-    "age_hours": 3.1,
+    "age_hours": 4.4,
     "score": 3,
     "rank": 5
    },
@@ -457,7 +470,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/03/1200/675/mojtaba-khamenei-donald-trump.jpg?ve=1&tl=1",
     "published": "2027-01-01T20:11:40-05:00",
-    "age_hours": 4.9,
+    "age_hours": 6.3,
     "score": 3,
     "rank": 5
    },
@@ -470,7 +483,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/02/931/523/donald-trump-ali-khamenei-1.jpg?ve=1&tl=1",
     "published": "2026-12-31T19:13:50-05:00",
-    "age_hours": 29.9,
+    "age_hours": 31.2,
     "score": 6,
     "rank": 4
    },
@@ -483,7 +496,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/09/1200/675/iran-tehran-rally.jpg?ve=1&tl=1",
     "published": "2026-12-31T11:00:50-05:00",
-    "age_hours": 38.1,
+    "age_hours": 39.4,
     "score": 6,
     "rank": 4
    },
@@ -496,7 +509,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/havana-cuba-flag.jpg?ve=1&tl=1",
     "published": "2026-12-31T05:03:00-05:00",
-    "age_hours": 44.1,
+    "age_hours": 45.4,
     "score": 6,
     "rank": 4
    },
@@ -509,7 +522,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/trump-post.png?ve=1&tl=1",
     "published": "2027-01-01T10:53:18-05:00",
-    "age_hours": 14.2,
+    "age_hours": 15.6,
     "score": 2,
     "rank": 3
    },
@@ -522,22 +535,9 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/05/1200/675/trump-xi-china-fox-news.jpeg?ve=1&tl=1",
     "published": "2027-01-01T05:00:05-05:00",
-    "age_hours": 20.1,
+    "age_hours": 21.5,
     "score": 3,
     "rank": 3
-   },
-   {
-    "title": "New Year’s twice: 37 flights cross the clock from 2027 back to 2026",
-    "link": "https://www.foxnews.com/world/new-years-twice-37-flights-cross-clock-2027-2026",
-    "summary": "Eighteen passenger planes and 19 cargo jets cross time zones to arrive a day earlier, allowing travelers and crews to ring in the New Year twice.",
-    "source": "Fox News",
-    "section": "world",
-    "tier": "main",
-    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2027/01/931/523/planes-sunset-sky.png?ve=1&tl=1",
-    "published": "2027-01-01T01:11:47-05:00",
-    "age_hours": 23.9,
-    "score": 2,
-    "rank": 2
    },
    {
     "title": "Florida flexes financial muscle against European nations over anti-Israel boycotts",
@@ -548,7 +548,7 @@
     "tier": "main",
     "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/07/931/523/dublin-pro-palestinian-presser.jpg?ve=1&tl=1",
     "published": "2026-12-31T09:36:57-05:00",
-    "age_hours": 39.5,
+    "age_hours": 40.8,
     "score": 3,
     "rank": 1
    }
@@ -563,22 +563,9 @@
     "tier": "main",
     "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/33/273306_w_550_367_562_386.jpg?v=20270101130736",
     "published": "2027-01-01T13:00:53-05:00",
-    "age_hours": 12.1,
+    "age_hours": 13.4,
     "score": 8,
     "rank": 9
-   },
-   {
-    "title": "This Pastor Discourages Reading the Bible in a Year—and Says There’s a Better Way",
-    "link": "https://www.christianity.com/wiki/current-events/this-pastor-discourages-reading-the-bible-in-a-yearand-says-theres-a-better-way.html",
-    "summary": "",
-    "source": "Christianity.com",
-    "section": "faith",
-    "tier": "main",
-    "image": "https://i.swncdn.com/media/950w/via/images/2024/02/12/34551/34551-cms-image-size-22_source_file.jpg",
-    "published": "2027-01-01T10:01:00-05:00",
-    "age_hours": 15.1,
-    "score": 7,
-    "rank": 8
    },
    {
     "title": "A ‘race against time’ to save the Bible’s paper trail",
@@ -589,20 +576,7 @@
     "tier": "main",
     "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/33/273314_w_550_363_601_316.jpg?v=20270101200121",
     "published": "2027-01-01T20:00:12-05:00",
-    "age_hours": 5.1,
-    "score": 5,
-    "rank": 7
-   },
-   {
-    "title": "Pope Leo XIV takes flak for statement about Mozambique martyrs: 'shameful'",
-    "link": "https://www.christianpost.com/news/pope-leo-xiv-takes-flak-for-statement-about-mozambique-martyrs.html",
-    "summary": "Pope Leo XIV drew criticism Friday for issuing a statement nearly two weeks after the violent martyrdom of Christians in Mozambique that neglected to note the Islamist ideology of their murderers.",
-    "source": "Christian Post",
-    "section": "faith",
-    "tier": "main",
-    "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/33/273307_w_550_367_605_259.jpg?v=20270101175508",
-    "published": "2027-01-01T17:37:52-05:00",
-    "age_hours": 7.5,
+    "age_hours": 6.5,
     "score": 5,
     "rank": 7
    },
@@ -615,9 +589,35 @@
     "tier": "main",
     "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/33/273303_w_550_367_603_343.jpg?v=20270101141911",
     "published": "2027-01-01T14:07:32-05:00",
-    "age_hours": 11.0,
+    "age_hours": 12.3,
     "score": 6,
     "rank": 7
+   },
+   {
+    "title": "This Pastor Discourages Reading the Bible in a Year—and Says There’s a Better Way",
+    "link": "https://www.christianity.com/wiki/current-events/this-pastor-discourages-reading-the-bible-in-a-yearand-says-theres-a-better-way.html",
+    "summary": "",
+    "source": "Christianity.com",
+    "section": "faith",
+    "tier": "main",
+    "image": "https://i.swncdn.com/media/950w/via/images/2024/02/12/34551/34551-cms-image-size-22_source_file.jpg",
+    "published": "2027-01-01T10:01:00-05:00",
+    "age_hours": 16.4,
+    "score": 7,
+    "rank": 7
+   },
+   {
+    "title": "Pope Leo XIV takes flak for statement about Mozambique martyrs: 'shameful'",
+    "link": "https://www.christianpost.com/news/pope-leo-xiv-takes-flak-for-statement-about-mozambique-martyrs.html",
+    "summary": "Pope Leo XIV drew criticism Friday for issuing a statement nearly two weeks after the violent martyrdom of Christians in Mozambique that neglected to note the Islamist ideology of their murderers.",
+    "source": "Christian Post",
+    "section": "faith",
+    "tier": "main",
+    "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/33/273307_w_550_367_605_259.jpg?v=20270101175508",
+    "published": "2027-01-01T17:37:52-05:00",
+    "age_hours": 8.8,
+    "score": 5,
+    "rank": 6
    },
    {
     "title": "'I never saw anything like it': Rick Rubin shares fascination with Asbury revival, Christian worship music",
@@ -628,7 +628,7 @@
     "tier": "main",
     "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/33/273301_w_550_422.jpg?v=20270101120301",
     "published": "2027-01-01T04:52:09-05:00",
-    "age_hours": 20.3,
+    "age_hours": 21.6,
     "score": 5,
     "rank": 5
    },
@@ -641,7 +641,7 @@
     "tier": "main",
     "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273291_w_550_367_639_296.jpg?v=20270101001025",
     "published": "2027-01-01T00:06:24-05:00",
-    "age_hours": 25.0,
+    "age_hours": 26.4,
     "score": 7,
     "rank": 5
    },
@@ -654,7 +654,7 @@
     "tier": "main",
     "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273299_w_550_367_301_180.jpg?v=20261231164336",
     "published": "2026-12-31T16:43:00-05:00",
-    "age_hours": 32.4,
+    "age_hours": 33.7,
     "score": 7,
     "rank": 5
    },
@@ -667,7 +667,7 @@
     "tier": "main",
     "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273295_w_550_367_530_243.jpg?v=20261231164936",
     "published": "2026-12-31T13:52:00-05:00",
-    "age_hours": 35.3,
+    "age_hours": 36.6,
     "score": 7,
     "rank": 5
    },
@@ -704,7 +704,7 @@
     "tier": "main",
     "image": "https://i.swncdn.com/media/1024w/via/images/2023/05/18/30753/30753-missing-dad_source_file.png",
     "published": "2027-01-01T20:49:00-05:00",
-    "age_hours": 4.3,
+    "age_hours": 5.6,
     "score": 2,
     "rank": 4
    },
@@ -729,65 +729,12 @@
     "tier": "main",
     "image": "https://i.swncdn.com/media/950w/via/images/cms-admin/2026/12/31/119425/119425-gettyimages-2302731758-fiordaliso_source_file.jpg",
     "published": "2027-01-01T10:02:00-05:00",
-    "age_hours": 15.1,
+    "age_hours": 16.4,
     "score": 2,
-    "rank": 3
+    "rank": 2
    }
   ],
-  "video": [
-   {
-    "title": "2026 Year in Review",
-    "link": "https://www.youtube.com/watch?v=9a-pyUII-Xs",
-    "summary": "More accomplished in ONE YEAR than most presidents do in FOUR. Trade deals. Lower taxes. Safer streets. Historic victories. America is stronger, safer, wealthier, & greater than ever. In 2027, President Trump will continue leading America to NEW HEIGHTS. 🇺🇸",
-    "source": "The White House",
-    "section": "video",
-    "tier": "main",
-    "image": "https://i2.ytimg.com/vi/9a-pyUII-Xs/hqdefault.jpg",
-    "published": "2026-12-31T13:49:23+00:00",
-    "age_hours": 40.3,
-    "score": 9,
-    "rank": 9
-   },
-   {
-    "title": "President Trump Participates in a Meeting with Leaders of the Shield of the Americas",
-    "link": "https://www.youtube.com/watch?v=RDIvw-VW6bM",
-    "summary": "Palm Beach, FL",
-    "source": "The White House",
-    "section": "video",
-    "tier": "main",
-    "image": "https://i3.ytimg.com/vi/RDIvw-VW6bM/hqdefault.jpg",
-    "published": "2026-12-30T01:46:23+00:00",
-    "age_hours": 76.4,
-    "score": 6,
-    "rank": 6
-   },
-   {
-    "title": "President Trump Signs the Historic Take Care of America’s Veterans Act Into Law",
-    "link": "https://www.youtube.com/watch?v=i5P4T2bgXwI",
-    "summary": "America’s veterans put everything on the line for our country. President Trump is doing the same for them with the historic Take Care of America’s Veterans Act. 🇺🇸 Veterans, families, and service groups are saying THANK YOU!",
-    "source": "The White House",
-    "section": "video",
-    "tier": "main",
-    "image": "https://i2.ytimg.com/vi/i5P4T2bgXwI/hqdefault.jpg",
-    "published": "2026-12-29T23:16:05+00:00",
-    "age_hours": 78.9,
-    "score": 6,
-    "rank": 6
-   },
-   {
-    "title": "ELIMINATING A DIRECT THREAT TO THE AMERICAN HOMELAND",
-    "link": "https://www.youtube.com/watch?v=_SlvB-Z4UvY",
-    "summary": "Cuba’s offensive drone capabilities, positioned just 90 miles from American shores, represented a serious threat to U.S. national security. President Trump will NOT allow hostile foreign powers to threaten American lives or security. If you didn’t know, now…",
-    "source": "The White House",
-    "section": "video",
-    "tier": "main",
-    "image": "https://i4.ytimg.com/vi/_SlvB-Z4UvY/hqdefault.jpg",
-    "published": "2026-12-29T15:37:21+00:00",
-    "age_hours": 86.5,
-    "score": 6,
-    "rank": 6
-   }
-  ],
+  "video": [],
   "tommy": [
    {
     "title": "‘London is falling’: How Trump and Musk convinced America of UK’s decline",
@@ -798,7 +745,7 @@
     "tier": "main",
     "image": "",
     "published": "2027-01-02T06:00:00+00:00",
-    "age_hours": 0.1,
+    "age_hours": 1.5,
     "score": 6,
     "rank": 6
    },
@@ -811,7 +758,33 @@
     "tier": "main",
     "image": "",
     "published": "2027-01-01T15:01:54+00:00",
-    "age_hours": 15.1,
+    "age_hours": 16.4,
+    "score": 2,
+    "rank": 2
+   },
+   {
+    "title": "Tommy Robinson found guilty of harassing two journalists",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOM0NFYktJU1otQWNEVUVGS3pJVTdPYlBjYjlOTGtoQ01aNkxFUW03NGFnVi1sUWIzX0Y5d1U4RzJETWtBVmRPSXNNb1RIemVSei1aeDhCODZXZ1k4N3JGMnMyaHd0clJ5T3Z4SDY0VDB2d2cxYV9qY0ZQa1lld1FfenZadzNOR193OXNXMkdoTkdOZFhiUGV3?oc=5",
+    "summary": "",
+    "source": "Herald.Wales",
+    "section": "tommy",
+    "tier": "main",
+    "image": "",
+    "published": "2027-01-01T14:31:58+00:00",
+    "age_hours": 16.9,
+    "score": 2,
+    "rank": 2
+   },
+   {
+    "title": "Tommy \"Tom\" Robinson Obituary (1958-2026) | Camden, SC",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA4QWJfUWR6R0F2X2tScXY4UDhfMEpHM29TOWtKQnZlUGF6d083aUk1d2I5emVkX1prejNmc1RQS1VKSFNacFcxSlNReHh1VC10Z1FMR2ZobVBBOTFpWGNlM1QzdTFldjU2cW5hTGtLN0VLa2doQzEwa2pCSXU?oc=5",
+    "summary": "",
+    "source": "Echovita",
+    "section": "tommy",
+    "tier": "main",
+    "image": "",
+    "published": "2027-01-01T14:32:24+00:00",
+    "age_hours": 16.9,
     "score": 2,
     "rank": 2
    },
@@ -824,22 +797,9 @@
     "tier": "main",
     "image": "",
     "published": "2027-01-01T14:29:43+00:00",
-    "age_hours": 15.6,
+    "age_hours": 17.0,
     "score": 7,
     "rank": 7
-   },
-   {
-    "title": "Tommy Robinson found guilty of harassing two journalists",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOM0NFYktJU1otQWNEVUVGS3pJVTdPYlBjYjlOTGtoQ01aNkxFUW03NGFnVi1sUWIzX0Y5d1U4RzJETWtBVmRPSXNNb1RIemVSei1aeDhCODZXZ1k4N3JGMnMyaHd0clJ5T3Z4SDY0VDB2d2cxYV9qY0ZQa1lld1FfenZadzNOR193OXNXMkdoTkdOZFhiUGV3?oc=5",
-    "summary": "",
-    "source": "Herald.Wales",
-    "section": "tommy",
-    "tier": "main",
-    "image": "",
-    "published": "2027-01-01T14:31:58+00:00",
-    "age_hours": 15.6,
-    "score": 2,
-    "rank": 2
    },
    {
     "title": "‘Shocking’ level of anti-Jewish and anti-Muslim offences in 2026, new data shows",
@@ -850,7 +810,7 @@
     "tier": "main",
     "image": "",
     "published": "2027-01-01T05:49:07+00:00",
-    "age_hours": 24.3,
+    "age_hours": 25.6,
     "score": 2,
     "rank": 2
    },
@@ -863,7 +823,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-31T20:25:58+00:00",
-    "age_hours": 33.7,
+    "age_hours": 35.0,
     "score": 2,
     "rank": 2
    },
@@ -876,7 +836,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-31T20:15:00+00:00",
-    "age_hours": 33.9,
+    "age_hours": 35.2,
     "score": 2,
     "rank": 2
    },
@@ -889,7 +849,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-31T14:46:44+00:00",
-    "age_hours": 39.3,
+    "age_hours": 40.7,
     "score": 2,
     "rank": 2
    },
@@ -902,7 +862,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-31T07:42:46+00:00",
-    "age_hours": 46.4,
+    "age_hours": 47.7,
     "score": 2,
     "rank": 2
    },
@@ -915,7 +875,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-31T05:00:00+00:00",
-    "age_hours": 49.1,
+    "age_hours": 50.5,
     "score": 2,
     "rank": 2
    },
@@ -928,7 +888,7 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-31T00:54:48+00:00",
-    "age_hours": 53.2,
+    "age_hours": 54.5,
     "score": 6,
     "rank": 6
    },
@@ -941,22 +901,9 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-30T10:25:17+00:00",
-    "age_hours": 67.7,
+    "age_hours": 69.0,
     "score": 2,
     "rank": 2
-   },
-   {
-    "title": "BREAKING: Tommy Robinson will appear before the Chief Justice of the UK tomorrow!",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTjJKNF9TQm5nVjlrY3RBZldvNXI1LTZPT19rWWhSa1FSeWhLMGxIVmNzVmotN0FLSEVUbUV5WUpwVGs4SWhSemlxZXlTeTNQMWcydjJsZDlEZTZBNWhEbmg3Y1B1dGlRQ0k2a2NuN01ydDJMUTVqWTg2N1pjeWhrcHpqd3pBYmVjYjhDMUhoVXBFcGV4MGlrQWlvMnZrUEgzc0Q1U2toZTdNdGUtbWtuZTBmYw?oc=5",
-    "summary": "",
-    "source": "Rebel News",
-    "section": "tommy",
-    "tier": "main",
-    "image": "",
-    "published": "2026-12-29T06:56:14+00:00",
-    "age_hours": 95.2,
-    "score": 3,
-    "rank": 3
    },
    {
     "title": "Former Archbishop of Canterbury admits Britain is NOT a Christian nation as he brands Tommy Robinson's Christmas rally 'baffling'",
@@ -967,12 +914,38 @@
     "tier": "main",
     "image": "",
     "published": "2026-12-28T00:33:56+00:00",
-    "age_hours": 125.6,
+    "age_hours": 126.9,
     "score": 5,
     "rank": 5
    }
   ],
   "wars": [
+   {
+    "title": "Trump reignites Iran war: What can a Democrat-controlled Congress do to stop him?",
+    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOT0draXZkYnlTbWV4dTBRNlZpcWxOUHc2VE9GSGVPbXRnbDJrN2VPN2l6VXZUbVZBcl9FMDB3RTZRVE9ldDNNRlZpOHRCTC1UMTRONm1FeHNPQWlUbk9SbVRqREZGdWp2WjhEZVMyMkM0OVlzdEJONkpwWXZtNzB3OE9HUU1Fcm9RVGdQeU5TRW9MUGJDU0laTjRERG9xTEpoVG5JTk5IeEtjeVktVUFkcG1xY2R1Q285UlpnT1V5SUdGRGkzbG9OSEwzN1ljejI3bzhjTGJiTdIB3gFBVV95cUxNWkRZcFg4OVdLTDlqY0hZNDBVVERNNVNUd0djLVRDanBDNXJob3MxV3EyMjNVZjR5aHFibTZ5eWlHUU5IUEhqblJXcGZmSTBpTTF6ZnBCSlB3YkFud05nTDlpSG5TZ2IxN2FORTdWYmFHVmRKdmEyb2RwZ25rMm5LT1RmdW5uYjNnWWdfdmItQlpLQnVmTGZZSWtfVUxBVHdCX3liWFFYaVlYMzcyeXprTTh0SXFwblhfaVVCb1FCaS10a2xWUDhqT1JZUVFXc1NFdDdDQ1l0WGNBc0FvcEE?oc=5",
+    "summary": "",
+    "source": "The Indian Express",
+    "section": "wars",
+    "tier": "main",
+    "image": "",
+    "published": "2027-01-02T06:47:48+00:00",
+    "age_hours": 0.7,
+    "score": 6,
+    "rank": 6
+   },
+   {
+    "title": "Trump’s fresh attempt to wipe out Iran’s leadership appears to be a second stab at the same goal",
+    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNcGJwME94MXllWGFMaEp3NmgwNXlDN3hNWnNrVEhJTHZIZ1dyTlQ5X19xT3gzbWN3OFlnUVJQUzh3MmotWEhJdEdrQlhVajhJSGJ5VmcxMXA5N25lVkR4MEV6NlBuT0o2WjZEMTJLWEExSEs0WWZtWXpydUdaclI3QV9DQVhxdVFGeXNNZ2Y3UTdZYS1Kc1JTQjBEVXFESnR4LUNSUEltMF9paS02aDdXSDQ1N1RlVlktaUgxaG42Q3ZuSTJTQ0N2MXd3ejQ2QmZOMVhvOFZKdw?oc=5",
+    "summary": "",
+    "source": "The Guardian",
+    "section": "wars",
+    "tier": "main",
+    "image": "",
+    "published": "2027-01-02T06:02:00+00:00",
+    "age_hours": 1.4,
+    "score": 6,
+    "rank": 6
+   },
    {
     "title": "Why did Trump attack Iran now?",
     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSm1Yb2VSZE9UQy1EZ3NKeEdyeGI3ZllZcWx2azdhOFowaVdzbkNBMWNQTjFJeDRCdUpXSVhJMFVQQ1NsSFdmOV9XV2plWHdEemxmWjZhUUdGeElqdl85bG5HR2w0N3pVbzVXN0pxVHBROWhmWUZWbHRqNTFLOVJGemFIMURkZ9IBiwFBVV95cUxNbXdFLVhzV0wtMEZuTjdmdEQ0UUc4Vk5RVzhldGwyS3pKdWxWZkhMbWJlQnlPR0lZYWN0TDFkZjNuYlpVR0FOb2dyZl80ZDBzdWpfT2ZKc2wzeF9aN2dlZ3ZEVXZSTkUzekdoaXYyaEVCNzh5M015SFh0dERUQk8zY3lQVFFwTFVUeDRV?oc=5",
@@ -981,21 +954,21 @@
     "section": "wars",
     "tier": "main",
     "image": "",
-    "published": "2027-01-02T05:47:52+00:00",
-    "age_hours": 0.3,
+    "published": "2027-01-02T05:52:32+00:00",
+    "age_hours": 1.6,
     "score": 6,
     "rank": 6
    },
    {
-    "title": "Trump Escalates Iran War: Can the New Democratic Congress Cut Funding as They Take Control of Congress?",
-    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNMXNydDI2RGJDaU1yQ2xKZWxfeVZYNlJWa1lNNVhyazg2Mk5XYktlV3ZDQ0t5eEdlS2YyWlA5Z3BfNmxxbmpVaE5ERkc1eHlqSHZKV1VicEdhalVkVjd4NWdZZkVKeWJCbHNzdEFIZV8wdGo4SzNtY3NvM1oyUUZRQ085TzE3M1NyVVFCem5VS1ZtZ1ZvV08tZngweWVSd09IUk8wMjBEWkIxOFBPZlN6WXFGSGt2SktyOUhyVzM1TjRyTXFTYUYwZXl1V0x5cG1HcWVXR0xPWFVtYlFsdENkbWFHaGVqelk?oc=5",
+    "title": "Trump, in Interview, Says He Wants Victory Over Iran, Not a Deal",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOY04zUDVZVnlyTmhSdklQZGhzSWd6VVd3dE9qZGdJbU9EdGhoeXlDWERuRk5iTHgyWlB6ZWtpc0NpdVRwaDdXS2ozSTI0SU5DVkdpUURTZC1wVXJfQ3BJNFNKdU1jVlBYSDF6QnlHUXFHMXZLYUVDMGZyT2hMVEhZSzE3a2h4alcyVWl3dA?oc=5",
     "summary": "",
-    "source": "Open Magazine",
+    "source": "The New York Times",
     "section": "wars",
     "tier": "main",
     "image": "",
-    "published": "2027-01-02T05:48:01+00:00",
-    "age_hours": 0.3,
+    "published": "2027-01-02T05:22:00+00:00",
+    "age_hours": 2.1,
     "score": 6,
     "rank": 6
    },
@@ -1008,7 +981,20 @@
     "tier": "main",
     "image": "",
     "published": "2027-01-02T05:18:12+00:00",
-    "age_hours": 0.8,
+    "age_hours": 2.2,
+    "score": 6,
+    "rank": 6
+   },
+   {
+    "title": "Sick of Iran’s ‘brazen conduct’, Trump comes for Khamenei in the dead of night",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbW9KT2I1THRjMjJOdTBLUjBVak82bU1GSVM3T1JlME8yT3paandhRVRpUkR6OVJaS3ZnVWR5amExajlMWmtUTXg0STNsS1poM0tOWHpXTzJtYnp0TVBVSFdXdDZSa3l1VU8zQjQ4YV9kQWJaM1NYZjFtQnBRVzIxS0NSSDJITmZ1TS1ZY0s2aDNkMW5lSnhzUVoydFVkVlhyXzRqbkpndw?oc=5",
+    "summary": "",
+    "source": "The Telegraph",
+    "section": "wars",
+    "tier": "main",
+    "image": "",
+    "published": "2027-01-02T05:17:00+00:00",
+    "age_hours": 2.2,
     "score": 6,
     "rank": 6
    },
@@ -1021,61 +1007,22 @@
     "tier": "main",
     "image": "",
     "published": "2027-01-02T05:15:00+00:00",
-    "age_hours": 0.9,
-    "score": 6,
-    "rank": 6
-   },
-   {
-    "title": "Trump drops ‘mother of all bombs’ in major new assault on Iran",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaGU0NUN4cHI0U3dUT2xnNkM3ellVQ2ZrdlNTdmY2dkxFWVhNUmZ5ZC1EYlA4SlcxU0RfOUNRMERsQTRHMml5OUxTcVdzM1lPeHRvVWhXd05aV3VKTE9hbEJkMXhuQnc4Y1FQVFRKY1JWMkJTbEFnd25iUTd1VXlpYmJEdGo0RVk2YVRINVFVX01ZRnMzNExpdmdWa244RVBybDhxbQ?oc=5",
-    "summary": "",
-    "source": "The Telegraph",
-    "section": "wars",
-    "tier": "main",
-    "image": "",
-    "published": "2027-01-02T04:21:00+00:00",
-    "age_hours": 1.8,
-    "score": 6,
-    "rank": 6
-   },
-   {
-    "title": "Donald Trump doubles down on the war that cost him Congress",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQV0dCeWNsM1VpcW9hOHhieTNxVDU2el9wSVlzcVBDSkhFOFdxZGRkak1DNVFZTlBJWUg4bUJJYUFUTk55WTF1SFZMZ1NGNkltVTNxeEJCakVRNjVIdXNfWVN1bHFBN25GYkVGOHlnZWQ5MDBuN0NXTlpkLUZmQnZ3SjkyUEk?oc=5",
-    "summary": "",
-    "source": "Financial Times",
-    "section": "wars",
-    "tier": "main",
-    "image": "",
-    "published": "2027-01-02T04:09:32+00:00",
-    "age_hours": 2.0,
-    "score": 6,
-    "rank": 6
-   },
-   {
-    "title": "Iran war: Trump says US ‘highly likely’ to strike Pickaxe Mountain",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVTQ5eU1YRG55Q1hadV9TZEZPaEVtVUJkYzdHS3I5ZE42bGlLWnV4TUNQLXhOMUdaNUdGRG9aQWlRTjl1Yk9GdTVqQmE1RXJvZlB6N2Fodmw5elRRaDFud05uT1I3bGswSkI5a2p1MVpsUGlvY0dROEhmRzRxYkRtSnpJZml4TW1jZV9NejF2OUhLVnlWU28xZ2JGTjJ2dw?oc=5",
-    "summary": "",
-    "source": "Open Magazine",
-    "section": "wars",
-    "tier": "main",
-    "image": "",
-    "published": "2027-01-02T03:57:34+00:00",
     "age_hours": 2.2,
     "score": 6,
     "rank": 6
    },
    {
-    "title": "Iran war resumes, but what does Donald Trump hope to achieve?",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAwOXJpUlliOUlQSkVqZ0VsTlhiaDhaZEFRUFlRVTJtYXVtX1VpY21nQUU0c0N1T3BFYUdsdDlsbml6NENIRWJQNXM0a1U3eXRvZUJWSDhJMUJRdXN1Q0g5RFlLU3FGWlNzMEE?oc=5",
+    "title": "Old war, new Congress: Trump, Israel strike Iran again, as Democrats take charge",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQa0NCVi1LeDJmOHg1OU1FOGx2MGhpamwySEtrOUxGWkQwQ3FFcmRYdi1IRm5rektMN2J3aE9rMWFSdGxMbGdXbHVQdjBRbERkUjJPOERnZ0M0S0xRb3UxYWxuOVVYdUtZaHl2SVJpUWJ4M0N5MkxxRGRzWjdyelBRbQ?oc=5",
     "summary": "",
-    "source": "The Jerusalem Post",
+    "source": "AOL.co.uk",
     "section": "wars",
     "tier": "main",
     "image": "",
-    "published": "2027-01-02T03:46:26+00:00",
-    "age_hours": 2.3,
-    "score": 6,
-    "rank": 6
+    "published": "2027-01-02T04:45:33+00:00",
+    "age_hours": 2.7,
+    "score": 7,
+    "rank": 7
    },
    {
     "title": "WATCH LIVE: Trump speaks after new U.S.-Israel strikes on Iran",
@@ -1086,7 +1033,7 @@
     "tier": "main",
     "image": "",
     "published": "2027-01-02T02:25:34+00:00",
-    "age_hours": 3.7,
+    "age_hours": 5.0,
     "score": 7,
     "rank": 7
    },
@@ -1099,22 +1046,9 @@
     "tier": "main",
     "image": "",
     "published": "2027-01-02T01:23:49+00:00",
-    "age_hours": 4.7,
+    "age_hours": 6.1,
     "score": 8,
     "rank": 8
-   },
-   {
-    "title": "US strikes Iran: President Donald Trump says United States, Israel have launched joint campaign against Iran on New Year's Day",
-    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQLUNwUDRVN0RoTWFUeHVfcHF2YjFkS21faV9RY3F3Y3JGZ1FhTDBMNVZnV255RURSa0tqU1UzSEZOLVZDQnZpVEMxUWpxaVpBb0V2RWt4dmlBRlQ2b1l3VzRwV2xuMlRVRUhsU25jOTAxTi04TGh3N1M4VEh4MTRVSHhiWjB0RnBVdjZQZHFfUjdQbzZGaWp6bTV6M0R5X21FM2VpdHI0Rk9tWVdNQzBqcjBsRTB6SVVyRTV6djRfS2U4YlXSAcgBQVVfeXFMTXFSdzFKalRDU01QVHgxcm1nQXY0a2ZkZURvSDk1SXNlM0VOdHVadlllNl9tbGVxeGM3ZTJ6RWIzRDd6MzRRaUItcElyRlFYMTJ5OW54eXVyd0E2aGhNQnA4WHhQTzJsU09ON1JYUDRiU1BNWnVobUI2TzJEcHp0OXZyeV9WWndIRnFhSE5PNURIRGYwQ0MtM25sMUpaeXRBNzRZTndmNUlZajhrZGpSTnFoS2tJNDNNTmNYa0hyWVJlN1pJeVB3Nm8?oc=5",
-    "summary": "",
-    "source": "ABC7 Los Angeles",
-    "section": "wars",
-    "tier": "main",
-    "image": "",
-    "published": "2027-01-02T00:46:24+00:00",
-    "age_hours": 5.4,
-    "score": 7,
-    "rank": 7
    },
    {
     "title": "Burnham urged Trump not to strike Iran hours before major joint attacks with Israel",
@@ -1125,7 +1059,7 @@
     "tier": "main",
     "image": "",
     "published": "2027-01-02T00:00:00+00:00",
-    "age_hours": 6.1,
+    "age_hours": 7.5,
     "score": 7,
     "rank": 7
    },
@@ -1138,7 +1072,7 @@
     "tier": "main",
     "image": "",
     "published": "2027-01-01T23:42:58+00:00",
-    "age_hours": 6.4,
+    "age_hours": 7.7,
     "score": 7,
     "rank": 7
    },
@@ -1151,7 +1085,20 @@
     "tier": "main",
     "image": "",
     "published": "2027-01-01T23:16:01+00:00",
-    "age_hours": 6.9,
+    "age_hours": 8.2,
+    "score": 7,
+    "rank": 7
+   },
+   {
+    "title": "Analysts say Trump aims to soothe China on US chips law",
+    "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNbld0OG11TEU0RjkwdW1ibHp5MXJYSGZVRHRLQUNEMWZ6TlhvYlFfRTl4ZjhUX0p0Z3IxcFhqOURlNzhtR1RhaDRxV043MzU5TnZvSTUwY2I0OHF3MFZsOUFqZFAwVDZOODVlNWdCODlvU28ydzc3TFc0cXBJSzVQbldJbEdGeGRHSGx2dG1vVWYxaVN6VjNYSHpZUi1jLUNtTzczWG5obWxZRnRxQWZDRFVpSGt1T3JraEI3U0FXSTB0MHZWYklSUlBwbEJDYThFMzVuQl9ZbEE3TTRVM3cxeVltbW1vQjBFN1dHQlpPMWxuaGZpZXREcnp30gHGAUFVX3lxTFBLQjV1UGx1VERtUnAzcDBaNF9PQkVGTUJpaV9PSVpMY2lZUTBVTEFQRGd4ZVNhVnU1UTZ6OGt4eU56MXA3UjFKV0Y4b1ZrVURkWXNWQ002VnVjRDNrWGxpTGJtaENRLXNCdTNZZGc4MHNrOEI4ZG1uaXAyeW1wR3VqRUFYcDV0SFl0cU5lTXNadkI0UDEzZkR6emxkczNPM1FOSmVFYWZlOUFTM2liT1hKZFVXbnZVZHpVdHlFd0hvVXNGcWlDZw?oc=5",
+    "summary": "",
+    "source": "ET Telecom",
+    "section": "wars",
+    "tier": "main",
+    "image": "",
+    "published": "2027-01-01T19:16:35+00:00",
+    "age_hours": 12.2,
     "score": 7,
     "rank": 7
    }
@@ -1165,8 +1112,60 @@
     "section": "uk",
     "tier": "facts",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e1ce/live/b1c52810-0638-11f2-b462-6bbda1ac84cb.jpg",
-    "published": "2027-01-01T23:42:46+00:00",
-    "age_hours": 6.4,
+    "published": "2027-01-02T07:20:06+00:00",
+    "age_hours": 0.1,
+    "score": 4,
+    "rank": 7
+   },
+   {
+    "title": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
+    "link": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss",
+    "summary": "The US and Israel launched missile and drone strikes on Friday night against Iran.",
+    "source": "BBC News",
+    "section": "world",
+    "tier": "facts",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/360a/live/de52d7c0-0678-11f2-ae2e-3b4238893bcf.jpg",
+    "published": "2027-01-02T06:53:12+00:00",
+    "age_hours": 0.6,
+    "score": 1,
+    "rank": 4
+   },
+   {
+    "title": "David Miliband says 2027 'shaping up to be year of living dangerously'",
+    "link": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss",
+    "summary": "The former UK foreign secretary says \"no one is really in charge\", pointing to the US strike against Cuba and Russia's invasion of Ukraine.",
+    "source": "BBC News",
+    "section": "uk",
+    "tier": "facts",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e3b6/live/8a893770-0677-11f2-bb9b-e7b0e20627d1.jpg",
+    "published": "2027-01-02T06:01:22+00:00",
+    "age_hours": 1.4,
+    "score": 1,
+    "rank": 4
+   },
+   {
+    "title": "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup",
+    "link": "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo?at_medium=RSS&at_campaign=rss",
+    "summary": "The performance has stirred controversy because Myanmar's government has been largely shunned for years.",
+    "source": "BBC News",
+    "section": "world",
+    "tier": "facts",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0362/live/e5cdcf30-05d5-11f2-8284-810c579fb08b.jpg",
+    "published": "2027-01-02T02:33:52+00:00",
+    "age_hours": 4.9,
+    "score": 0,
+    "rank": 2
+   },
+   {
+    "title": "'Elbows up': How Carney's Canada is pushing back against Trump",
+    "link": "https://www.bbc.co.uk/news/articles/crq8ljw2wx9xo?at_medium=RSS&at_campaign=rss",
+    "summary": "Can Canada resist the pressure from its next-door neighbour, asks Lyse Doucet.",
+    "source": "BBC News",
+    "section": "world",
+    "tier": "facts",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9e1c/live/9d8f9b70-f7bd-11f1-a11e-7d1d67700488.jpg",
+    "published": "2027-01-02T01:47:25+00:00",
+    "age_hours": 5.7,
     "score": 4,
     "rank": 6
    },
@@ -1179,9 +1178,9 @@
     "tier": "facts",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg",
     "published": "2027-01-01T22:20:53+00:00",
-    "age_hours": 7.8,
+    "age_hours": 9.1,
     "score": 1,
-    "rank": 3
+    "rank": 2
    },
    {
     "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
@@ -1192,20 +1191,7 @@
     "tier": "facts",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c4a/live/a7952830-062a-11f2-9eb8-877b30e7c4ae.jpg",
     "published": "2027-01-01T21:48:47+00:00",
-    "age_hours": 8.3,
-    "score": 0,
-    "rank": 1
-   },
-   {
-    "title": "Truck explosion in New York City injures eight people",
-    "link": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
-    "summary": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.",
-    "source": "BBC News",
-    "section": "world",
-    "tier": "facts",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6bc9/live/7a0720b0-0604-11f2-9482-1fe8b740ebf2.jpg",
-    "published": "2027-01-01T20:38:39+00:00",
-    "age_hours": 9.5,
+    "age_hours": 9.6,
     "score": 0,
     "rank": 1
    },
@@ -1218,48 +1204,9 @@
     "tier": "facts",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/72a4/live/aa5127d0-0612-11f2-9442-7bcd45367936.jpg",
     "published": "2027-01-01T19:33:30+00:00",
-    "age_hours": 10.6,
+    "age_hours": 11.9,
     "score": 4,
     "rank": 5
-   },
-   {
-    "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
-    "link": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
-    "summary": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
-    "source": "BBC News",
-    "section": "world",
-    "tier": "facts",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8be/live/24093e70-0607-11f2-9482-1fe8b740ebf2.jpg",
-    "published": "2027-01-01T18:18:02+00:00",
-    "age_hours": 11.8,
-    "score": 0,
-    "rank": 1
-   },
-   {
-    "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
-    "link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
-    "summary": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
-    "source": "BBC News",
-    "section": "world",
-    "tier": "facts",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dae0/live/4cb38f50-05cc-11f2-83aa-1be806eb3ef7.jpg",
-    "published": "2027-01-01T17:37:50+00:00",
-    "age_hours": 12.5,
-    "score": 0,
-    "rank": 1
-   },
-   {
-    "title": "Inside Havana shipyard targeted by US strikes",
-    "link": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
-    "summary": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
-    "source": "BBC News",
-    "section": "world",
-    "tier": "facts",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f30/live/4a883720-0609-11f2-83aa-1be806eb3ef7.png",
-    "published": "2027-01-01T17:12:38+00:00",
-    "age_hours": 12.9,
-    "score": 0,
-    "rank": 1
    }
   ]
  },
@@ -1267,32 +1214,32 @@
   {
    "text": "There will be a News Conference tomorrow morning at 9 A.M., at Mar-a-Lago, where Chairman of the Joint Chiefs of Staff, General Caine, Secretary of War, Pete Hegseth, Director of the CIA, John Ratcliffe, and Director of National Intelligence, Jay Clayton,…",
    "link": "https://www.trumpstruth.org/statuses/44143",
-   "age_hours": 4.7
+   "age_hours": 6.1
   },
   {
    "text": "A STATEMENT FROM DONALD J. TRUMP, PRESIDENT OF THE UNITED STATES OF AMERICA This evening, the United States struck the Islamic Republic of Iran in a missile, aerial, and drone attack, the likes of which has rarely been seen in the Modern Day Military Era.…",
    "link": "https://www.trumpstruth.org/statuses/44142",
-   "age_hours": 6.8
+   "age_hours": 8.2
   },
   {
    "text": "“Great job President Trump! Someday they’ll be writing about this in the History Books. Right now, the Radical Left refuses to talk about it! There is only one Donald J. Trump!” Irving Q. Schwartz",
    "link": "https://www.trumpstruth.org/statuses/44141",
-   "age_hours": 9.6
+   "age_hours": 10.9
   },
   {
    "text": "HAPPY NEW YEAR, EVERYONE! The potential is GREAT, maybe GREATER THAN EVER BEFORE! Our Country is perfectly set to “rock and roll!” We have never been in a stronger financial position, with thousands of businesses, factories, and plants opening up all…",
    "link": "https://www.trumpstruth.org/statuses/44139",
-   "age_hours": 15.7
+   "age_hours": 17.0
   },
   {
    "text": "Today I proudly signed an Order implementing the Communist Control Act, Bipartisan Legislation enacted under President Eisenhower, to prevent extremist or seditious organizations operating inside the United States, including those of foreign origin, from…",
    "link": "https://www.trumpstruth.org/statuses/44137",
-   "age_hours": 30.3
+   "age_hours": 31.7
   },
   {
    "text": "I am pleased to announce that Lee Zeldin, in addition to his role as EPA Administrator, where he is doing a fantastic job, will be the Acting United States Ambassador to the United Nations, effective immediately. He will not only advocate for Peace and…",
    "link": "https://www.trumpstruth.org/statuses/44136",
-   "age_hours": 33.0
+   "age_hours": 34.4
   }
  ],
  "live": {
